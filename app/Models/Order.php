@@ -37,4 +37,14 @@ class Order extends Model
     {
         return $this->hasOne(Review::class, 'order_id', 'order_id');
     }
+
+    public function serviceFee(): HasOne
+    {
+        return $this->hasOne(ServiceFee::class, 'order_id', 'order_id');
+    }
+
+    public function notifications(): HasMany
+    {
+        return $this->hasMany(OrderNotification::class, 'order_id', 'order_id');
+    }
 }
