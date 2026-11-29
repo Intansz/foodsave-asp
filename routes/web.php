@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\CatalogController;
+use App\Http\Controllers\Konsumen\OrderController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -26,4 +28,14 @@ Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn () => view('ko
 Route::middleware(['auth', 'role:mitra'])->get('/mitra', fn () => view('mitra.dashboard'))->name('mitra.dashboard');
 Route::middleware(['auth', 'role:admin'])->get('/admin', fn () => view('admin.dashboard'))->name('admin.dashboard');
 
+Route::middleware('auth')->group(function () {
+    Route::get('/jelajahi', [CatalogController::class, 'index'])->name('catalog.index');
+    Route::get('/produk/{product}', [CatalogController::class, 'show'])->name('catalog.show');
+});
+
+Route::middleware(['auth', 'role:konsumen'])->prefix('konsumen')->name('konsumen.')->group(function () {
+    Route::post('/produk/{product}/pesan', [OrderController::class, 'store'])->name('orders.store');
+    Route::get('/pesanan', [OrderController::class, 'index'])->name('orders.index');
+    Route::get('/pesanan/{order}', [OrderController::class, 'show'])->name('orders.show');
+});
 require __DIR__.'/auth.php';
