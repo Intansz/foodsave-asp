@@ -34,4 +34,14 @@ class CatalogController extends Controller
             'cities'     => MerchantLocation::select('city')->distinct()->orderBy('city')->pluck('city'),
         ]);
     }
+
+    public function show(Product $product)
+    {
+        // Produk yang sudah habis, nonaktif, atau lewat batas ambil tidak boleh dibuka.
+        abort_unless(Product::tersedia()->whereKey($product->getKey())->exists(), 404);
+
+        $product->load(['category', 'location.merchant']);
+
+        return view('catalog.show', compact('product'));
+    }
 }
