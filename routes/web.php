@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Mitra\ProductController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -25,5 +26,8 @@ Route::middleware('auth')->group(function () {
 Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn () => view('konsumen.dashboard'))->name('konsumen.dashboard');
 Route::middleware(['auth', 'role:mitra'])->get('/mitra', fn () => view('mitra.dashboard'))->name('mitra.dashboard');
 Route::middleware(['auth', 'role:admin'])->get('/admin', fn () => view('admin.dashboard'))->name('admin.dashboard');
+Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->group(function () {
+    Route::resource('products', ProductController::class)->except('show');
+});
 
 require __DIR__.'/auth.php';
