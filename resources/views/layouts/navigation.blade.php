@@ -15,6 +15,9 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
+                    @if (auth()->user()->hasRole('konsumen'))
+                        <x-nav-link :href="route('catalog.index')" :active="request()->routeIs('catalog.*')">Jelajahi</x-nav-link>
+                        <x-nav-link :href="route('konsumen.orders.index')" :active="request()->routeIs('konsumen.orders.*')">Pesanan saya</x-nav-link>
                     @if (auth()->user()->hasRole('mitra'))
                         <x-nav-link :href="route('mitra.products.index')" :active="request()->routeIs('mitra.products.*')">
                             Produk saya
