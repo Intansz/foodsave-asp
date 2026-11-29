@@ -3,6 +3,25 @@
         <h2 class="font-semibold text-xl text-gray-800 leading-tight">Makanan surplus</h2>
     </x-slot>
     <div class="py-12">
+        <form method="GET" action="{{ route('catalog.index') }}"
+            class="bg-white p-4 shadow-sm sm:rounded-lg mb-6 grid grid-cols-1 sm:grid-cols-5 gap-3">
+            <input name="q" value="{{ request('q') }}" placeholder="Cari makanan" class="border-gray-300 rounded-md">
+            <select name="category" class="border-gray-300 rounded-md">
+                <option value="">Semua kategori</option>
+                @foreach ($categories as $c)
+                    <option value="{{ $c->category_id }}" @selected(request('category') == $c->category_id)>{{ $c->category_name }}</option>
+                @endforeach
+            </select>
+            <select name="city" class="border-gray-300 rounded-md">
+                <option value="">Semua kota</option>
+                @foreach ($cities as $city)
+                    <option value="{{ $city }}" @selected(request('city') === $city)>{{ $city }}</option>
+                @endforeach
+            </select>
+            <input name="max_price" type="number" value="{{ request('max_price') }}" placeholder="Harga maks (Rp)"
+                class="border-gray-300 rounded-md">
+            <x-primary-button>Cari</x-primary-button>
+        </form>
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @forelse ($products as $p)
