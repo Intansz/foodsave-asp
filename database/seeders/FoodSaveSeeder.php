@@ -58,6 +58,28 @@ class FoodSaveSeeder extends Seeder
 
             return $r + ['created_at' => $date, 'updated_at' => $date];
         }, $data['reviews']), $now);
+
+        // Tabel pendukung (US-05, US-10, US-11). Waktu disimpan sebagai "berapa jam yang lalu".
+        $this->insert('service_fees', array_map(function ($f) use ($now) {
+            $created = $now->copy()->subHours($f['hours_ago']);
+            $settled = $f['settled_hours_ago'] === null ? null : $now->copy()->subHours($f['settled_hours_ago']);
+            unset($f['hours_ago'], $f['settled_hours_ago']);
+
+            return $f + ['settled_at' => $settled, 'created_at' => $created, 'updated_at' => $settled ?? $created];
+        }, $data['service_fees']), $now);
+
+        $this->insert('notifications', $this->withTimestamps($data['notifications'], $now), $now);
+        $this->insert('activity_logs', $this->withTimestamps($data['activity_logs'], $now), $now);
+    }
+
+    private function withTimestamps(array $rows, $now): array
+    {
+        return array_map(function ($row) use ($now) {
+            $date = $now->copy()->subHours($row['hours_ago']);
+            unset($row['hours_ago']);
+
+            return $row + ['created_at' => $date, 'updated_at' => $date];
+        }, $rows);
     }
 
     private function insert(string $table, array $rows, $now): void

@@ -69,4 +69,15 @@ class User extends Authenticatable
     {
         return $this->hasMany(Review::class, 'user_id', 'user_id');
     }
+
+    // Bukan $this->notifications() (milik trait Notifiable bawaan Laravel); lihat model OrderNotification.
+    public function orderNotifications(): HasMany
+    {
+        return $this->hasMany(OrderNotification::class, 'user_id', 'user_id');
+    }
+
+    public function activityLogs(): HasMany
+    {
+        return $this->hasMany(ActivityLog::class, 'user_id', 'user_id');
+    }
 }
