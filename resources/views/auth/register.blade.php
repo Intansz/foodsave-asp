@@ -45,7 +45,6 @@
 
             <x-input-error :messages="$errors->get('password_confirmation')" class="mt-2" />
         </div>
-
         <div class="flex items-center justify-end mt-4">
             <a class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                 href="{{ route('login') }}">
@@ -56,5 +55,7 @@
                 {{ __('Register') }}
             </x-primary-button>
         </div>
+        <p class="mt-4 text-sm text-gray-600 text-center">Punya usaha kuliner? <a class="underline"
+                href="{{ route('register.mitra') }}">Daftar sebagai mitra</a></p>
     </form>
 </x-guest-layout>
