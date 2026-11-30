@@ -2,19 +2,27 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Product;
-use Illuminate\Http\Request;
 use App\Models\Category;
 use App\Models\MerchantLocation;
+use App\Models\Product;
+use Illuminate\Http\Request;
 
 class CatalogController extends Controller
 {
     public function index(Request $request)
     {
-        $request->validate([
+        // Catatan 2: harga maks harus >= harga min (hanya dicek bila keduanya diisi).
+        $rules = [
             'min_price' => ['nullable', 'numeric', 'min:0'],
             'max_price' => ['nullable', 'numeric', 'min:0'],
+        ];
+        if ($request->filled('min_price') && $request->filled('max_price')) {
+            $rules['max_price'][] = 'gte:min_price';
+        }
+        $request->validate($rules, [
+            'max_price.gte' => 'Harga maksimal harus lebih besar atau sama dengan harga minimum.',
         ]);
+
         $query = Product::tersedia()->with(['category', 'location.merchant']);
 
         if ($request->filled('q')) {
@@ -40,11 +48,17 @@ class CatalogController extends Controller
             $query->where('discount_price', '<=', $request->input('max_price'));
         }
 
+        // Catatan 1: dropdown wilayah hanya dari lokasi mitra terverifikasi dan akunnya aktif.
+        $wilayah = MerchantLocation::whereHas('merchant', function ($m) {
+            $m->where('verification_status', 'terverifikasi')
+                ->whereHas('user', fn($u) => $u->where('status', 'aktif'));
+        });
+
         return view('catalog.index', [
             'products'   => $query->orderByDesc('product_id')->paginate(12)->withQueryString(),
             'categories' => Category::orderBy('category_name')->get(),
-            'cities'     => MerchantLocation::select('city')->distinct()->orderBy('city')->pluck('city'),
-            'provinces'  => MerchantLocation::select('province')->distinct()->orderBy('province')->pluck('province'),
+            'cities'     => (clone $wilayah)->select('city')->distinct()->orderBy('city')->pluck('city'),
+            'provinces'  => (clone $wilayah)->select('province')->distinct()->orderBy('province')->pluck('province'),
         ]);
     }
 

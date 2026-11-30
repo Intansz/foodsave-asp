@@ -30,6 +30,11 @@
                 class="border-gray-300 rounded-md">
             <x-primary-button>Cari</x-primary-button>
         </form>
+        @if ($errors->has('min_price') || $errors->has('max_price'))
+            <div class="mb-4 p-3 bg-red-100 text-red-800 rounded">
+                {{ $errors->first('max_price') ?: $errors->first('min_price') }}
+            </div>
+        @endif
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @forelse ($products as $p)
