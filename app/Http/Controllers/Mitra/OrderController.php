@@ -7,6 +7,7 @@ use App\Models\Merchant;
 use App\Models\Product;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use App\Models\ServiceFee;
 
 class OrderController extends Controller
 {
@@ -28,7 +29,7 @@ class OrderController extends Controller
 
         return view('mitra.orders.index', compact('orders'));
     }
-    
+
     public function show(string $order)
     {
         $o = $this->merchant()->orders()
@@ -50,8 +51,24 @@ class OrderController extends Controller
 
             if ($request->input('action') === 'next') {
                 abort_unless(isset(self::NEXT[$o->order_status]), 422, 'Status pesanan tidak bisa dilanjutkan.');
-                $o->update(['order_status' => self::NEXT[$o->order_status]]);
-                return;
+                $new = self::NEXT[$o->order_status];
+                $o->update(['order_status' => $new]);
+
+                if ($new === 'selesai') {
+                    // Tarif komisi dibaca dari config/foodsave.php, satu tempat untuk seluruh kode aplikasi.
+                    $rate = (float) config('foodsave.commission_rate');
+
+                    ServiceFee::firstOrCreate(
+                        ['order_id' => $o->order_id],
+                        [
+                            'merchant_id'     => $o->merchant_id,
+                            'base_amount'     => $o->total_amount,
+                            'commission_rate' => $rate,
+                            'fee_amount'      => round($o->total_amount * $rate / 100, 2),
+                            'fee_status'      => 'belum_diselesaikan',
+                        ]
+                    );
+                }
             }
 
             abort_unless(in_array($o->order_status, ['dipesan', 'disiapkan'], true), 422, 'Pesanan tidak bisa dibatalkan.');
