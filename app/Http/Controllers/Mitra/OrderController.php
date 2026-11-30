@@ -7,6 +7,7 @@ use App\Models\Merchant;
 use App\Models\Product;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use App\Models\ServiceFee;
 
 class OrderController extends Controller
 {
@@ -28,7 +29,7 @@ class OrderController extends Controller
 
         return view('mitra.orders.index', compact('orders'));
     }
-    
+
     public function show(string $order)
     {
         $o = $this->merchant()->orders()
@@ -50,7 +51,22 @@ class OrderController extends Controller
 
             if ($request->input('action') === 'next') {
                 abort_unless(isset(self::NEXT[$o->order_status]), 422, 'Status pesanan tidak bisa dilanjutkan.');
-                $o->update(['order_status' => self::NEXT[$o->order_status]]);
+                $new = self::NEXT[$o->order_status];
+                $o->update(['order_status' => $new]);
+
+                if ($new === 'selesai') {
+                    // Komisi 5% dari subtotal; satu pesanan hanya satu baris (order_id unik).
+                    ServiceFee::firstOrCreate(
+                        ['order_id' => $o->order_id],
+                        [
+                            'merchant_id'     => $o->merchant_id,
+                            'base_amount'     => $o->total_amount,
+                            'commission_rate' => 5.00,
+                            'fee_amount'      => round($o->total_amount * 5.00 / 100, 2),
+                            'fee_status'      => 'belum_diselesaikan',
+                        ]
+                    );
+                }
                 return;
             }
 
