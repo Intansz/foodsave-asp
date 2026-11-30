@@ -22,3 +22,8 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Backup database (kredensial lokal dan hasil backup tidak di-commit)
+/scripts/backup/my.cnf
+/backups
+*.sql.gz
