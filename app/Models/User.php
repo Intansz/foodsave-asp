@@ -17,8 +17,8 @@ class User extends Authenticatable
     // Nama kolom mengikuti ERD (Bab IV): user_id dan password_hash.
     protected $primaryKey = 'user_id';
 
-    protected $fillable = ['role_id', 'name', 'email', 'password', 'status'];
-
+    protected $fillable = ['role_id', 'name', 'email', 'phone', 'password', 'status'];
+    
     protected $hidden = ['password_hash', 'remember_token'];
 
     protected function casts(): array
@@ -30,8 +30,8 @@ class User extends Authenticatable
     protected function password(): Attribute
     {
         return Attribute::make(
-            get: fn () => $this->attributes['password_hash'] ?? null,
-            set: fn ($value) => ['password_hash' => $value],
+            get: fn() => $this->attributes['password_hash'] ?? null,
+            set: fn($value) => ['password_hash' => $value],
         );
     }
 
