@@ -24,14 +24,18 @@ class RegisteredUserController extends Controller
     {
         $request->validate([
             'name' => ['required', 'string', 'max:100'],
-            'email' => ['required', 'string', 'lowercase', 'email', 'max:120', 'unique:'.User::class],
+            'email' => ['required', 'string', 'lowercase', 'email', 'max:120', 'unique:' . User::class],
+            'phone' => ['required', 'string', 'regex:/^(\+62|62|0)8[0-9]{8,11}$/'],
             'password' => ['required', 'confirmed', Rules\Password::defaults()],
+        ], [
+            'phone.regex' => 'Nomor HP tidak valid. Contoh: 081234567890.',
         ]);
 
         $user = User::create([
             'role_id' => Role::where('role_name', 'konsumen')->value('role_id'), // pendaftar baru = konsumen
             'name' => $request->name,
             'email' => $request->email,
+            'phone' => $request->phone,
             'password' => Hash::make($request->password),
         ]);
 
