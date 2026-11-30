@@ -4,10 +4,39 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-            <div class="bg-white p-6 shadow-sm sm:rounded-lg text-gray-900">
-                Halo, {{ auth()->user()->name }}. Anda masuk sebagai <b>admin</b>.
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-4">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <a href="{{ route('admin.merchants.index', ['status' => 'menunggu']) }}"
+                    class="bg-white p-4 shadow-sm sm:rounded-lg block">
+                    <div class="text-2xl font-bold">{{ $stats['mitra_menunggu'] }}</div>
+                    <div class="text-sm text-gray-500">Mitra menunggu verifikasi</div>
+                </a>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                    <div class="text-2xl font-bold">{{ $stats['mitra_terverifikasi'] }}</div>
+                    <div class="text-sm text-gray-500">Mitra terverifikasi</div>
+                </div>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                    <div class="text-2xl font-bold">{{ $stats['mitra_ditolak'] }}</div>
+                    <div class="text-sm text-gray-500">Mitra ditolak</div>
+                </div>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                    <div class="text-2xl font-bold">{{ $stats['produk_aktif'] }}</div>
+                    <div class="text-sm text-gray-500">Produk aktif</div>
+                </div>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                    <div class="text-2xl font-bold">{{ $stats['pesanan_total'] }}</div>
+                    <div class="text-sm text-gray-500">Total pesanan</div>
+                </div>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                    <div class="text-2xl font-bold">{{ $stats['pesanan_selesai'] }}</div>
+                    <div class="text-sm text-gray-500">Pesanan selesai</div>
+                </div>
+                <div class="bg-white p-4 shadow-sm sm:rounded-lg col-span-2">
+                    <div class="text-2xl font-bold">Rp {{ number_format($stats['komisi_belum'], 0, ',', '.') }}</div>
+                    <div class="text-sm text-gray-500">Komisi belum diselesaikan</div>
+                </div>
             </div>
+            <a class="text-indigo-600 text-sm" href="{{ route('admin.merchants.index') }}">Buka verifikasi mitra</a>
         </div>
     </div>
 </x-app-layout>

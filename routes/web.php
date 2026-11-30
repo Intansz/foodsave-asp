@@ -8,6 +8,8 @@ use App\Http\Controllers\Mitra\ProductController;
 use App\Http\Controllers\Mitra\OrderController as MitraOrderController;
 use App\Http\Controllers\Admin\MerchantController as AdminMerchantController;
 use App\Http\Controllers\Auth\MerchantRegistrationController;
+use App\Http\Controllers\Mitra\DashboardController as MitraDashboardController;
+use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -29,8 +31,8 @@ Route::middleware('auth')->group(function () {
 });
 
 Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn() => view('konsumen.dashboard'))->name('konsumen.dashboard');
-Route::middleware(['auth', 'role:mitra'])->get('/mitra', fn() => view('mitra.dashboard'))->name('mitra.dashboard');
-Route::middleware(['auth', 'role:admin'])->get('/admin', fn() => view('admin.dashboard'))->name('admin.dashboard');
+Route::middleware(['auth', 'role:mitra'])->get('/mitra', [MitraDashboardController::class, 'index'])->name('mitra.dashboard');
+Route::middleware(['auth', 'role:admin'])->get('/admin', [AdminDashboardController::class, 'index'])->name('admin.dashboard');
 Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->group(function () {
     Route::resource('products', ProductController::class)->except('show');
     Route::get('orders', [MitraOrderController::class, 'index'])->name('orders.index');
