@@ -27,6 +27,9 @@
                             Pesanan masuk
                         </x-nav-link>
                     @endif
+                    @if (auth()->user()->hasRole('admin'))
+                        <x-nav-link :href="route('admin.merchants.index')" :active="request()->routeIs('admin.merchants.*')">Verifikasi mitra</x-nav-link>
+                    @endif
                 </div>
             </div>
 

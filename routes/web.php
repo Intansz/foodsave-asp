@@ -6,6 +6,7 @@ use App\Http\Controllers\CatalogController;
 use App\Http\Controllers\Konsumen\OrderController;
 use App\Http\Controllers\Mitra\ProductController;
 use App\Http\Controllers\Mitra\OrderController as MitraOrderController;
+use App\Http\Controllers\Admin\MerchantController as AdminMerchantController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -44,6 +45,12 @@ Route::middleware(['auth', 'role:konsumen'])->prefix('konsumen')->name('konsumen
     Route::post('/produk/{product}/pesan', [OrderController::class, 'store'])->name('orders.store');
     Route::get('/pesanan', [OrderController::class, 'index'])->name('orders.index');
     Route::get('/pesanan/{order}', [OrderController::class, 'show'])->name('orders.show');
+});
+
+Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->group(function () {
+    Route::get('merchants', [AdminMerchantController::class, 'index'])->name('merchants.index');
+    Route::get('merchants/{merchant}', [AdminMerchantController::class, 'show'])->name('merchants.show');
+    Route::patch('merchants/{merchant}', [AdminMerchantController::class, 'update'])->name('merchants.update');
 });
 
 require __DIR__ . '/auth.php';
