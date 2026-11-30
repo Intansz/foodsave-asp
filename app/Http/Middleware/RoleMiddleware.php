@@ -15,7 +15,7 @@ class RoleMiddleware
     {
         $user = $request->user();
 
-        if (! $user || ! $user->hasRole(...$roles)) {
+        if (! $user || $user->status !== 'aktif' || ! $user->hasRole(...$roles)) {
             abort(403, 'Anda tidak memiliki akses ke halaman ini.');
         }
 

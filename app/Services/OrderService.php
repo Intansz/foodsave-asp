@@ -25,6 +25,7 @@ class OrderService
                 $product->status !== 'aktif'
                 || $product->pickup_deadline->isPast()
                 || $product->location->merchant->verification_status !== 'terverifikasi'
+                || $product->location->merchant->user->status !== 'aktif'
             ) {
                 throw ValidationException::withMessages(['quantity' => 'Produk ini sudah tidak tersedia.']);
             }

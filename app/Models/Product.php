@@ -12,8 +12,16 @@ class Product extends Model
     protected $primaryKey = 'product_id';
 
     protected $fillable = [
-        'location_id', 'category_id', 'product_name', 'description', 'photo_url',
-        'normal_price', 'discount_price', 'stock', 'pickup_deadline', 'status',
+        'location_id',
+        'category_id',
+        'product_name',
+        'description',
+        'photo_url',
+        'normal_price',
+        'discount_price',
+        'stock',
+        'pickup_deadline',
+        'status',
     ];
 
     protected function casts(): array
@@ -31,7 +39,15 @@ class Product extends Model
     {
         return $query->where('status', 'aktif')
             ->where('stock', '>', 0)
-            ->where('pickup_deadline', '>', now());
+            ->where('pickup_deadline', '>', now())
+            ->dariMitraAktif();
+    }
+
+    public function scopeDariMitraAktif(Builder $query): Builder
+    {
+        return $query->whereHas('location.merchant', fn($m) => $m
+            ->where('verification_status', 'terverifikasi')
+            ->whereHas('user', fn($u) => $u->where('status', 'aktif')));
     }
 
     public function location(): BelongsTo
