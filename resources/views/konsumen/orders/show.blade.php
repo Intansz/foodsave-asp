@@ -12,9 +12,15 @@
                 <p>Status: <b>{{ $order->order_status }}</b></p>
                 <ul class="divide-y">
                     @foreach ($order->items as $item)
-                        <li class="py-2 flex justify-between">
-                            <span>{{ $item->product->product_name }} × {{ $item->quantity }}</span>
-                            <span>Rp {{ number_format($item->subtotal, 0, ',', '.') }}</span>
+                        <li class="py-2">
+                            <div class="flex justify-between">
+                                <span>{{ $item->product->product_name }} × {{ $item->quantity }}</span>
+                                <span>Rp {{ number_format($item->subtotal, 0, ',', '.') }}</span>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                Ambil di {{ $item->product->location->address }}, {{ $item->product->location->city }}
+                                sebelum {{ $item->product->pickup_deadline->format('d M Y H:i') }}
+                            </div>
                         </li>
                     @endforeach
                 </ul>

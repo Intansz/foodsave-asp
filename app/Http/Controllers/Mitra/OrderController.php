@@ -28,6 +28,16 @@ class OrderController extends Controller
 
         return view('mitra.orders.index', compact('orders'));
     }
+    
+    public function show(string $order)
+    {
+        $o = $this->merchant()->orders()
+            ->whereKey($order)
+            ->with(['user', 'items.product.location'])
+            ->firstOrFail();   // pesanan mitra lain menghasilkan 404
+
+        return view('mitra.orders.show', ['order' => $o]);
+    }
 
     public function update(Request $request, string $order)
     {

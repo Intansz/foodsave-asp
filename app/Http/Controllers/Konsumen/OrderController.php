@@ -25,7 +25,7 @@ class OrderController extends Controller
     public function index(Request $request)
     {
         $orders = Order::where('user_id', $request->user()->user_id)
-            ->with('merchant')
+            ->with(['merchant', 'items.product.location'])
             ->orderByDesc('order_id')
             ->get();
 
@@ -36,7 +36,7 @@ class OrderController extends Controller
     {
         abort_unless((int) $order->user_id === (int) $request->user()->user_id, 403);
 
-        $order->load(['items.product', 'merchant']);
+        $order->load(['items.product.location', 'merchant']);
 
         return view('konsumen.orders.show', compact('order'));
     }
