@@ -41,4 +41,9 @@ class Merchant extends Model
     {
         return $this->hasMany(ServiceFee::class, 'merchant_id', 'merchant_id');
     }
+
+    public function feePayments(): HasMany
+    {
+        return $this->hasMany(FeePayment::class, 'merchant_id', 'merchant_id');
+    }
 }

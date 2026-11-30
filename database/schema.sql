@@ -12,7 +12,7 @@ USE foodsave_asp;
 
 SET FOREIGN_KEY_CHECKS = 0;
 DROP VIEW IF EXISTS v_rekap_komisi_mitra;
-DROP TABLE IF EXISTS activity_logs, notifications, service_fees, reviews, order_items, orders, products, categories, merchant_locations, merchants, users, roles;
+DROP TABLE IF EXISTS activity_logs, notifications, service_fees, fee_payments, reviews, order_items, orders, products, categories, merchant_locations, merchants, users, roles;
 SET FOREIGN_KEY_CHECKS = 1;
 
 -- ============================================================
@@ -168,12 +168,42 @@ CREATE TABLE reviews (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 
+-- fee_payments: setoran komisi BULANAN dari mitra beserta bukti transfer (Subbab 3.6, US-11).
+-- Satu pembayaran dapat melunasi banyak service_fees (lewat service_fees.payment_id).
+-- Status: menunggu_verifikasi -> diterima / ditolak. Berkas bukti disimpan di disk privat, tidak ikut mysqldump.
+CREATE TABLE fee_payments (
+  payment_id   BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  merchant_id  BIGINT UNSIGNED NOT NULL,
+  periode      VARCHAR(7)      NOT NULL,   -- bulan tagihan YYYY-MM
+  amount       DECIMAL(12,2)   NOT NULL,   -- nominal yang ditransfer
+  proof_path   VARCHAR(255)    NOT NULL,   -- path relatif di disk privat
+  status       VARCHAR(25)     NOT NULL DEFAULT 'menunggu_verifikasi',
+  verified_by  BIGINT UNSIGNED NULL DEFAULT NULL,
+  verified_at  DATETIME NULL DEFAULT NULL,
+  note         VARCHAR(255)    NULL DEFAULT NULL,
+  created_at   TIMESTAMP NULL DEFAULT NULL,  -- waktu bukti diunggah
+  updated_at   TIMESTAMP NULL DEFAULT NULL,
+  PRIMARY KEY (payment_id),
+  UNIQUE KEY uq_fee_payments_payment_merchant (payment_id, merchant_id),
+  KEY idx_fee_payments_merchant_status (merchant_id, status),
+  KEY idx_fee_payments_periode (periode),
+  KEY fee_payments_verified_by_foreign (verified_by),
+  CONSTRAINT fee_payments_merchant_id_foreign FOREIGN KEY (merchant_id) REFERENCES merchants (merchant_id) ON DELETE RESTRICT ON UPDATE CASCADE,
+  CONSTRAINT fee_payments_verified_by_foreign FOREIGN KEY (verified_by) REFERENCES users (user_id) ON DELETE RESTRICT ON UPDATE CASCADE,
+  CONSTRAINT chk_fee_payments_periode CHECK (periode REGEXP '^[0-9]{4}-(0[1-9]|1[0-2])$'),
+  CONSTRAINT chk_fee_payments_amount CHECK (amount > 0),
+  CONSTRAINT chk_fee_payments_status CHECK (status IN ('menunggu_verifikasi','diterima','ditolak')),
+  CONSTRAINT chk_fee_payments_verified CHECK ((status = 'menunggu_verifikasi' AND verified_by IS NULL AND verified_at IS NULL) OR (status IN ('diterima','ditolak') AND verified_by IS NOT NULL AND verified_at IS NOT NULL)),
+  CONSTRAINT chk_fee_payments_note CHECK (status <> 'ditolak' OR note IS NOT NULL)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- service_fees: biaya layanan 5% atas pesanan selesai (US-11, Bab 2.3.2 & 2.3.4).
 -- merchant_id = redundansi terkendali; FK komposit memastikan sama dengan orders.merchant_id.
 CREATE TABLE service_fees (
   fee_id           BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
   merchant_id      BIGINT UNSIGNED NOT NULL,
   order_id         BIGINT UNSIGNED NOT NULL,
+  payment_id       BIGINT UNSIGNED NULL DEFAULT NULL,   -- pembayaran yang melunasi (fee_payments)
   base_amount      DECIMAL(12,2)   NOT NULL,
   commission_rate  DECIMAL(5,2)    NOT NULL DEFAULT 5.00,
   fee_amount       DECIMAL(12,2)   NOT NULL,
@@ -185,8 +215,10 @@ CREATE TABLE service_fees (
   UNIQUE KEY uq_service_fees_order_id (order_id),
   KEY idx_service_fees_merchant_status (merchant_id, fee_status),
   KEY fk_service_fees_order_merchant (order_id, merchant_id),
+  KEY idx_service_fees_payment (payment_id, merchant_id),
   CONSTRAINT service_fees_merchant_id_foreign FOREIGN KEY (merchant_id) REFERENCES merchants (merchant_id) ON DELETE RESTRICT ON UPDATE CASCADE,
   CONSTRAINT fk_service_fees_order_merchant FOREIGN KEY (order_id, merchant_id) REFERENCES orders (order_id, merchant_id) ON DELETE RESTRICT ON UPDATE CASCADE,
+  CONSTRAINT fk_service_fees_payment_merchant FOREIGN KEY (payment_id, merchant_id) REFERENCES fee_payments (payment_id, merchant_id) ON DELETE RESTRICT ON UPDATE CASCADE,
   CONSTRAINT chk_service_fees_base CHECK (base_amount >= 0),
   CONSTRAINT chk_service_fees_rate CHECK (commission_rate >= 0 AND commission_rate <= 100),
   CONSTRAINT chk_service_fees_amount CHECK (fee_amount = ROUND(base_amount * commission_rate / 100, 2)),
@@ -250,7 +282,7 @@ GROUP BY m.merchant_id, m.business_name, DATE_FORMAT(o.order_date, '%Y-%m');
 -- ============================================================
 -- 2. DATA DUMMY (tanpa data pribadi nyata; semua akun memakai kata sandi uji FoodSaveUji2026)
 --    roles 3 | categories 7 | users 51 | merchants 30 | merchant_locations 34 | products 40
---    orders 45 | order_items 60 | reviews 22 | service_fees 30 | notifications 160 | activity_logs 208
+--    orders 45 | order_items 60 | reviews 22 | fee_payments 11 | service_fees 30 | notifications 160 | activity_logs 208
 -- ============================================================
 
 INSERT INTO roles (role_id, role_name, created_at, updated_at) VALUES
@@ -563,37 +595,50 @@ INSERT INTO reviews (review_id, order_id, user_id, rating, review_text, created_
   (21, 33, 37, 4, 'Enak, tapi sempat antre sebentar saat ambil.', '2026-11-07 18:00:00', '2026-11-07 18:00:00'),
   (22, 34, 38, 4, 'Lumayan banget untuk makan malam hemat.', '2026-11-13 07:00:00', '2026-11-13 07:00:00');
 
-INSERT INTO service_fees (fee_id, merchant_id, order_id, base_amount, commission_rate, fee_amount, fee_status, settled_at, created_at, updated_at) VALUES
-  (1, 3, 33, 22000, 5, 1100, 'diselesaikan', '2026-11-12 18:00:00', '2026-11-07 18:00:00', '2026-11-12 18:00:00'),
-  (2, 13, 2, 22500, 5, 1125, 'diselesaikan', '2026-11-12 22:00:00', '2026-11-07 22:00:00', '2026-11-12 22:00:00'),
-  (3, 16, 32, 18000, 5, 900, 'diselesaikan', '2026-11-13 22:00:00', '2026-11-08 22:00:00', '2026-11-13 22:00:00'),
-  (4, 4, 18, 14000, 5, 700, 'diselesaikan', '2026-11-14 02:00:00', '2026-11-09 02:00:00', '2026-11-14 02:00:00'),
-  (5, 16, 29, 7000, 5, 350, 'diselesaikan', '2026-11-14 11:00:00', '2026-11-09 11:00:00', '2026-11-14 11:00:00'),
-  (6, 17, 20, 20000, 5, 1000, 'diselesaikan', '2026-11-14 13:00:00', '2026-11-09 13:00:00', '2026-11-14 13:00:00'),
-  (7, 18, 36, 10000, 5, 500, 'diselesaikan', '2026-11-14 13:00:00', '2026-11-09 13:00:00', '2026-11-14 13:00:00'),
-  (8, 11, 22, 5000, 5, 250, 'diselesaikan', '2026-11-14 17:00:00', '2026-11-09 17:00:00', '2026-11-14 17:00:00'),
-  (9, 12, 43, 26000, 5, 1300, 'diselesaikan', '2026-11-15 03:00:00', '2026-11-10 03:00:00', '2026-11-15 03:00:00'),
-  (10, 25, 25, 8000, 5, 400, 'diselesaikan', '2026-11-15 08:00:00', '2026-11-10 08:00:00', '2026-11-15 08:00:00'),
-  (11, 18, 13, 20000, 5, 1000, 'belum_diselesaikan', NULL, '2026-11-11 11:00:00', '2026-11-11 11:00:00'),
-  (12, 14, 5, 15500, 5, 775, 'belum_diselesaikan', NULL, '2026-11-11 13:00:00', '2026-11-11 13:00:00'),
-  (13, 4, 23, 7500, 5, 375, 'belum_diselesaikan', NULL, '2026-11-11 20:00:00', '2026-11-11 20:00:00'),
-  (14, 21, 3, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-11 23:00:00', '2026-11-11 23:00:00'),
-  (15, 13, 9, 17500, 5, 875, 'belum_diselesaikan', NULL, '2026-11-12 11:00:00', '2026-11-12 11:00:00'),
-  (16, 21, 6, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-12 14:00:00', '2026-11-12 14:00:00'),
-  (17, 15, 10, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-12 16:00:00', '2026-11-12 16:00:00'),
-  (18, 22, 8, 17000, 5, 850, 'belum_diselesaikan', NULL, '2026-11-12 21:00:00', '2026-11-12 21:00:00'),
-  (19, 23, 34, 6000, 5, 300, 'belum_diselesaikan', NULL, '2026-11-13 05:00:00', '2026-11-13 05:00:00'),
-  (20, 8, 30, 24500, 5, 1225, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
-  (21, 6, 37, 16000, 5, 800, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
-  (22, 24, 38, 22500, 5, 1125, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
-  (23, 6, 45, 16000, 5, 800, 'belum_diselesaikan', NULL, '2026-11-13 23:00:00', '2026-11-13 23:00:00'),
-  (24, 10, 21, 31000, 5, 1550, 'belum_diselesaikan', NULL, '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
-  (25, 13, 26, 12500, 5, 625, 'belum_diselesaikan', NULL, '2026-11-14 11:00:00', '2026-11-14 11:00:00'),
-  (26, 1, 39, 10000, 5, 500, 'belum_diselesaikan', NULL, '2026-11-15 16:00:00', '2026-11-15 16:00:00'),
-  (27, 21, 35, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-15 21:00:00', '2026-11-15 21:00:00'),
-  (28, 5, 41, 7000, 5, 350, 'belum_diselesaikan', NULL, '2026-11-16 06:00:00', '2026-11-16 06:00:00'),
-  (29, 1, 17, 19000, 5, 950, 'belum_diselesaikan', NULL, '2026-11-16 09:00:00', '2026-11-16 09:00:00'),
-  (30, 9, 11, 10000, 5, 500, 'belum_diselesaikan', NULL, '2026-11-17 08:00:00', '2026-11-17 08:00:00');
+INSERT INTO fee_payments (payment_id, merchant_id, periode, amount, proof_path, status, verified_by, verified_at, note, created_at, updated_at) VALUES
+  (1, 3, '2026-11', 1100, 'bukti-komisi/mitra-3/bukti-1.jpg', 'diterima', 1, '2026-11-12 18:00:00', NULL, '2026-11-12 06:00:00', '2026-11-12 18:00:00'),
+  (2, 13, '2026-11', 1125, 'bukti-komisi/mitra-13/bukti-2.jpg', 'diterima', 1, '2026-11-12 22:00:00', NULL, '2026-11-12 10:00:00', '2026-11-12 22:00:00'),
+  (3, 16, '2026-11', 1250, 'bukti-komisi/mitra-16/bukti-3.jpg', 'ditolak', 1, '2026-11-13 03:00:00', 'Bukti transfer tidak terbaca. Mohon unggah ulang foto yang jelas.', '2026-11-12 17:00:00', '2026-11-13 03:00:00'),
+  (4, 4, '2026-11', 700, 'bukti-komisi/mitra-4/bukti-4.jpg', 'diterima', 1, '2026-11-14 02:00:00', NULL, '2026-11-13 14:00:00', '2026-11-14 02:00:00'),
+  (5, 16, '2026-11', 1250, 'bukti-komisi/mitra-16/bukti-5.jpg', 'diterima', 1, '2026-11-14 11:00:00', NULL, '2026-11-13 23:00:00', '2026-11-14 11:00:00'),
+  (6, 17, '2026-11', 1000, 'bukti-komisi/mitra-17/bukti-6.jpg', 'diterima', 1, '2026-11-14 13:00:00', NULL, '2026-11-14 01:00:00', '2026-11-14 13:00:00'),
+  (7, 18, '2026-11', 500, 'bukti-komisi/mitra-18/bukti-7.jpg', 'diterima', 1, '2026-11-14 13:00:00', NULL, '2026-11-14 01:00:00', '2026-11-14 13:00:00'),
+  (8, 11, '2026-11', 250, 'bukti-komisi/mitra-11/bukti-8.jpg', 'diterima', 1, '2026-11-14 17:00:00', NULL, '2026-11-14 05:00:00', '2026-11-14 17:00:00'),
+  (9, 12, '2026-11', 1300, 'bukti-komisi/mitra-12/bukti-9.jpg', 'diterima', 1, '2026-11-15 03:00:00', NULL, '2026-11-14 15:00:00', '2026-11-15 03:00:00'),
+  (10, 25, '2026-11', 400, 'bukti-komisi/mitra-25/bukti-10.jpg', 'diterima', 1, '2026-11-15 08:00:00', NULL, '2026-11-14 20:00:00', '2026-11-15 08:00:00'),
+  (11, 21, '2026-11', 2250, 'bukti-komisi/mitra-21/bukti-11.jpg', 'menunggu_verifikasi', NULL, NULL, NULL, '2026-11-17 22:00:00', '2026-11-17 22:00:00');
+
+INSERT INTO service_fees (fee_id, merchant_id, order_id, payment_id, base_amount, commission_rate, fee_amount, fee_status, settled_at, created_at, updated_at) VALUES
+  (1, 3, 33, 1, 22000, 5, 1100, 'diselesaikan', '2026-11-12 18:00:00', '2026-11-07 18:00:00', '2026-11-12 18:00:00'),
+  (2, 13, 2, 2, 22500, 5, 1125, 'diselesaikan', '2026-11-12 22:00:00', '2026-11-07 22:00:00', '2026-11-12 22:00:00'),
+  (3, 16, 32, 5, 18000, 5, 900, 'diselesaikan', '2026-11-14 11:00:00', '2026-11-08 22:00:00', '2026-11-14 11:00:00'),
+  (4, 4, 18, 4, 14000, 5, 700, 'diselesaikan', '2026-11-14 02:00:00', '2026-11-09 02:00:00', '2026-11-14 02:00:00'),
+  (5, 16, 29, 5, 7000, 5, 350, 'diselesaikan', '2026-11-14 11:00:00', '2026-11-09 11:00:00', '2026-11-14 11:00:00'),
+  (6, 17, 20, 6, 20000, 5, 1000, 'diselesaikan', '2026-11-14 13:00:00', '2026-11-09 13:00:00', '2026-11-14 13:00:00'),
+  (7, 18, 36, 7, 10000, 5, 500, 'diselesaikan', '2026-11-14 13:00:00', '2026-11-09 13:00:00', '2026-11-14 13:00:00'),
+  (8, 11, 22, 8, 5000, 5, 250, 'diselesaikan', '2026-11-14 17:00:00', '2026-11-09 17:00:00', '2026-11-14 17:00:00'),
+  (9, 12, 43, 9, 26000, 5, 1300, 'diselesaikan', '2026-11-15 03:00:00', '2026-11-10 03:00:00', '2026-11-15 03:00:00'),
+  (10, 25, 25, 10, 8000, 5, 400, 'diselesaikan', '2026-11-15 08:00:00', '2026-11-10 08:00:00', '2026-11-15 08:00:00'),
+  (11, 18, 13, NULL, 20000, 5, 1000, 'belum_diselesaikan', NULL, '2026-11-11 11:00:00', '2026-11-11 11:00:00'),
+  (12, 14, 5, NULL, 15500, 5, 775, 'belum_diselesaikan', NULL, '2026-11-11 13:00:00', '2026-11-11 13:00:00'),
+  (13, 4, 23, NULL, 7500, 5, 375, 'belum_diselesaikan', NULL, '2026-11-11 20:00:00', '2026-11-11 20:00:00'),
+  (14, 21, 3, 11, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-11 23:00:00', '2026-11-11 23:00:00'),
+  (15, 13, 9, NULL, 17500, 5, 875, 'belum_diselesaikan', NULL, '2026-11-12 11:00:00', '2026-11-12 11:00:00'),
+  (16, 21, 6, 11, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-12 14:00:00', '2026-11-12 14:00:00'),
+  (17, 15, 10, NULL, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-12 16:00:00', '2026-11-12 16:00:00'),
+  (18, 22, 8, NULL, 17000, 5, 850, 'belum_diselesaikan', NULL, '2026-11-12 21:00:00', '2026-11-12 21:00:00'),
+  (19, 23, 34, NULL, 6000, 5, 300, 'belum_diselesaikan', NULL, '2026-11-13 05:00:00', '2026-11-13 05:00:00'),
+  (20, 8, 30, NULL, 24500, 5, 1225, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
+  (21, 6, 37, NULL, 16000, 5, 800, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
+  (22, 24, 38, NULL, 22500, 5, 1125, 'belum_diselesaikan', NULL, '2026-11-13 14:00:00', '2026-11-13 14:00:00'),
+  (23, 6, 45, NULL, 16000, 5, 800, 'belum_diselesaikan', NULL, '2026-11-13 23:00:00', '2026-11-13 23:00:00'),
+  (24, 10, 21, NULL, 31000, 5, 1550, 'belum_diselesaikan', NULL, '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
+  (25, 13, 26, NULL, 12500, 5, 625, 'belum_diselesaikan', NULL, '2026-11-14 11:00:00', '2026-11-14 11:00:00'),
+  (26, 1, 39, NULL, 10000, 5, 500, 'belum_diselesaikan', NULL, '2026-11-15 16:00:00', '2026-11-15 16:00:00'),
+  (27, 21, 35, 11, 15000, 5, 750, 'belum_diselesaikan', NULL, '2026-11-15 21:00:00', '2026-11-15 21:00:00'),
+  (28, 5, 41, NULL, 7000, 5, 350, 'belum_diselesaikan', NULL, '2026-11-16 06:00:00', '2026-11-16 06:00:00'),
+  (29, 1, 17, NULL, 19000, 5, 950, 'belum_diselesaikan', NULL, '2026-11-16 09:00:00', '2026-11-16 09:00:00'),
+  (30, 9, 11, NULL, 10000, 5, 500, 'belum_diselesaikan', NULL, '2026-11-17 08:00:00', '2026-11-17 08:00:00');
 
 INSERT INTO notifications (notification_id, user_id, order_id, title, message, is_read, created_at, updated_at) VALUES
   (1, 37, 33, 'Pesanan dibuat', 'Pesanan FS-00033 berhasil dibuat. Ambil sebelum batas waktu pickup.', 1, '2026-11-07 15:00:00', '2026-11-07 15:00:00'),
@@ -979,6 +1024,7 @@ UNION ALL SELECT 'products', COUNT(*) FROM products
 UNION ALL SELECT 'orders', COUNT(*) FROM orders
 UNION ALL SELECT 'order_items', COUNT(*) FROM order_items
 UNION ALL SELECT 'reviews', COUNT(*) FROM reviews
+UNION ALL SELECT 'fee_payments', COUNT(*) FROM fee_payments
 UNION ALL SELECT 'service_fees', COUNT(*) FROM service_fees
 UNION ALL SELECT 'notifications', COUNT(*) FROM notifications
 UNION ALL SELECT 'activity_logs', COUNT(*) FROM activity_logs;
@@ -997,6 +1043,10 @@ UNION ALL SELECT 'pesanan: merchant_id berbeda dari mitra pemilik item', COUNT(*
 UNION ALL SELECT 'item pesanan lintas mitra dalam satu pesanan', COUNT(*) FROM (
   SELECT i.order_id FROM order_items i JOIN products p ON p.product_id = i.product_id JOIN merchant_locations l ON l.location_id = p.location_id
   GROUP BY i.order_id HAVING COUNT(DISTINCT l.merchant_id) > 1) x
+UNION ALL SELECT 'biaya lunas tanpa pembayaran diterima', COUNT(*) FROM service_fees f LEFT JOIN fee_payments p ON p.payment_id = f.payment_id WHERE f.fee_status = 'diselesaikan' AND (p.payment_id IS NULL OR p.status <> 'diterima')
+UNION ALL SELECT 'biaya masih tertaut ke pembayaran ditolak', COUNT(*) FROM service_fees f JOIN fee_payments p ON p.payment_id = f.payment_id WHERE p.status = 'ditolak'
+UNION ALL SELECT 'settled_at berbeda dengan verified_at pembayaran', COUNT(*) FROM service_fees f JOIN fee_payments p ON p.payment_id = f.payment_id WHERE f.fee_status = 'diselesaikan' AND f.settled_at <> p.verified_at
+UNION ALL SELECT 'nominal pembayaran diterima != jumlah biayanya', COUNT(*) FROM fee_payments p WHERE p.status = 'diterima' AND p.amount <> (SELECT COALESCE(SUM(f.fee_amount), 0) FROM service_fees f WHERE f.payment_id = p.payment_id)
 UNION ALL SELECT 'biaya layanan pada pesanan belum selesai', COUNT(*) FROM service_fees f JOIN orders o ON o.order_id = f.order_id WHERE o.order_status <> 'selesai'
 UNION ALL SELECT 'pesanan selesai tanpa biaya layanan', COUNT(*) FROM orders o WHERE o.order_status = 'selesai' AND NOT EXISTS (SELECT 1 FROM service_fees f WHERE f.order_id = o.order_id)
 UNION ALL SELECT 'dasar komisi != total pesanan', COUNT(*) FROM service_fees f JOIN orders o ON o.order_id = f.order_id WHERE f.base_amount <> o.total_amount
@@ -1023,5 +1073,8 @@ FROM v_rekap_komisi_mitra;
 -- INSERT INTO merchants (user_id, business_name) VALUES (999, 'Mitra Tanpa Akun');                            -- FK tidak valid
 -- UPDATE service_fees SET fee_amount = 9999 WHERE fee_id = 1;                                               -- nominal != 5% dasar komisi
 -- UPDATE service_fees SET fee_status = 'diselesaikan', settled_at = NULL WHERE fee_id = 30;                  -- lunas tanpa tanggal
+-- UPDATE fee_payments SET status = 'ditolak', note = NULL WHERE payment_id = 3;                            -- ditolak tanpa alasan
+-- UPDATE fee_payments SET status = 'diterima' WHERE payment_id = 11;                                           -- diterima tanpa admin pemverifikasi
+-- UPDATE service_fees SET payment_id = 1 WHERE fee_id = 26;                                                    -- dilunasi pembayaran mitra lain
 -- UPDATE service_fees SET merchant_id = merchant_id + 1 WHERE fee_id = 1;                                    -- mitra beda dari pemilik pesanan
 -- INSERT INTO notifications (user_id, order_id, title, message) VALUES (32, 9999, 'Uji', 'Uji');           -- FK pesanan tidak valid

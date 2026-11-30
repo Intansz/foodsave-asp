@@ -74,6 +74,23 @@ class FoodSaveSeeder extends Seeder
         }, $data['reviews']), $now);
 
         // Tabel pendukung (US-05, US-10, US-11). Waktu disimpan sebagai "berapa jam yang lalu".
+
+        // Setoran komisi bulanan (dimasukkan sebelum service_fees karena service_fees.payment_id merujuk ke sini).
+        // periode = bulan pesanan terakhir yang dibayar; proof_path hanya contoh path, berkasnya tidak ada.
+        $this->insert('fee_payments', array_map(function ($p) use ($now, $orderDates) {
+            $created = $now->copy()->subHours($p['hours_ago']);
+            $verified = $p['verified_hours_ago'] === null ? null : $now->copy()->subHours($p['verified_hours_ago']);
+            $periode = $orderDates[$p['periode_order_id']]->format('Y-m');
+            unset($p['hours_ago'], $p['verified_hours_ago'], $p['periode_order_id']);
+
+            return $p + [
+                'periode' => $periode,
+                'verified_at' => $verified,
+                'created_at' => $created,
+                'updated_at' => $verified ?? $created,
+            ];
+        }, $data['fee_payments']), $now);
+
         $this->insert('service_fees', array_map(function ($f) use ($now) {
             $created = $now->copy()->subHours($f['hours_ago']);
             $settled = $f['settled_hours_ago'] === null ? null : $now->copy()->subHours($f['settled_hours_ago']);
