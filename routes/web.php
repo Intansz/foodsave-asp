@@ -37,6 +37,7 @@ Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->grou
     Route::resource('products', ProductController::class)->except('show');
     Route::get('orders', [MitraOrderController::class, 'index'])->name('orders.index');
     Route::patch('orders/{order}', [MitraOrderController::class, 'update'])->name('orders.update');
+    Route::get('orders/{order}', [MitraOrderController::class, 'show'])->name('orders.show');
 });
 
 Route::middleware('auth')->group(function () {

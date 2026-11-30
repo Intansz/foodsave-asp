@@ -24,7 +24,9 @@
                     <tbody>
                         @forelse ($orders as $o)
                             <tr class="border-t">
-                                <td class="px-4 py-3">{{ $o->order_code }}</td>
+                                <td class="px-4 py-3"><a class="text-indigo-600"
+                                        href="{{ route('mitra.orders.show', $o->order_id) }}">{{ $o->order_code }}</a>
+                                </td>
                                 <td class="px-4 py-3">{{ $o->user->name }}</td>
                                 <td class="px-4 py-3">
                                     @foreach ($o->items as $i)
