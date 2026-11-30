@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CatalogController;
 use App\Http\Controllers\Konsumen\OrderController;
 use App\Http\Controllers\Mitra\ProductController;
+use App\Http\Controllers\Mitra\OrderController as MitraOrderController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -25,11 +26,13 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
-Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn () => view('konsumen.dashboard'))->name('konsumen.dashboard');
-Route::middleware(['auth', 'role:mitra'])->get('/mitra', fn () => view('mitra.dashboard'))->name('mitra.dashboard');
-Route::middleware(['auth', 'role:admin'])->get('/admin', fn () => view('admin.dashboard'))->name('admin.dashboard');
+Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn() => view('konsumen.dashboard'))->name('konsumen.dashboard');
+Route::middleware(['auth', 'role:mitra'])->get('/mitra', fn() => view('mitra.dashboard'))->name('mitra.dashboard');
+Route::middleware(['auth', 'role:admin'])->get('/admin', fn() => view('admin.dashboard'))->name('admin.dashboard');
 Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->group(function () {
     Route::resource('products', ProductController::class)->except('show');
+    Route::get('orders', [MitraOrderController::class, 'index'])->name('orders.index');
+    Route::patch('orders/{order}', [MitraOrderController::class, 'update'])->name('orders.update');
 });
 
 Route::middleware('auth')->group(function () {
@@ -43,4 +46,4 @@ Route::middleware(['auth', 'role:konsumen'])->prefix('konsumen')->name('konsumen
     Route::get('/pesanan/{order}', [OrderController::class, 'show'])->name('orders.show');
 });
 
-require __DIR__.'/auth.php';
+require __DIR__ . '/auth.php';

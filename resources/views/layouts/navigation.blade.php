@@ -23,6 +23,9 @@
                         <x-nav-link :href="route('mitra.products.index')" :active="request()->routeIs('mitra.products.*')">
                             Produk saya
                         </x-nav-link>
+                        <x-nav-link :href="route('mitra.orders.index')" :active="request()->routeIs('mitra.orders.*')">
+                            Pesanan masuk
+                        </x-nav-link>
                     @endif
                 </div>
             </div>
