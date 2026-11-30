@@ -25,12 +25,26 @@ class FoodSaveSeeder extends Seeder
         $this->insert('roles', $data['roles'], $now);
         $this->insert('categories', $data['categories'], $now);
 
-        $this->insert('users', array_map(fn ($u) => $u + [
-            'password_hash' => $passwordHash,
-            'email_verified_at' => $now,
-        ], $data['users']), $now);
+        // created_hours_ago: akun dibuat sebelum aktivitas pertamanya (registrasi, verifikasi mitra, pesanan).
+        $this->insert('users', array_map(function ($u) use ($passwordHash, $now) {
+            $created = $now->copy()->subHours($u['created_hours_ago']);
+            unset($u['created_hours_ago']);
 
-        $this->insert('merchants', $data['merchants'], $now);
+            return $u + [
+                'password_hash' => $passwordHash,
+                'email_verified_at' => $created,
+                'created_at' => $created,
+                'updated_at' => $created,
+            ];
+        }, $data['users']), $now);
+
+        // Profil mitra dibuat bersamaan dengan akunnya.
+        $userCreated = array_column($data['users'], 'created_hours_ago', 'user_id');
+        $this->insert('merchants', array_map(function ($m) use ($userCreated, $now) {
+            $created = $now->copy()->subHours($userCreated[$m['user_id']]);
+
+            return $m + ['created_at' => $created, 'updated_at' => $created];
+        }, $data['merchants']), $now);
         $this->insert('merchant_locations', $data['merchant_locations'], $now);
 
         $this->insert('products', array_map(function ($p) use ($now) {
