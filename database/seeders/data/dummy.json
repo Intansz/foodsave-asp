@@ -49,357 +49,459 @@
    "role_id": 3,
    "name": "Admin FoodSave",
    "email": "admin@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000001",
+   "created_hours_ago": 720
   },
   {
    "user_id": 2,
    "role_id": 2,
    "name": "Ratna Wulandari",
    "email": "mitra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000002",
+   "created_hours_ago": 412
   },
   {
    "user_id": 3,
    "role_id": 2,
    "name": "Aminah Lubis",
    "email": "aminah.lubis@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000003",
+   "created_hours_ago": 408
   },
   {
    "user_id": 4,
    "role_id": 2,
    "name": "Hendri Saputra",
    "email": "hendri.saputra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000004",
+   "created_hours_ago": 404
   },
   {
    "user_id": 5,
    "role_id": 2,
    "name": "Yusrizal Hakim",
    "email": "yusrizal.hakim@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000005",
+   "created_hours_ago": 400
   },
   {
    "user_id": 6,
    "role_id": 2,
    "name": "Rina Marlina",
    "email": "rina.marlina@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000006",
+   "created_hours_ago": 396
   },
   {
    "user_id": 7,
    "role_id": 2,
    "name": "Ucok Siregar",
    "email": "ucok.siregar@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000007",
+   "created_hours_ago": 392
   },
   {
    "user_id": 8,
    "role_id": 2,
    "name": "Dedi Kurniawan",
    "email": "dedi.kurniawan@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000008",
+   "created_hours_ago": 388
   },
   {
    "user_id": 9,
    "role_id": 2,
    "name": "Linda Susanti",
    "email": "linda.susanti@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000009",
+   "created_hours_ago": 384
   },
   {
    "user_id": 10,
    "role_id": 2,
    "name": "Fitri Handayani",
    "email": "fitri.handayani@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000010",
+   "created_hours_ago": 380
   },
   {
    "user_id": 11,
    "role_id": 2,
    "name": "Rahmat Hidayat",
    "email": "rahmat.hidayat@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000011",
+   "created_hours_ago": 376
   },
   {
    "user_id": 12,
    "role_id": 2,
    "name": "Eko Prasetyo",
    "email": "eko.prasetyo@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000012",
+   "created_hours_ago": 372
   },
   {
    "user_id": 13,
    "role_id": 2,
    "name": "Nurhayati",
    "email": "nurhayati@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000013",
+   "created_hours_ago": 368
   },
   {
    "user_id": 14,
    "role_id": 2,
    "name": "Marlina Sari",
    "email": "marlina.sari@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000014",
+   "created_hours_ago": 364
   },
   {
    "user_id": 15,
    "role_id": 2,
    "name": "Dewi Anggraini",
    "email": "dewi.anggraini@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000015",
+   "created_hours_ago": 360
   },
   {
    "user_id": 16,
    "role_id": 2,
    "name": "Eli Rosdiana",
    "email": "eli.rosdiana@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000016",
+   "created_hours_ago": 356
   },
   {
    "user_id": 17,
    "role_id": 2,
    "name": "Fajar Ramadhan",
    "email": "fajar.ramadhan@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000017",
+   "created_hours_ago": 352
   },
   {
    "user_id": 18,
    "role_id": 2,
    "name": "Syahrul Azhar",
    "email": "syahrul.azhar@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000018",
+   "created_hours_ago": 348
   },
   {
    "user_id": 19,
    "role_id": 2,
    "name": "Taufik Hidayah",
    "email": "taufik.hidayah@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000019",
+   "created_hours_ago": 344
   },
   {
    "user_id": 20,
    "role_id": 2,
    "name": "Wahyu Nugroho",
    "email": "wahyu.nugroho@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000020",
+   "created_hours_ago": 340
   },
   {
    "user_id": 21,
    "role_id": 2,
    "name": "Ayu Lestari",
    "email": "ayu.lestari@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000021",
+   "created_hours_ago": 336
   },
   {
    "user_id": 22,
    "role_id": 2,
    "name": "Yani Mulyani",
    "email": "yani.mulyani@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000022",
+   "created_hours_ago": 332
   },
   {
    "user_id": 23,
    "role_id": 2,
    "name": "Imam Santoso",
    "email": "imam.santoso@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000023",
+   "created_hours_ago": 328
   },
   {
    "user_id": 24,
    "role_id": 2,
    "name": "Mardiana",
    "email": "mardiana@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000024",
+   "created_hours_ago": 324
   },
   {
    "user_id": 25,
    "role_id": 2,
    "name": "Darwis Putra",
    "email": "darwis.putra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000025",
+   "created_hours_ago": 320
   },
   {
    "user_id": 26,
    "role_id": 2,
    "name": "Lestari Ningsih",
    "email": "lestari.ningsih@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000026",
+   "created_hours_ago": 316
   },
   {
    "user_id": 27,
    "role_id": 2,
    "name": "Bayu Aji",
    "email": "bayu.aji@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000027",
+   "created_hours_ago": 75
   },
   {
    "user_id": 28,
    "role_id": 2,
    "name": "Hendra Gunawan",
    "email": "hendra.gunawan@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000028",
+   "created_hours_ago": 76
   },
   {
    "user_id": 29,
    "role_id": 2,
    "name": "Sumarni",
    "email": "sumarni@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000029",
+   "created_hours_ago": 77
   },
   {
    "user_id": 30,
    "role_id": 2,
    "name": "Dian Permata",
    "email": "dian.permata@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000030",
+   "created_hours_ago": 312
   },
   {
    "user_id": 31,
    "role_id": 2,
    "name": "Zulkifli",
    "email": "zulkifli@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000031",
+   "created_hours_ago": 79
   },
   {
    "user_id": 32,
    "role_id": 1,
    "name": "Aulia Rahmadani",
    "email": "konsumen@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000032",
+   "created_hours_ago": 143
   },
   {
    "user_id": 33,
    "role_id": 1,
    "name": "Rizky Pratama",
    "email": "rizky.pratama@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000033",
+   "created_hours_ago": 90
   },
   {
    "user_id": 34,
    "role_id": 1,
    "name": "Nabila Putri",
    "email": "nabila.putri@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000034",
+   "created_hours_ago": 192
   },
   {
    "user_id": 35,
    "role_id": 1,
    "name": "Dimas Aditya",
    "email": "dimas.aditya@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000035",
+   "created_hours_ago": 224
   },
   {
    "user_id": 36,
    "role_id": 1,
    "name": "Salsabila Azzahra",
    "email": "salsabila.azzahra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000036",
+   "created_hours_ago": 259
   },
   {
    "user_id": 37,
    "role_id": 1,
    "name": "Fikri Ramadhan",
    "email": "fikri.ramadhan@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000037",
+   "created_hours_ago": 293
   },
   {
    "user_id": 38,
    "role_id": 1,
    "name": "Putri Maharani",
    "email": "putri.maharani@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000038",
+   "created_hours_ago": 295
   },
   {
    "user_id": 39,
    "role_id": 1,
    "name": "Andika Saputra",
    "email": "andika.saputra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000039",
+   "created_hours_ago": 264
   },
   {
    "user_id": 40,
    "role_id": 1,
    "name": "Nur Aini",
    "email": "nur.aini@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000040",
+   "created_hours_ago": 72
   },
   {
    "user_id": 41,
    "role_id": 1,
    "name": "Bagas Firmansyah",
    "email": "bagas.firmansyah@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000041",
+   "created_hours_ago": 255
   },
   {
    "user_id": 42,
    "role_id": 1,
    "name": "Citra Dewi",
    "email": "citra.dewi@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000042",
+   "created_hours_ago": 250
   },
   {
    "user_id": 43,
    "role_id": 1,
    "name": "Raka Mahendra",
    "email": "raka.mahendra@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000043",
+   "created_hours_ago": 256
   },
   {
    "user_id": 44,
    "role_id": 1,
    "name": "Tiara Oktaviani",
    "email": "tiara.oktaviani@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000044",
+   "created_hours_ago": 96
   },
   {
    "user_id": 45,
    "role_id": 1,
    "name": "Galih Prakoso",
    "email": "galih.prakoso@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000045",
+   "created_hours_ago": 83
   },
   {
    "user_id": 46,
    "role_id": 1,
    "name": "Mutiara Sari",
    "email": "mutiara.sari@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000046",
+   "created_hours_ago": 32
   },
   {
    "user_id": 47,
    "role_id": 1,
    "name": "Ilham Maulana",
    "email": "ilham.maulana@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000047",
+   "created_hours_ago": 37
   },
   {
    "user_id": 48,
    "role_id": 1,
    "name": "Sekar Ayu",
    "email": "sekar.ayu@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000048",
+   "created_hours_ago": 109
   },
   {
    "user_id": 49,
    "role_id": 1,
    "name": "Yoga Pratama",
    "email": "yoga.pratama@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000049",
+   "created_hours_ago": 258
   },
   {
    "user_id": 50,
    "role_id": 1,
    "name": "Wulan Safitri",
    "email": "wulan.safitri@foodsave.test",
-   "status": "aktif"
+   "status": "aktif",
+   "phone": "081200000050",
+   "created_hours_ago": 192
   },
   {
    "user_id": 51,
    "role_id": 1,
    "name": "Farhan Hakim",
    "email": "farhan.hakim@foodsave.test",
-   "status": "nonaktif"
+   "status": "nonaktif",
+   "phone": "081200000051",
+   "created_hours_ago": 189
   }
  ],
  "merchants": [
@@ -4259,183 +4361,183 @@
   {
    "log_id": 1,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Warung Nasi Bu Ratna",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Warung Nasi Bu Ratna",
    "hours_ago": 400
   },
   {
    "log_id": 2,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Dapur Mak Ngah Telanai",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dapur Mak Ngah Telanai",
    "hours_ago": 396
   },
   {
    "log_id": 3,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Pindang Patin Batanghari",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Pindang Patin Batanghari",
    "hours_ago": 392
   },
   {
    "log_id": 4,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Nasi Gemuk Kenali",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Nasi Gemuk Kenali",
    "hours_ago": 388
   },
   {
    "log_id": 5,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Kantin Mendalo Raya",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kantin Mendalo Raya",
    "hours_ago": 384
   },
   {
    "log_id": 6,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Ayam Penyet Pak Ucok",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Ayam Penyet Pak Ucok",
    "hours_ago": 380
   },
   {
    "log_id": 7,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Mie Ayam Pangsit Sungai Kambang",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Mie Ayam Pangsit Sungai Kambang",
    "hours_ago": 376
   },
   {
    "log_id": 8,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Dimsum Seberang Kita",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dimsum Seberang Kita",
    "hours_ago": 372
   },
   {
    "log_id": 9,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Dimsum Pagi Sore",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dimsum Pagi Sore",
    "hours_ago": 368
   },
   {
    "log_id": 10,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Roti Bakar Simpang Rimbo",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Roti Bakar Simpang Rimbo",
    "hours_ago": 364
   },
   {
    "log_id": 11,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Bakery Angso Duo",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Bakery Angso Duo",
    "hours_ago": 360
   },
   {
    "log_id": 12,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Toko Roti Telanaipura",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Toko Roti Telanaipura",
    "hours_ago": 356
   },
   {
    "log_id": 13,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Kue Basah Bu Eli",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kue Basah Bu Eli",
    "hours_ago": 352
   },
   {
    "log_id": 14,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Donat Kampus Mendalo",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Donat Kampus Mendalo",
    "hours_ago": 348
   },
   {
    "log_id": 15,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Es Cendol Tugu Juang",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Es Cendol Tugu Juang",
    "hours_ago": 344
   },
   {
    "log_id": 16,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Kedai Kopi Telanai",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kedai Kopi Telanai",
    "hours_ago": 340
   },
   {
    "log_id": 17,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Jus Segar Jelutung",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Jus Segar Jelutung",
    "hours_ago": 336
   },
   {
    "log_id": 18,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Martabak Telur Pasar Kota",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Martabak Telur Pasar Kota",
    "hours_ago": 332
   },
   {
    "log_id": 19,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Risoles & Pastel Bu Yani",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Risoles & Pastel Bu Yani",
    "hours_ago": 328
   },
   {
    "log_id": 20,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Roti Jala Kari Mak Cik",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Roti Jala Kari Mak Cik",
    "hours_ago": 324
   },
   {
    "log_id": 21,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Healthy Bowl Jambi",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Healthy Bowl Jambi",
    "hours_ago": 320
   },
   {
    "log_id": 22,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Salad Buah Segar Aurduri",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Salad Buah Segar Aurduri",
    "hours_ago": 316
   },
   {
    "log_id": 23,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Puding & Dessert Box Jambi",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Puding & Dessert Box Jambi",
    "hours_ago": 312
   },
   {
    "log_id": 24,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Brownies Kukus Ibu Dewi",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Brownies Kukus Ibu Dewi",
    "hours_ago": 308
   },
   {
    "log_id": 25,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menyetujui pendaftaran mitra Nasi Kotak Sayur Lestari",
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Nasi Kotak Sayur Lestari",
    "hours_ago": 304
   },
   {
    "log_id": 26,
    "user_id": 1,
-   "activity_type": "verify_merchant",
-   "description": "Admin menolak pendaftaran mitra Keripik Tempe Pak Dar",
+   "activity_type": "reject_merchant",
+   "description": "Admin menolak mitra Keripik Tempe Pak Dar",
    "hours_ago": 300
   },
   {
@@ -4447,1112 +4549,1266 @@
   },
   {
    "log_id": 28,
+   "user_id": 38,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 295
+  },
+  {
+   "log_id": 29,
+   "user_id": 37,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 293
+  },
+  {
+   "log_id": 30,
+   "user_id": 39,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 264
+  },
+  {
+   "log_id": 31,
+   "user_id": 36,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 259
+  },
+  {
+   "log_id": 32,
+   "user_id": 49,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 258
+  },
+  {
+   "log_id": 33,
    "user_id": 37,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00033",
    "hours_ago": 257
   },
   {
-   "log_id": 29,
+   "log_id": 34,
    "user_id": 4,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00033 menjadi disiapkan",
    "hours_ago": 256
   },
   {
-   "log_id": 30,
+   "log_id": 35,
+   "user_id": 43,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 256
+  },
+  {
+   "log_id": 36,
+   "user_id": 41,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 255
+  },
+  {
+   "log_id": 37,
    "user_id": 4,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00033 menjadi selesai",
    "hours_ago": 254
   },
   {
-   "log_id": 31,
+   "log_id": 38,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00002",
    "hours_ago": 253
   },
   {
-   "log_id": 32,
+   "log_id": 39,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00002 menjadi disiapkan",
    "hours_ago": 252
   },
   {
-   "log_id": 33,
+   "log_id": 40,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00002 menjadi selesai",
    "hours_ago": 250
   },
   {
-   "log_id": 34,
+   "log_id": 41,
+   "user_id": 42,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 250
+  },
+  {
+   "log_id": 42,
    "user_id": 36,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00032",
    "hours_ago": 229
   },
   {
-   "log_id": 35,
+   "log_id": 43,
    "user_id": 17,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00032 menjadi disiapkan",
    "hours_ago": 228
   },
   {
-   "log_id": 36,
+   "log_id": 44,
    "user_id": 17,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00032 menjadi selesai",
    "hours_ago": 226
   },
   {
-   "log_id": 37,
+   "log_id": 45,
    "user_id": 41,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00018",
    "hours_ago": 225
   },
   {
-   "log_id": 38,
+   "log_id": 46,
    "user_id": 5,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00018 menjadi disiapkan",
    "hours_ago": 224
   },
   {
-   "log_id": 39,
+   "log_id": 47,
+   "user_id": 35,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 224
+  },
+  {
+   "log_id": 48,
    "user_id": 5,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00018 menjadi selesai",
    "hours_ago": 222
   },
   {
-   "log_id": 40,
+   "log_id": 49,
    "user_id": 39,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00029",
    "hours_ago": 216
   },
   {
-   "log_id": 41,
+   "log_id": 50,
    "user_id": 17,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00029 menjadi disiapkan",
    "hours_ago": 215
   },
   {
-   "log_id": 42,
+   "log_id": 51,
    "user_id": 43,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00020",
    "hours_ago": 214
   },
   {
-   "log_id": 43,
+   "log_id": 52,
    "user_id": 42,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00036",
    "hours_ago": 214
   },
   {
-   "log_id": 44,
+   "log_id": 53,
    "user_id": 18,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00020 menjadi disiapkan",
    "hours_ago": 213
   },
   {
-   "log_id": 45,
+   "log_id": 54,
    "user_id": 17,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00029 menjadi selesai",
    "hours_ago": 213
   },
   {
-   "log_id": 46,
+   "log_id": 55,
    "user_id": 19,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00036 menjadi disiapkan",
    "hours_ago": 213
   },
   {
-   "log_id": 47,
+   "log_id": 56,
    "user_id": 18,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00020 menjadi selesai",
    "hours_ago": 211
   },
   {
-   "log_id": 48,
+   "log_id": 57,
    "user_id": 19,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00036 menjadi selesai",
    "hours_ago": 211
   },
   {
-   "log_id": 49,
+   "log_id": 58,
    "user_id": 49,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00022",
    "hours_ago": 210
   },
   {
-   "log_id": 50,
+   "log_id": 59,
    "user_id": 12,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00022 menjadi disiapkan",
    "hours_ago": 209
   },
   {
-   "log_id": 51,
+   "log_id": 60,
    "user_id": 12,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00022 menjadi selesai",
    "hours_ago": 207
   },
   {
-   "log_id": 52,
+   "log_id": 61,
    "user_id": 35,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00043",
    "hours_ago": 200
   },
   {
-   "log_id": 53,
+   "log_id": 62,
    "user_id": 1,
    "activity_type": "login",
    "description": "Admin masuk ke dashboard",
    "hours_ago": 200
   },
   {
-   "log_id": 54,
+   "log_id": 63,
    "user_id": 13,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00043 menjadi disiapkan",
    "hours_ago": 199
   },
   {
-   "log_id": 55,
+   "log_id": 64,
    "user_id": 13,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00043 menjadi selesai",
    "hours_ago": 197
   },
   {
-   "log_id": 56,
+   "log_id": 65,
    "user_id": 39,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00025",
    "hours_ago": 195
   },
   {
-   "log_id": 57,
+   "log_id": 66,
    "user_id": 26,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00025 menjadi disiapkan",
    "hours_ago": 194
   },
   {
-   "log_id": 58,
+   "log_id": 67,
    "user_id": 26,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00025 menjadi selesai",
    "hours_ago": 192
   },
   {
-   "log_id": 59,
+   "log_id": 68,
+   "user_id": 34,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 192
+  },
+  {
+   "log_id": 69,
+   "user_id": 50,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 192
+  },
+  {
+   "log_id": 70,
+   "user_id": 51,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 189
+  },
+  {
+   "log_id": 71,
    "user_id": 50,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00013",
    "hours_ago": 168
   },
   {
-   "log_id": 60,
+   "log_id": 72,
    "user_id": 19,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00013 menjadi disiapkan",
    "hours_ago": 167
   },
   {
-   "log_id": 61,
+   "log_id": 73,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00005",
    "hours_ago": 166
   },
   {
-   "log_id": 62,
+   "log_id": 74,
    "user_id": 15,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00005 menjadi disiapkan",
    "hours_ago": 165
   },
   {
-   "log_id": 63,
+   "log_id": 75,
    "user_id": 19,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00013 menjadi selesai",
    "hours_ago": 165
   },
   {
-   "log_id": 64,
+   "log_id": 76,
    "user_id": 15,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00005 menjadi selesai",
    "hours_ago": 163
   },
   {
-   "log_id": 65,
+   "log_id": 77,
    "user_id": 51,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00023",
    "hours_ago": 159
   },
   {
-   "log_id": 66,
+   "log_id": 78,
    "user_id": 5,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00023 menjadi disiapkan",
    "hours_ago": 158
   },
   {
-   "log_id": 67,
+   "log_id": 79,
    "user_id": 43,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00003",
    "hours_ago": 156
   },
   {
-   "log_id": 68,
+   "log_id": 80,
    "user_id": 5,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00023 menjadi selesai",
    "hours_ago": 156
   },
   {
-   "log_id": 69,
+   "log_id": 81,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00003 menjadi disiapkan",
    "hours_ago": 155
   },
   {
-   "log_id": 70,
+   "log_id": 82,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00003 menjadi selesai",
    "hours_ago": 153
   },
   {
-   "log_id": 71,
+   "log_id": 83,
    "user_id": 34,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00009",
    "hours_ago": 144
   },
   {
-   "log_id": 72,
+   "log_id": 84,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00009 menjadi disiapkan",
    "hours_ago": 143
   },
   {
-   "log_id": 73,
+   "log_id": 85,
+   "user_id": 32,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 143
+  },
+  {
+   "log_id": 86,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00006",
    "hours_ago": 141
   },
   {
-   "log_id": 74,
+   "log_id": 87,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00009 menjadi selesai",
    "hours_ago": 141
   },
   {
-   "log_id": 75,
+   "log_id": 88,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00006 menjadi disiapkan",
    "hours_ago": 140
   },
   {
-   "log_id": 76,
+   "log_id": 89,
    "user_id": 41,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00010",
    "hours_ago": 139
   },
   {
-   "log_id": 77,
+   "log_id": 90,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00006 menjadi selesai",
    "hours_ago": 138
   },
   {
-   "log_id": 78,
+   "log_id": 91,
    "user_id": 16,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00010 menjadi disiapkan",
    "hours_ago": 138
   },
   {
-   "log_id": 79,
+   "log_id": 92,
    "user_id": 16,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00010 menjadi selesai",
    "hours_ago": 136
   },
   {
-   "log_id": 80,
+   "log_id": 93,
    "user_id": 37,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00008",
    "hours_ago": 134
   },
   {
-   "log_id": 81,
+   "log_id": 94,
    "user_id": 23,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00008 menjadi disiapkan",
    "hours_ago": 133
   },
   {
-   "log_id": 82,
+   "log_id": 95,
    "user_id": 23,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00008 menjadi selesai",
    "hours_ago": 131
   },
   {
-   "log_id": 83,
+   "log_id": 96,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00034",
    "hours_ago": 126
   },
   {
-   "log_id": 84,
+   "log_id": 97,
    "user_id": 24,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00034 menjadi disiapkan",
    "hours_ago": 125
   },
   {
-   "log_id": 85,
+   "log_id": 98,
    "user_id": 24,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00034 menjadi selesai",
    "hours_ago": 123
   },
   {
-   "log_id": 86,
+   "log_id": 99,
    "user_id": 43,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00030",
    "hours_ago": 117
   },
   {
-   "log_id": 87,
+   "log_id": 100,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00037",
    "hours_ago": 117
   },
   {
-   "log_id": 88,
+   "log_id": 101,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00038",
    "hours_ago": 117
   },
   {
-   "log_id": 89,
+   "log_id": 102,
    "user_id": 9,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00030 menjadi disiapkan",
    "hours_ago": 116
   },
   {
-   "log_id": 90,
+   "log_id": 103,
    "user_id": 7,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00037 menjadi disiapkan",
    "hours_ago": 116
   },
   {
-   "log_id": 91,
+   "log_id": 104,
    "user_id": 25,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00038 menjadi disiapkan",
    "hours_ago": 116
   },
   {
-   "log_id": 92,
+   "log_id": 105,
    "user_id": 9,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00030 menjadi selesai",
    "hours_ago": 114
   },
   {
-   "log_id": 93,
+   "log_id": 106,
    "user_id": 7,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00037 menjadi selesai",
    "hours_ago": 114
   },
   {
-   "log_id": 94,
+   "log_id": 107,
    "user_id": 25,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00038 menjadi selesai",
    "hours_ago": 114
   },
   {
-   "log_id": 95,
+   "log_id": 108,
+   "user_id": 48,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 109
+  },
+  {
+   "log_id": 109,
    "user_id": 39,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00045",
    "hours_ago": 108
   },
   {
-   "log_id": 96,
+   "log_id": 110,
    "user_id": 32,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00021",
    "hours_ago": 107
   },
   {
-   "log_id": 97,
+   "log_id": 111,
    "user_id": 7,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00045 menjadi disiapkan",
    "hours_ago": 107
   },
   {
-   "log_id": 98,
+   "log_id": 112,
    "user_id": 11,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00021 menjadi disiapkan",
    "hours_ago": 106
   },
   {
-   "log_id": 99,
+   "log_id": 113,
    "user_id": 7,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00045 menjadi selesai",
    "hours_ago": 105
   },
   {
-   "log_id": 100,
+   "log_id": 114,
    "user_id": 11,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00021 menjadi selesai",
    "hours_ago": 104
   },
   {
-   "log_id": 101,
+   "log_id": 115,
    "user_id": 1,
    "activity_type": "login",
    "description": "Admin masuk ke dashboard",
    "hours_ago": 100
   },
   {
-   "log_id": 102,
+   "log_id": 116,
    "user_id": 49,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00026",
    "hours_ago": 96
   },
   {
-   "log_id": 103,
+   "log_id": 117,
+   "user_id": 44,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 96
+  },
+  {
+   "log_id": 118,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00026 menjadi disiapkan",
    "hours_ago": 95
   },
   {
-   "log_id": 104,
+   "log_id": 119,
    "user_id": 14,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00026 menjadi selesai",
    "hours_ago": 93
   },
   {
-   "log_id": 105,
+   "log_id": 120,
+   "user_id": 33,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 90
+  },
+  {
+   "log_id": 121,
    "user_id": 35,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00042",
    "hours_ago": 89
   },
   {
-   "log_id": 106,
+   "log_id": 122,
    "user_id": 35,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00042",
    "hours_ago": 87
   },
   {
-   "log_id": 107,
+   "log_id": 123,
+   "user_id": 45,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 83
+  },
+  {
+   "log_id": 124,
    "user_id": 38,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00014",
    "hours_ago": 79
   },
   {
-   "log_id": 108,
+   "log_id": 125,
    "user_id": 35,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00016",
    "hours_ago": 78
   },
   {
-   "log_id": 109,
+   "log_id": 126,
    "user_id": 38,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00014",
    "hours_ago": 77
   },
   {
-   "log_id": 110,
+   "log_id": 127,
    "user_id": 35,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00016",
    "hours_ago": 76
   },
   {
-   "log_id": 111,
+   "log_id": 128,
+   "user_id": 40,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 72
+  },
+  {
+   "log_id": 129,
    "user_id": 48,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00039",
    "hours_ago": 67
   },
   {
-   "log_id": 112,
+   "log_id": 130,
    "user_id": 2,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00039 menjadi disiapkan",
    "hours_ago": 66
   },
   {
-   "log_id": 113,
+   "log_id": 131,
    "user_id": 2,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00039 menjadi selesai",
    "hours_ago": 64
   },
   {
-   "log_id": 114,
+   "log_id": 132,
    "user_id": 48,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00035",
    "hours_ago": 62
   },
   {
-   "log_id": 115,
+   "log_id": 133,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00035 menjadi disiapkan",
    "hours_ago": 61
   },
   {
-   "log_id": 116,
+   "log_id": 134,
+   "user_id": 1,
+   "activity_type": "deactivate_merchant",
+   "description": "Admin menonaktifkan mitra Mie Ayam Pangsit Sungai Kambang",
+   "hours_ago": 60
+  },
+  {
+   "log_id": 135,
    "user_id": 45,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00015",
    "hours_ago": 59
   },
   {
-   "log_id": 117,
+   "log_id": 136,
    "user_id": 22,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00035 menjadi selesai",
    "hours_ago": 59
   },
   {
-   "log_id": 118,
+   "log_id": 137,
    "user_id": 45,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00015",
    "hours_ago": 57
   },
   {
-   "log_id": 119,
+   "log_id": 138,
    "user_id": 49,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00041",
    "hours_ago": 53
   },
   {
-   "log_id": 120,
+   "log_id": 139,
    "user_id": 6,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00041 menjadi disiapkan",
    "hours_ago": 52
   },
   {
-   "log_id": 121,
+   "log_id": 140,
    "user_id": 34,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00017",
    "hours_ago": 50
   },
   {
-   "log_id": 122,
+   "log_id": 141,
    "user_id": 6,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00041 menjadi selesai",
    "hours_ago": 50
   },
   {
-   "log_id": 123,
+   "log_id": 142,
    "user_id": 2,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00017 menjadi disiapkan",
    "hours_ago": 49
   },
   {
-   "log_id": 124,
+   "log_id": 143,
    "user_id": 2,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00017 menjadi selesai",
    "hours_ago": 47
   },
   {
-   "log_id": 125,
+   "log_id": 144,
    "user_id": 51,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00019",
    "hours_ago": 42
   },
   {
-   "log_id": 126,
+   "log_id": 145,
    "user_id": 51,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00019",
    "hours_ago": 40
   },
   {
-   "log_id": 127,
+   "log_id": 146,
+   "user_id": 47,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 37
+  },
+  {
+   "log_id": 147,
+   "user_id": 1,
+   "activity_type": "activate_merchant",
+   "description": "Admin mengaktifkan kembali mitra Mie Ayam Pangsit Sungai Kambang",
+   "hours_ago": 36
+  },
+  {
+   "log_id": 148,
+   "user_id": 46,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 32
+  },
+  {
+   "log_id": 149,
    "user_id": 1,
    "activity_type": "login",
    "description": "Admin masuk ke dashboard",
    "hours_ago": 30
   },
   {
-   "log_id": 128,
+   "log_id": 150,
    "user_id": 48,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00011",
    "hours_ago": 27
   },
   {
-   "log_id": 129,
+   "log_id": 151,
    "user_id": 10,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00011 menjadi disiapkan",
    "hours_ago": 26
   },
   {
-   "log_id": 130,
+   "log_id": 152,
    "user_id": 10,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00011 menjadi selesai",
    "hours_ago": 24
   },
   {
-   "log_id": 131,
+   "log_id": 153,
    "user_id": 42,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00028",
    "hours_ago": 14
   },
   {
-   "log_id": 132,
+   "log_id": 154,
    "user_id": 42,
    "activity_type": "cancel_order",
    "description": "Membatalkan pesanan FS-00028",
    "hours_ago": 12
   },
   {
-   "log_id": 133,
+   "log_id": 155,
    "user_id": 2,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Ayam Goreng Kremes",
    "hours_ago": 8
   },
   {
-   "log_id": 134,
+   "log_id": 156,
    "user_id": 2,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Rendang Daging",
    "hours_ago": 8
   },
   {
-   "log_id": 135,
+   "log_id": 157,
    "user_id": 3,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Gulai Ikan Patin",
    "hours_ago": 8
   },
   {
-   "log_id": 136,
+   "log_id": 158,
    "user_id": 3,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Pecel Lele",
    "hours_ago": 8
   },
   {
-   "log_id": 137,
+   "log_id": 159,
    "user_id": 4,
    "activity_type": "create_product",
    "description": "Menambahkan produk Pindang Patin Porsi Kecil",
    "hours_ago": 8
   },
   {
-   "log_id": 138,
+   "log_id": 160,
    "user_id": 4,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Pindang Tempoyak",
    "hours_ago": 8
   },
   {
-   "log_id": 139,
+   "log_id": 161,
    "user_id": 5,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Gemuk Lauk Telur",
    "hours_ago": 8
   },
   {
-   "log_id": 140,
+   "log_id": 162,
    "user_id": 5,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Gemuk Ayam Suwir",
    "hours_ago": 8
   },
   {
-   "log_id": 141,
+   "log_id": 163,
    "user_id": 6,
    "activity_type": "create_product",
    "description": "Menambahkan produk Paket Nasi Sayur Kantin",
    "hours_ago": 8
   },
   {
-   "log_id": 142,
+   "log_id": 164,
    "user_id": 7,
    "activity_type": "create_product",
    "description": "Menambahkan produk Ayam Penyet Sambal Ijo",
    "hours_ago": 8
   },
   {
-   "log_id": 143,
+   "log_id": 165,
    "user_id": 8,
    "activity_type": "create_product",
    "description": "Menambahkan produk Mie Ayam Pangsit Goreng",
    "hours_ago": 8
   },
   {
-   "log_id": 144,
+   "log_id": 166,
    "user_id": 9,
    "activity_type": "create_product",
    "description": "Menambahkan produk Dimsum Ayam Isi 4",
    "hours_ago": 8
   },
   {
-   "log_id": 145,
+   "log_id": 167,
    "user_id": 9,
    "activity_type": "create_product",
    "description": "Menambahkan produk Dimsum Udang Isi 4",
    "hours_ago": 8
   },
   {
-   "log_id": 146,
+   "log_id": 168,
    "user_id": 10,
    "activity_type": "create_product",
    "description": "Menambahkan produk Siomay Mix Isi 5",
    "hours_ago": 8
   },
   {
-   "log_id": 147,
+   "log_id": 169,
    "user_id": 10,
    "activity_type": "create_product",
    "description": "Menambahkan produk Bakpao Coklat",
    "hours_ago": 8
   },
   {
-   "log_id": 148,
+   "log_id": 170,
    "user_id": 11,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Bakar Coklat Keju",
    "hours_ago": 8
   },
   {
-   "log_id": 149,
+   "log_id": 171,
    "user_id": 11,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Bakar Srikaya",
    "hours_ago": 8
   },
   {
-   "log_id": 150,
+   "log_id": 172,
    "user_id": 12,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Sobek Original",
    "hours_ago": 8
   },
   {
-   "log_id": 151,
+   "log_id": 173,
    "user_id": 12,
    "activity_type": "create_product",
    "description": "Menambahkan produk Croissant Butter",
    "hours_ago": 8
   },
   {
-   "log_id": 152,
+   "log_id": 174,
    "user_id": 12,
    "activity_type": "create_product",
    "description": "Menambahkan produk Pastry Isi Ayam Keju",
    "hours_ago": 8
   },
   {
-   "log_id": 153,
+   "log_id": 175,
    "user_id": 13,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Tawar Gandum",
    "hours_ago": 8
   },
   {
-   "log_id": 154,
+   "log_id": 176,
    "user_id": 13,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Manis Aneka Isi 3",
    "hours_ago": 8
   },
   {
-   "log_id": 155,
+   "log_id": 177,
    "user_id": 14,
    "activity_type": "create_product",
    "description": "Menambahkan produk Kue Lapis Legit Potong",
    "hours_ago": 8
   },
   {
-   "log_id": 156,
+   "log_id": 178,
    "user_id": 14,
    "activity_type": "create_product",
    "description": "Menambahkan produk Onde-onde Isi 5",
    "hours_ago": 8
   },
   {
-   "log_id": 157,
+   "log_id": 179,
    "user_id": 15,
    "activity_type": "create_product",
    "description": "Menambahkan produk Donat Gula Isi 6",
    "hours_ago": 8
   },
   {
-   "log_id": 158,
+   "log_id": 180,
    "user_id": 15,
    "activity_type": "create_product",
    "description": "Menambahkan produk Donat Coklat Meses Isi 3",
    "hours_ago": 8
   },
   {
-   "log_id": 159,
+   "log_id": 181,
    "user_id": 16,
    "activity_type": "create_product",
    "description": "Menambahkan produk Es Cendol Durian Gelas",
    "hours_ago": 8
   },
   {
-   "log_id": 160,
+   "log_id": 182,
    "user_id": 16,
    "activity_type": "create_product",
    "description": "Menambahkan produk Es Cendol Pandan Gelas",
    "hours_ago": 8
   },
   {
-   "log_id": 161,
+   "log_id": 183,
    "user_id": 17,
    "activity_type": "create_product",
    "description": "Menambahkan produk Kopi Susu Gula Aren",
    "hours_ago": 8
   },
   {
-   "log_id": 162,
+   "log_id": 184,
    "user_id": 17,
    "activity_type": "create_product",
    "description": "Menambahkan produk Es Kopi Hitam Botol 250ml",
    "hours_ago": 8
   },
   {
-   "log_id": 163,
+   "log_id": 185,
    "user_id": 18,
    "activity_type": "create_product",
    "description": "Menambahkan produk Jus Alpukat",
    "hours_ago": 8
   },
   {
-   "log_id": 164,
+   "log_id": 186,
    "user_id": 18,
    "activity_type": "create_product",
    "description": "Menambahkan produk Jus Jeruk Segar",
    "hours_ago": 8
   },
   {
-   "log_id": 165,
+   "log_id": 187,
    "user_id": 19,
    "activity_type": "create_product",
    "description": "Menambahkan produk Martabak Telur Mini",
    "hours_ago": 8
   },
   {
-   "log_id": 166,
+   "log_id": 188,
    "user_id": 20,
    "activity_type": "create_product",
    "description": "Menambahkan produk Risoles Mayo Isi 5",
    "hours_ago": 8
   },
   {
-   "log_id": 167,
+   "log_id": 189,
    "user_id": 21,
    "activity_type": "create_product",
    "description": "Menambahkan produk Roti Jala + Kuah Kari",
    "hours_ago": 8
   },
   {
-   "log_id": 168,
+   "log_id": 190,
    "user_id": 22,
    "activity_type": "create_product",
    "description": "Menambahkan produk Healthy Bowl Ayam Panggang",
    "hours_ago": 8
   },
   {
-   "log_id": 169,
+   "log_id": 191,
    "user_id": 23,
    "activity_type": "create_product",
    "description": "Menambahkan produk Salad Buah Segar",
    "hours_ago": 8
   },
   {
-   "log_id": 170,
+   "log_id": 192,
    "user_id": 24,
    "activity_type": "create_product",
    "description": "Menambahkan produk Puding Coklat Vla",
    "hours_ago": 8
   },
   {
-   "log_id": 171,
+   "log_id": 193,
    "user_id": 25,
    "activity_type": "create_product",
    "description": "Menambahkan produk Brownies Kukus Potong",
    "hours_ago": 8
   },
   {
-   "log_id": 172,
+   "log_id": 194,
    "user_id": 26,
    "activity_type": "create_product",
    "description": "Menambahkan produk Nasi Kotak Sayur Lodeh",
    "hours_ago": 8
   },
   {
-   "log_id": 173,
+   "log_id": 195,
    "user_id": 41,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00004",
    "hours_ago": 3
   },
   {
-   "log_id": 174,
+   "log_id": 196,
    "user_id": 16,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00004 menjadi disiapkan",
    "hours_ago": 2
   },
   {
-   "log_id": 175,
+   "log_id": 197,
    "user_id": 46,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00031",
    "hours_ago": 2
   },
   {
-   "log_id": 176,
+   "log_id": 198,
    "user_id": 43,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00044",
    "hours_ago": 2
   },
   {
-   "log_id": 177,
+   "log_id": 199,
    "user_id": 1,
    "activity_type": "login",
    "description": "Admin masuk ke dashboard",
    "hours_ago": 2
   },
   {
-   "log_id": 178,
+   "log_id": 200,
    "user_id": 37,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00001",
    "hours_ago": 1
   },
   {
-   "log_id": 179,
+   "log_id": 201,
    "user_id": 47,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00007",
    "hours_ago": 1
   },
   {
-   "log_id": 180,
+   "log_id": 202,
    "user_id": 42,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00012",
    "hours_ago": 1
   },
   {
-   "log_id": 181,
+   "log_id": 203,
    "user_id": 41,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00024",
    "hours_ago": 1
   },
   {
-   "log_id": 182,
+   "log_id": 204,
    "user_id": 45,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00027",
    "hours_ago": 1
   },
   {
-   "log_id": 183,
+   "log_id": 205,
    "user_id": 19,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00031 menjadi disiapkan",
    "hours_ago": 1
   },
   {
-   "log_id": 184,
+   "log_id": 206,
    "user_id": 48,
    "activity_type": "create_order",
    "description": "Membuat pesanan FS-00040",
    "hours_ago": 1
   },
   {
-   "log_id": 185,
+   "log_id": 207,
    "user_id": 4,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00044 menjadi disiapkan",
    "hours_ago": 1
   },
   {
-   "log_id": 186,
+   "log_id": 208,
    "user_id": 23,
    "activity_type": "update_order_status",
    "description": "Mengubah status FS-00040 menjadi disiapkan",
