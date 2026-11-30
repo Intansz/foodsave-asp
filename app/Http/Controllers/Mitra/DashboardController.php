@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Mitra;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
+use App\Models\Product;
 
 class DashboardController extends Controller
 {
@@ -14,9 +15,13 @@ class DashboardController extends Controller
 
         $stats = null;
         if ($merchant->verification_status === 'terverifikasi') {
+            // Produk yang benar-benar sedang dijual: aktif, stok ada, belum lewat batas ambil.
+            $tersedia = fn() => Product::tersedia()
+                ->whereHas('location', fn($l) => $l->where('merchant_id', $merchant->merchant_id));
+
             $stats = [
-                'produk_aktif'    => $merchant->products()->where('products.status', 'aktif')->count(),
-                'total_stok'      => (int) $merchant->products()->where('products.status', 'aktif')->sum('products.stock'),
+                'produk_tersedia' => $tersedia()->count(),
+                'total_stok'      => (int) $tersedia()->sum('stock'),
                 'pesanan_baru'    => $merchant->orders()->where('order_status', 'dipesan')->count(),
                 'pesanan_proses'  => $merchant->orders()->where('order_status', 'disiapkan')->count(),
                 'pesanan_selesai' => $merchant->orders()->where('order_status', 'selesai')->count(),

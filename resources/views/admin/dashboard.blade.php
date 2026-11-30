@@ -20,8 +20,10 @@
                     <div class="text-sm text-gray-500">Mitra ditolak</div>
                 </div>
                 <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                    <div class="text-2xl font-bold">{{ $stats['produk_aktif'] }}</div>
-                    <div class="text-sm text-gray-500">Produk aktif</div>
+                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
+                        <div class="text-2xl font-bold">{{ $stats['produk_tersedia'] }}</div>
+                        <div class="text-sm text-gray-500">Produk tersedia</div>
+                    </div>
                 </div>
                 <div class="bg-white p-4 shadow-sm sm:rounded-lg">
                     <div class="text-2xl font-bold">{{ $stats['pesanan_total'] }}</div>
