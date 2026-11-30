@@ -34,6 +34,18 @@ class CommissionReport extends Model
         ];
     }
 
+    // Model ini memetakan VIEW (hasil hitungan), jadi tidak boleh disimpan atau dihapus.
+    // Update massal lewat query builder juga ditolak MySQL karena view memakai GROUP BY.
+    public function save(array $options = []): bool
+    {
+        throw new \LogicException('CommissionReport bersifat baca-saja (VIEW v_rekap_komisi_mitra).');
+    }
+
+    public function delete(): ?bool
+    {
+        throw new \LogicException('CommissionReport bersifat baca-saja (VIEW v_rekap_komisi_mitra).');
+    }
+
     public function merchant(): BelongsTo
     {
         return $this->belongsTo(Merchant::class, 'merchant_id', 'merchant_id');
