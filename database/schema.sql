@@ -11,6 +11,7 @@ CREATE DATABASE IF NOT EXISTS foodsave_asp CHARACTER SET utf8mb4 COLLATE utf8mb4
 USE foodsave_asp;
 
 SET FOREIGN_KEY_CHECKS = 0;
+DROP VIEW IF EXISTS v_rekap_komisi_mitra;
 DROP TABLE IF EXISTS activity_logs, notifications, service_fees, reviews, order_items, orders, products, categories, merchant_locations, merchants, users, roles;
 SET FOREIGN_KEY_CHECKS = 1;
 
@@ -222,6 +223,28 @@ CREATE TABLE activity_logs (
   KEY idx_activity_logs_type (activity_type),
   CONSTRAINT fk_activity_logs_user FOREIGN KEY (user_id) REFERENCES users (user_id) ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- v_rekap_komisi_mitra: rekap pesanan selesai per mitra per bulan, dasar tagihan komisi 5%
+-- (Bab 2.3.2 & 2.3.4, US-08, US-11). Pesanan selesai yang belum punya baris service_fees
+-- tetap dihitung dengan tarif default 5% dan ditandai di kolom pesanan_tanpa_biaya.
+CREATE VIEW v_rekap_komisi_mitra AS
+SELECT
+  m.merchant_id,
+  m.business_name,
+  DATE_FORMAT(o.order_date, '%Y-%m') AS periode,
+  COUNT(o.order_id) AS jumlah_pesanan_selesai,
+  SUM(o.total_amount) AS total_penjualan,
+  SUM(COALESCE(f.fee_amount, ROUND(o.total_amount * 5.00 / 100, 2))) AS total_komisi,
+  SUM(CASE WHEN f.fee_status = 'diselesaikan' THEN f.fee_amount ELSE 0 END) AS komisi_lunas,
+  SUM(COALESCE(f.fee_amount, ROUND(o.total_amount * 5.00 / 100, 2)))
+    - SUM(CASE WHEN f.fee_status = 'diselesaikan' THEN f.fee_amount ELSE 0 END) AS komisi_belum_lunas,
+  SUM(o.total_amount) - SUM(COALESCE(f.fee_amount, ROUND(o.total_amount * 5.00 / 100, 2))) AS hak_bersih_mitra,
+  SUM(CASE WHEN f.fee_id IS NULL THEN 1 ELSE 0 END) AS pesanan_tanpa_biaya
+FROM orders o
+JOIN merchants m ON m.merchant_id = o.merchant_id
+LEFT JOIN service_fees f ON f.order_id = o.order_id
+WHERE o.order_status = 'selesai'
+GROUP BY m.merchant_id, m.business_name, DATE_FORMAT(o.order_date, '%Y-%m');
 
 -- ============================================================
 -- 2. DATA DUMMY (tanpa data pribadi nyata; semua akun memakai kata sandi uji FoodSaveUji2026)
@@ -955,6 +978,13 @@ UNION ALL SELECT 'biaya layanan pada pesanan belum selesai', COUNT(*) FROM servi
 UNION ALL SELECT 'pesanan selesai tanpa biaya layanan', COUNT(*) FROM orders o WHERE o.order_status = 'selesai' AND NOT EXISTS (SELECT 1 FROM service_fees f WHERE f.order_id = o.order_id)
 UNION ALL SELECT 'dasar komisi != total pesanan', COUNT(*) FROM service_fees f JOIN orders o ON o.order_id = f.order_id WHERE f.base_amount <> o.total_amount
 UNION ALL SELECT 'notifikasi untuk pihak di luar pesanan', COUNT(*) FROM notifications n JOIN orders o ON o.order_id = n.order_id JOIN merchants m ON m.merchant_id = o.merchant_id WHERE n.user_id NOT IN (o.user_id, m.user_id);
+
+-- Rekap komisi per mitra (view). Total seluruh baris harus sama dengan pesanan selesai:
+-- 30 pesanan | penjualan 464500 | komisi 23225 | lunas 7625 | belum lunas 15600 | tanpa biaya 0
+SELECT * FROM v_rekap_komisi_mitra ORDER BY periode, total_komisi DESC;
+SELECT SUM(jumlah_pesanan_selesai) AS pesanan, SUM(total_penjualan) AS penjualan, SUM(total_komisi) AS komisi,
+       SUM(komisi_lunas) AS lunas, SUM(komisi_belum_lunas) AS belum_lunas, SUM(pesanan_tanpa_biaya) AS tanpa_biaya
+FROM v_rekap_komisi_mitra;
 
 -- ============================================================
 -- 4. UJI ATURAN DATA (opsional; setiap perintah di bawah HARUS GAGAL dengan error)
