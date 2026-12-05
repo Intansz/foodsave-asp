@@ -4,9 +4,6 @@
     </x-slot>
     <div class="py-12">
         <div class="max-w-3xl mx-auto sm:px-6 lg:px-8">
-            @if (session('success'))
-                <div class="mb-4 p-3 bg-green-100 text-green-800 rounded">{{ session('success') }}</div>
-            @endif
             <div class="bg-white p-6 shadow-sm sm:rounded-lg space-y-3">
                 <p>Mitra: <b>{{ $order->merchant->business_name }}</b></p>
                 <p>Status: <b>{{ $order->order_status }}</b></p>
