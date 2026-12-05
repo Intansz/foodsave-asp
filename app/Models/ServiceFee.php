@@ -10,7 +10,7 @@ class ServiceFee extends Model
     protected $primaryKey = 'fee_id';
 
     protected $fillable = [
-        'merchant_id', 'order_id', 'base_amount', 'commission_rate',
+        'merchant_id', 'order_id', 'payment_id', 'base_amount', 'commission_rate',
         'fee_amount', 'fee_status', 'settled_at',
     ];
 
@@ -32,5 +32,11 @@ class ServiceFee extends Model
     public function order(): BelongsTo
     {
         return $this->belongsTo(Order::class, 'order_id', 'order_id');
+    }
+
+    /** Pembayaran (bukti transfer bulanan) yang melunasi biaya ini; null jika belum diajukan. */
+    public function payment(): BelongsTo
+    {
+        return $this->belongsTo(FeePayment::class, 'payment_id', 'payment_id');
     }
 }
