@@ -12,11 +12,11 @@ export default {
                 brand: {
                     DEFAULT: '#1F6B2B',   // pasti
                     dark: '#175321',      // perkiraan, untuk hover
-                    soft: '#E6F4E6',      // perkiraan
+                    soft: '#E8F5E9',      // perkiraan
                 },
                 canvas: '#F2F8F2',        // pasti
-                danger: { DEFAULT: '#D61F1F', soft: '#FDE3E3' },  // perkiraan
-                info:   { DEFAULT: '#3B5BDB', soft: '#D6E0FF' },  // perkiraan
+                danger: { DEFAULT: '#D61F1F', soft: '#FBE2E3' },  // perkiraan
+                info:   { DEFAULT: '#3B5BDB', soft: '#D3E1FE' },  // perkiraan
                 warn:   { DEFAULT: '#C2410C', soft: '#FDE8D0' },  // perkiraan
                 ink:    { DEFAULT: '#1F2937', soft: '#6B7280' },  // perkiraan
             },

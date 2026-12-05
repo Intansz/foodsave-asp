@@ -13,7 +13,11 @@
 
 <body class="bg-canvas font-sans text-ink antialiased">
     <div class="flex min-h-screen flex-col">
-        @include('layouts.navigation')
+        @auth
+            @include('layouts.navigation')
+        @else
+            @include('layouts.partials.guest-nav')
+        @endauth
 
         @isset($header)
             <header class="border-b border-gray-200 bg-white">

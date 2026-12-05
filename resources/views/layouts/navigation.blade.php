@@ -1,11 +1,13 @@
 @php
     $user = auth()->user();
-    $links = [
-        ['Dashboard', route('dashboard'), ['dashboard', 'konsumen.dashboard', 'mitra.dashboard', 'admin.dashboard']],
-    ];
+    $links = [];
     if ($user->hasRole('konsumen')) {
         $links[] = ['Jelajahi', route('catalog.index'), ['catalog.*']];
+        $links[] = ['Cara Kerja', url('/') . '#cara-kerja', []];
         $links[] = ['Pesanan saya', route('konsumen.orders.index'), ['konsumen.orders.*']];
+    }
+    if ($user->hasRole('mitra') || $user->hasRole('admin')) {
+        $links[] = ['Dashboard', route('dashboard'), ['dashboard', 'mitra.dashboard', 'admin.dashboard']];
     }
     if ($user->hasRole('mitra')) {
         $links[] = ['Produk saya', route('mitra.products.index'), ['mitra.products.*']];
@@ -19,10 +21,9 @@
 <nav x-data="{ open: false, menu: false }" class="border-b border-gray-200 bg-white">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="flex h-16 items-center justify-between">
-            <div class="flex items-center gap-8">
-                <a href="{{ route('dashboard') }}" class="text-xl font-bold text-brand">FoodSave</a>
-
-                <div class="hidden items-center gap-1 sm:flex">
+            <div class="flex flex-1 items-center">
+                <a href="{{ route('dashboard') }}" class="shrink-0"><x-logo /></a>
+                <div class="flex-1 items-center justify-center gap-1 sm:flex">
                     @foreach ($links as [$label, $url, $patterns])
                         @php $active = request()->routeIs(...$patterns); @endphp
                         <a href="{{ $url }}" @class([
@@ -38,6 +39,8 @@
             <div class="relative hidden sm:block" @click.outside="menu = false">
                 <button type="button" @click="menu = ! menu"
                     class="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">
+                    <span
+                        class="flex h-8 w-8 items-center justify-center rounded-full bg-brand-soft text-sm font-semibold text-brand">{{ mb_substr($user->name, 0, 1) }}</span>
                     {{ $user->name }}
                     <svg class="h-4 w-4 text-ink-soft" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd"

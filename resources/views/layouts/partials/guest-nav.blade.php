@@ -1,19 +1,18 @@
 <header x-data="{ open: false }" class="border-b border-gray-200 bg-white">
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center gap-8">
-            <a href="{{ url('/') }}" class="text-xl font-bold text-brand">FoodSave</a>
-            <nav class="hidden items-center gap-1 sm:flex">
-                <a href="{{ route('catalog.index') }}"
-                    class="rounded-lg px-3 py-2 text-sm font-medium text-ink-soft transition hover:bg-gray-100 hover:text-ink">Jelajahi</a>
-                <a href="{{ url('/') }}#cara-kerja"
-                    class="rounded-lg px-3 py-2 text-sm font-medium text-ink-soft transition hover:bg-gray-100 hover:text-ink">Cara
-                    Kerja</a>
-            </nav>
-        </div>
+        <a href="{{ url('/') }}" class="shrink-0"><x-logo /></a>
+
+        <nav class="hidden flex-1 items-center justify-center gap-2 sm:flex">
+            <a href="{{ route('catalog.index') }}"
+                class="rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Jelajahi</a>
+            <a href="{{ url('/') }}#cara-kerja"
+                class="rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Cara Kerja</a>
+        </nav>
 
         <div class="hidden items-center gap-2 sm:flex">
-            <x-ui.button :href="route('login')" variant="secondary" size="sm">Masuk</x-ui.button>
-            <x-ui.button :href="route('register')" size="sm">Daftar</x-ui.button>
+            <x-ui.button :href="route('login')" size="sm">Masuk</x-ui.button>
+            <a href="{{ route('register') }}"
+                class="rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Daftar</a>
         </div>
 
         <button type="button" @click="open = ! open"
@@ -31,10 +30,11 @@
                 class="block rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Jelajahi</a>
             <a href="{{ url('/') }}#cara-kerja"
                 class="block rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Cara Kerja</a>
+            <a href="{{ route('register') }}"
+                class="block rounded-lg px-3 py-2 text-sm font-medium text-ink hover:bg-gray-100">Daftar</a>
         </div>
-        <div class="mt-3 flex gap-2">
-            <x-ui.button :href="route('login')" variant="secondary" size="sm" class="flex-1">Masuk</x-ui.button>
-            <x-ui.button :href="route('register')" size="sm" class="flex-1">Daftar</x-ui.button>
+        <div class="mt-3">
+            <x-ui.button :href="route('login')" size="sm" class="w-full">Masuk</x-ui.button>
         </div>
     </div>
 </header>
