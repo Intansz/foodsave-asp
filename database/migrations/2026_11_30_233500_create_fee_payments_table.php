@@ -31,7 +31,7 @@ return new class extends Migration
             $table->decimal('amount', 12, 2);                   // nominal yang ditransfer mitra
             $table->string('proof_path', 255);                  // path relatif di disk privat
             $table->string('status', 25)->default('menunggu_verifikasi');
-            $table->foreignId('verified_by')->nullable()->constrained('users', 'user_id')->restrictOnDelete()->cascadeOnUpdate();
+            $table->foreignId('verified_by')->nullable()->constrained('users', 'user_id')->restrictOnDelete();
             $table->dateTime('verified_at')->nullable();
             $table->string('note', 255)->nullable();            // wajib diisi jika ditolak
             $table->timestamps();                               // created_at = waktu bukti diunggah
