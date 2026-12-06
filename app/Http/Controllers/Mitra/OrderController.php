@@ -11,7 +11,7 @@ use App\Models\ServiceFee;
 
 class OrderController extends Controller
 {
-    private const NEXT = ['dipesan' => 'disiapkan', 'disiapkan' => 'selesai'];
+    private const NEXT = ['dipesan' => 'disiapkan', 'disiapkan' => 'siap_diambil', 'siap_diambil' => 'selesai'];
 
     private function merchant(): Merchant
     {
@@ -69,13 +69,13 @@ class OrderController extends Controller
                         ]
                     );
                 }
+            } else {
+                abort_unless(in_array($o->order_status, ['dipesan', 'disiapkan'], true), 422, 'Pesanan tidak bisa dibatalkan.');
+                foreach ($o->items as $item) {
+                    Product::whereKey($item->product_id)->increment('stock', $item->quantity);
+                }
+                $o->update(['order_status' => 'dibatalkan']);
             }
-
-            abort_unless(in_array($o->order_status, ['dipesan', 'disiapkan'], true), 422, 'Pesanan tidak bisa dibatalkan.');
-            foreach ($o->items as $item) {
-                Product::whereKey($item->product_id)->increment('stock', $item->quantity);
-            }
-            $o->update(['order_status' => 'dibatalkan']);
         });
 
         return back()->with('success', 'Status pesanan diperbarui.');
