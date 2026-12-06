@@ -22,7 +22,7 @@ class FoodSaveSeeder extends Seeder
         $now = now();
         $passwordHash = Hash::make('FoodSaveUji2026'); // dihitung sekali, dipakai semua akun
 
-        $this->insert('roles', $data['roles'], $now);
+        $this->call(RoleSeeder::class);
         $this->insert('categories', $data['categories'], $now);
 
         // created_hours_ago: akun dibuat sebelum aktivitas pertamanya (registrasi, verifikasi mitra, pesanan).

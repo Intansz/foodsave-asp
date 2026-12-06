@@ -2,6 +2,7 @@
 
 namespace Tests\Feature\Auth;
 
+use Database\Seeders\RoleSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -18,7 +19,7 @@ class RegistrationTest extends TestCase
 
     public function test_new_users_can_register(): void
     {
-        $this->seed(); // isi tabel roles; pendaftar baru otomatis jadi konsumen
+        $this->seed(RoleSeeder::class); // cukup tabel roles; pendaftar baru otomatis jadi konsumen
 
         $response = $this->post('/register', [
             'name' => 'Test User',
@@ -34,7 +35,7 @@ class RegistrationTest extends TestCase
 
     public function test_registration_requires_phone_number(): void
     {
-        $this->seed();
+        $this->seed(RoleSeeder::class);
 
         $response = $this->post('/register', [
             'name' => 'Test User',
