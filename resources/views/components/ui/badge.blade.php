@@ -3,6 +3,7 @@
     $map = [
         'dipesan' => ['Menunggu Konfirmasi', 'bg-warn-soft text-warn', 'clock'],
         'disiapkan' => ['Dikonfirmasi', 'bg-info-soft text-info', null],
+        'siap_diambil' => ['Siap Diambil', 'bg-brand-soft text-brand', null],
         'selesai' => ['Selesai', 'bg-brand-soft text-brand', 'check'],
         'dibatalkan' => ['Dibatalkan', 'bg-gray-200 text-gray-700', null],
         'menunggu' => ['Menunggu Verifikasi', 'bg-info-soft text-info', null],
