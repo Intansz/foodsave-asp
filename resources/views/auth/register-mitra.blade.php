@@ -1,77 +1,61 @@
 <x-guest-layout>
-    <h1 class="text-lg font-semibold text-gray-800 mb-1">Daftar sebagai mitra</h1>
-    <p class="text-sm text-gray-600 mb-4">Akun mitra diperiksa admin sebelum bisa menjual produk.</p>
+    <x-slot name="heading">
+        <h1 class="text-3xl font-bold text-ink">Daftar sebagai mitra</h1>
+        <p class="mt-2 text-ink-soft">Sudah punya akun? <a href="{{ route('login') }}"
+                class="font-semibold text-brand-dark hover:underline">Masuk</a></p>
+    </x-slot>
 
-    <form method="POST" action="{{ route('register.mitra') }}">
+    <form method="POST" action="{{ route('register.mitra') }}" class="space-y-5">
         @csrf
 
-        <div>
-            <x-input-label for="name" value="Nama penanggung jawab" />
-            <x-text-input id="name" class="block mt-1 w-full" type="text" name="name" :value="old('name')" required
-                autofocus />
-            <x-input-error :messages="$errors->get('name')" class="mt-2" />
-        </div>
+        <h2 class="text-base font-semibold text-ink">Data akun</h2>
 
-        <div class="mt-4">
-            <x-input-label for="email" value="Email" />
-            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')"
-                required />
-            <x-input-error :messages="$errors->get('email')" class="mt-2" />
-        </div>
+        <x-ui.field label="Nama lengkap" name="name" :required="true">
+            <x-ui.input id="name" type="text" name="name" :value="old('name')" required autofocus
+                autocomplete="name" />
+        </x-ui.field>
 
-        <div class="mt-4">
-            <x-input-label for="phone" value="Nomor HP" />
-            <x-text-input id="phone" class="block mt-1 w-full" type="tel" name="phone" :value="old('phone')"
-                placeholder="081234567890" required />
-            <x-input-error :messages="$errors->get('phone')" class="mt-2" />
-        </div>
+        <x-ui.field label="Email" name="email" :required="true">
+            <x-ui.input id="email" type="email" name="email" :value="old('email')" required
+                autocomplete="username" />
+        </x-ui.field>
 
-        <div class="mt-4">
-            <x-input-label for="business_name" value="Nama usaha" />
-            <x-text-input id="business_name" class="block mt-1 w-full" type="text" name="business_name"
-                :value="old('business_name')" required />
-            <x-input-error :messages="$errors->get('business_name')" class="mt-2" />
-        </div>
+        <x-ui.field label="Nomor HP" name="phone" :required="true" hint="Contoh: 081234567890">
+            <x-ui.input id="phone" type="tel" name="phone" :value="old('phone')" placeholder="081234567890"
+                required autocomplete="tel" />
+        </x-ui.field>
 
-        <div class="mt-4">
-            <x-input-label for="address" value="Alamat usaha (lokasi pickup)" />
-            <x-text-input id="address" class="block mt-1 w-full" type="text" name="address" :value="old('address')"
-                required />
-            <x-input-error :messages="$errors->get('address')" class="mt-2" />
-        </div>
+        <x-ui.field label="Kata sandi" name="password" :required="true">
+            <x-ui.input id="password" type="password" name="password" required autocomplete="new-password" />
+        </x-ui.field>
 
-        <div class="mt-4 grid grid-cols-2 gap-3">
-            <div>
-                <x-input-label for="city" value="Kota" />
-                <x-text-input id="city" class="block mt-1 w-full" type="text" name="city" :value="old('city')"
-                    required />
-                <x-input-error :messages="$errors->get('city')" class="mt-2" />
-            </div>
-            <div>
-                <x-input-label for="province" value="Provinsi" />
-                <x-text-input id="province" class="block mt-1 w-full" type="text" name="province" :value="old('province')"
-                    required />
-                <x-input-error :messages="$errors->get('province')" class="mt-2" />
-            </div>
-        </div>
-
-        <div class="mt-4">
-            <x-input-label for="password" value="Kata sandi" />
-            <x-text-input id="password" class="block mt-1 w-full" type="password" name="password" required
+        <x-ui.field label="Konfirmasi kata sandi" name="password_confirmation" :required="true">
+            <x-ui.input id="password_confirmation" type="password" name="password_confirmation" required
                 autocomplete="new-password" />
-            <x-input-error :messages="$errors->get('password')" class="mt-2" />
+        </x-ui.field>
+
+        <h2 class="border-t border-gray-200 pt-5 text-base font-semibold text-ink">Data usaha</h2>
+
+        <x-ui.field label="Nama usaha" name="business_name" :required="true">
+            <x-ui.input id="business_name" type="text" name="business_name" :value="old('business_name')" required />
+        </x-ui.field>
+
+        <x-ui.field label="Alamat usaha" name="address" :required="true">
+            <x-ui.input id="address" type="text" name="address" :value="old('address')" required
+                autocomplete="street-address" />
+        </x-ui.field>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+            <x-ui.field label="Kota" name="city" :required="true">
+                <x-ui.input id="city" type="text" name="city" :value="old('city')" required />
+            </x-ui.field>
+            <x-ui.field label="Provinsi" name="province" :required="true">
+                <x-ui.input id="province" type="text" name="province" :value="old('province')" required />
+            </x-ui.field>
         </div>
 
-        <div class="mt-4">
-            <x-input-label for="password_confirmation" value="Ulangi kata sandi" />
-            <x-text-input id="password_confirmation" class="block mt-1 w-full" type="password"
-                name="password_confirmation" required autocomplete="new-password" />
-        </div>
+        <p class="text-sm text-ink-soft">Setelah mendaftar, akunmu akan diperiksa oleh admin FoodSave.</p>
 
-        <div class="flex items-center justify-between mt-6">
-            <a class="underline text-sm text-gray-600 hover:text-gray-900" href="{{ route('register') }}">Daftar sebagai
-                konsumen</a>
-            <x-primary-button>Daftar mitra</x-primary-button>
-        </div>
+        <x-ui.button class="w-full">Daftar sebagai mitra</x-ui.button>
     </form>
 </x-guest-layout>
