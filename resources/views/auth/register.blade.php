@@ -20,7 +20,7 @@
 
         <x-ui.field label="Nomor HP" name="phone" :required="true" hint="Contoh: 081234567890">
             <x-ui.input id="phone" type="tel" name="phone" inputmode="numeric" :value="old('phone')"
-                placeholder="081234567890" required autocomplete="tel" /> required autocomplete="tel" />
+                placeholder="081234567890" required autocomplete="tel" />
         </x-ui.field>
 
         <x-ui.field label="Kata sandi" name="password" :required="true">
