@@ -21,8 +21,8 @@
         </x-ui.field>
 
         <x-ui.field label="Nomor HP" name="phone" :required="true" hint="Contoh: 081234567890">
-            <x-ui.input id="phone" type="tel" name="phone" :value="old('phone')" placeholder="081234567890"
-                required autocomplete="tel" />
+            <x-ui.input id="phone" type="tel" name="phone" inputmode="numeric" :value="old('phone')"
+                placeholder="081234567890" required autocomplete="tel"/>
         </x-ui.field>
 
         <x-ui.field label="Kata sandi" name="password" :required="true">
@@ -47,12 +47,26 @@
 
         <div class="grid gap-5 sm:grid-cols-2">
             <x-ui.field label="Kota" name="city" :required="true">
-                <x-ui.input id="city" type="text" name="city" :value="old('city')" required />
+                <x-ui.input id="city" type="text" name="city" :value="old('city')" list="daftar-kota"
+                    autocomplete="off" required />
+                <datalist id="daftar-kota">
+                    @foreach ($cities as $city)
+                        <option value="{{ $city }}"></option>
+                    @endforeach
+                </datalist>
             </x-ui.field>
             <x-ui.field label="Provinsi" name="province" :required="true">
-                <x-ui.input id="province" type="text" name="province" :value="old('province')" required />
+                <x-ui.input id="province" type="text" name="province" :value="old('province')" list="daftar-provinsi"
+                    autocomplete="off" required />
+                <datalist id="daftar-provinsi">
+                    @foreach ($provinces as $province)
+                        <option value="{{ $province }}"></option>
+                    @endforeach
+                </datalist>
             </x-ui.field>
         </div>
+        <p class="text-xs text-ink-soft">Pilih dari saran bila wilayahmu sudah ada, agar ejaan kota dan provinsi
+            seragam.</p>
 
         <p class="text-sm text-ink-soft">Setelah mendaftar, akunmu akan diperiksa oleh admin FoodSave.</p>
 
