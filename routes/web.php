@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\MerchantController as AdminMerchantController;
 use App\Http\Controllers\Auth\MerchantRegistrationController;
 use App\Http\Controllers\Mitra\DashboardController as MitraDashboardController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
+use App\Http\Controllers\Admin\SettlementController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\Mitra\TagihanController;
 
@@ -57,6 +58,10 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('merchants', [AdminMerchantController::class, 'index'])->name('merchants.index');
     Route::get('merchants/{merchant}', [AdminMerchantController::class, 'show'])->name('merchants.show');
     Route::patch('merchants/{merchant}', [AdminMerchantController::class, 'update'])->name('merchants.update');
+    Route::get('settlement', [SettlementController::class, 'index'])->name('settlement.index');
+    Route::get('settlement/{payment}', [SettlementController::class, 'show'])->whereNumber('payment')->name('settlement.show');
+    Route::get('settlement/{payment}/bukti', [SettlementController::class, 'bukti'])->whereNumber('payment')->name('settlement.bukti');
+    Route::patch('settlement/{payment}', [SettlementController::class, 'update'])->whereNumber('payment')->name('settlement.update');
 });
 
 Route::middleware('guest')->group(function () {

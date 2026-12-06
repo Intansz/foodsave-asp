@@ -16,6 +16,7 @@
     }
     if ($user->hasRole('admin')) {
         $links[] = ['Verifikasi mitra', route('admin.merchants.index'), ['admin.merchants.*']];
+        $links[] = ['Settlement', route('admin.settlement.index'), ['admin.settlement.*']];
     }
 @endphp
 
