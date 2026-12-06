@@ -23,7 +23,7 @@ class DashboardController extends Controller
                 'produk_tersedia' => $tersedia()->count(),
                 'total_stok'      => (int) $tersedia()->sum('stock'),
                 'pesanan_baru'    => $merchant->orders()->where('order_status', 'dipesan')->count(),
-                'pesanan_proses'  => $merchant->orders()->where('order_status', 'disiapkan')->count(),
+                'pesanan_proses'  => $merchant->orders()->whereIn('order_status', ['disiapkan', 'siap_diambil'])->count(),
                 'pesanan_selesai' => $merchant->orders()->where('order_status', 'selesai')->count(),
             ];
         }

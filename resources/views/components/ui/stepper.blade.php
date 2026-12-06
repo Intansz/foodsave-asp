@@ -3,7 +3,7 @@
     $langkah = ['Menunggu Konfirmasi', 'Dikonfirmasi', 'Siap Diambil', 'Selesai'];
     // Langkah terakhir yang sudah dicapai, menurut status di database.
     // 'Siap Diambil' (3) belum punya status sendiri; tambahkan di sini bila statusnya dibuat.
-    $dicapai = ['dipesan' => 1, 'disiapkan' => 2, 'selesai' => 4][$status] ?? 0;
+    $dicapai = ['dipesan' => 1, 'disiapkan' => 2, 'siap_diambil' => 3, 'selesai' => 4][$status] ?? 0;
 @endphp
 
 @if ($status === 'dibatalkan')

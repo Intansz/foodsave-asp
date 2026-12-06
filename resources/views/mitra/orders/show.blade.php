@@ -7,7 +7,7 @@
         <div class="max-w-3xl mx-auto sm:px-6 lg:px-8">
             <div class="bg-white p-6 shadow-sm sm:rounded-lg space-y-3">
                 <p>Pemesan: <b>{{ $order->user->name }}</b> · HP {{ $order->user->phone ?? '-' }}</p>
-                <p>Status: <b>{{ $order->order_status }}</b></p>
+                <p>Status: <x-ui.badge :status="$order->order_status" /></p>
                 <ul class="divide-y">
                     @foreach ($order->items as $item)
                         <li class="py-2">
