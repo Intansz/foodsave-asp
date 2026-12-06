@@ -20,6 +20,14 @@
                     </thead>
                     <tbody>
                         @forelse ($orders as $o)
+                            @php
+                                $labelNext =
+                                    [
+                                        'dipesan' => 'Konfirmasi pesanan',
+                                        'disiapkan' => 'Tandai siap diambil',
+                                        'siap_diambil' => 'Tandai selesai',
+                                    ][$o->order_status] ?? null;
+                            @endphp
                             <tr class="border-t">
                                 <td class="px-4 py-3"><a class="text-indigo-600"
                                         href="{{ route('mitra.orders.show', $o->order_id) }}">{{ $o->order_code }}</a>
@@ -33,27 +41,19 @@
                                     @endforeach
                                 </td>
                                 <td class="px-4 py-3">Rp {{ number_format($o->total_amount, 0, ',', '.') }}</td>
-                                <td class="px-4 py-3">{{ $o->order_status }}</td>
+                                <td class="px-4 py-3"><x-ui.badge :status="$o->order_status" /></td>
                                 <td class="px-4 py-3">
                                     <div class="flex gap-2">
-                                        @if ($o->order_status === 'dipesan')
+                                        @if ($labelNext)
                                             <form method="POST"
                                                 action="{{ route('mitra.orders.update', $o->order_id) }}">
                                                 @csrf @method('PATCH')
                                                 <input type="hidden" name="action" value="next">
-                                                <button class="px-3 py-1 bg-indigo-600 text-white rounded">Tandai
-                                                    disiapkan</button>
-                                            </form>
-                                        @elseif ($o->order_status === 'disiapkan')
-                                            <form method="POST"
-                                                action="{{ route('mitra.orders.update', $o->order_id) }}">
-                                                @csrf @method('PATCH')
-                                                <input type="hidden" name="action" value="next">
-                                                <button class="px-3 py-1 bg-green-600 text-white rounded">Tandai
-                                                    selesai</button>
+                                                <button
+                                                    class="px-3 py-1 bg-indigo-600 text-white rounded">{{ $labelNext }}</button>
                                             </form>
                                         @endif
-                                        @if (in_array($o->order_status, ['dipesan', 'disiapkan']))
+                                        @if (in_array($o->order_status, ['dipesan', 'disiapkan'], true))
                                             <form method="POST"
                                                 action="{{ route('mitra.orders.update', $o->order_id) }}"
                                                 onsubmit="return confirm('Batalkan pesanan ini?')">
