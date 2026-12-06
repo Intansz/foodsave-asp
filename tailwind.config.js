@@ -15,6 +15,7 @@ export default {
                     soft: '#E8F5E9',      // perkiraan
                 },
                 canvas: '#F2F8F2',        // pasti
+                sand: '#E8DCC4',   // pasti: latar lencana "Sisa N"
                 danger: { DEFAULT: '#D61F1F', soft: '#FBE2E3' },  // perkiraan
                 info:   { DEFAULT: '#3B5BDB', soft: '#D3E1FE' },  // perkiraan
                 warn:   { DEFAULT: '#C2410C', soft: '#FDE8D0' },  // perkiraan
