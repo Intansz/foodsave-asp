@@ -38,7 +38,10 @@
                     <div class="text-sm text-gray-500">Komisi belum diselesaikan</div>
                 </div>
             </div>
-            <a class="text-indigo-600 text-sm" href="{{ route('admin.merchants.index') }}">Buka verifikasi mitra</a>
+            <div class="flex gap-4 text-sm">
+                <a class="text-indigo-600" href="{{ route('admin.merchants.index') }}">Buka verifikasi mitra</a>
+                <a class="text-indigo-600" href="{{ route('admin.settlement.index') }}">Kelola settlement</a>
+            </div>
         </div>
     </div>
 </x-app-layout>
