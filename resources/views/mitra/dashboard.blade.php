@@ -1,50 +1,48 @@
 <x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">Dashboard mitra</h2>
-    </x-slot>
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <div class="mb-6 flex flex-wrap items-start justify-between gap-3">
+            <div>
+                <h1 class="text-2xl font-bold text-ink">Dashboard Mitra</h1>
+                <p class="mt-1 text-sm text-ink-soft">{{ $merchant->business_name }}</p>
+            </div>
+            <x-ui.badge :status="$merchant->verification_status" />
+        </div>
 
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-4">
-            <div class="bg-white p-6 shadow-sm sm:rounded-lg text-gray-900">
-                Halo, {{ auth()->user()->name }}. Usaha: <b>{{ $merchant->business_name }}</b>.
-                Status verifikasi: <b>{{ $merchant->verification_status }}</b>.
+        @if ($merchant->verification_status === 'menunggu')
+            <div role="status"
+                class="mb-6 rounded-card border border-warn/20 bg-warn-soft px-4 py-3 text-sm font-medium text-warn">Akun
+                Anda menunggu verifikasi admin. Anda belum dapat mengelola produk.</div>
+        @elseif ($merchant->verification_status === 'ditolak')
+            <div role="alert"
+                class="mb-6 rounded-card border border-danger/20 bg-danger-soft px-4 py-3 text-sm font-medium text-danger">
+                Pendaftaran mitra ditolak. Hubungi admin FoodSave.</div>
+        @endif
+
+        @if ($stats)
+            @php
+                $kartu = [
+                    ['Produk tersedia', $stats['produk_tersedia'], 'Sedang ditampilkan'],
+                    ['Stok tersedia', $stats['total_stok'], 'Dari produk yang tampil'],
+                    ['Menunggu konfirmasi', $stats['pesanan_baru'], 'Perlu diproses'],
+                    ['Pesanan berjalan', $stats['pesanan_proses'], 'Belum selesai'],
+                    ['Pesanan selesai', $stats['pesanan_selesai'], 'Sudah selesai'],
+                ];
+            @endphp
+            <div class="grid grid-cols-2 gap-4 lg:grid-cols-5">
+                @foreach ($kartu as [$label, $nilai, $ket])
+                    <x-ui.card>
+                        <p class="text-sm text-ink-soft">{{ $label }}</p>
+                        <p class="mt-2 text-3xl font-bold text-ink">{{ $nilai }}</p>
+                        <p class="mt-1 text-xs text-ink-soft">{{ $ket }}</p>
+                    </x-ui.card>
+                @endforeach
             </div>
 
-            @if ($merchant->verification_status === 'menunggu')
-                <div class="p-3 bg-yellow-100 text-yellow-800 rounded">Akun Anda menunggu verifikasi admin. Anda belum
-                    dapat mengelola produk.</div>
-            @elseif ($merchant->verification_status === 'ditolak')
-                <div class="p-3 bg-red-100 text-red-800 rounded">Pendaftaran mitra ditolak. Hubungi admin FoodSave.</div>
-            @endif
-
-            @if ($stats)
-                <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
-                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                        <div class="text-2xl font-bold">{{ $stats['produk_tersedia'] }}</div>
-                        <div class="text-sm text-gray-500">Produk tersedia</div>
-                    </div>
-                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                        <div class="text-2xl font-bold">{{ $stats['total_stok'] }}</div>
-                        <div class="text-sm text-gray-500">Stok tersedia</div>
-                    </div>
-                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                        <div class="text-2xl font-bold">{{ $stats['pesanan_baru'] }}</div>
-                        <div class="text-sm text-gray-500">Pesanan baru</div>
-                    </div>
-                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                        <div class="text-2xl font-bold">{{ $stats['pesanan_proses'] }}</div>
-                        <div class="text-sm text-gray-500">Sedang disiapkan</div>
-                    </div>
-                    <div class="bg-white p-4 shadow-sm sm:rounded-lg">
-                        <div class="text-2xl font-bold">{{ $stats['pesanan_selesai'] }}</div>
-                        <div class="text-sm text-gray-500">Pesanan selesai</div>
-                    </div>
-                </div>
-                <div class="flex gap-4 text-sm">
-                    <a class="text-indigo-600" href="{{ route('mitra.products.index') }}">Kelola produk</a>
-                    <a class="text-indigo-600" href="{{ route('mitra.orders.index') }}">Pesanan masuk</a>
-                </div>
-            @endif
-        </div>
+            <div class="mt-6 flex flex-wrap justify-end gap-3">
+                <x-ui.button :href="route('mitra.orders.index')" variant="secondary">Pesanan masuk</x-ui.button>
+                <x-ui.button :href="route('mitra.products.index')" variant="secondary">Kelola produk</x-ui.button>
+                <x-ui.button :href="route('mitra.products.create')">+ Tambah produk</x-ui.button>
+            </div>
+        @endif
     </div>
 </x-app-layout>
