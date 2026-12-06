@@ -79,6 +79,28 @@ php artisan serve
 
 Buka http://127.0.0.1:8000. Untuk pengembangan tampilan, jalankan `npm run dev` di terminal lain.
 
+## Menjalankan tes otomatis
+
+Tes memakai database MySQL terpisah bernama `foodsave_test` (diatur di `phpunit.xml`), bukan `foodsave_asp`.
+Setiap kali tes berjalan, isi `foodsave_test` dihapus dan dibuat ulang, jadi jangan menyimpan data apa pun di sana.
+Host, port, dan password tetap dibaca dari `.env` masing-masing.
+
+1. Buat database tes **sekali saja** (phpMyAdmin, tab SQL):
+
+   ```sql
+   CREATE DATABASE foodsave_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   ```
+
+2. Jalankan tes:
+
+   ```bash
+   php artisan config:clear
+   php artisan test
+   ```
+
+`config:clear` memastikan tidak ada config tersimpan yang membuat tes memakai database lain. Sebagai pengaman,
+`tests/TestCase.php` menghentikan tes jika database yang dipakai bukan `foodsave_test`.
+
 ## Akun uji
 
 Akun ini hanya untuk pengembangan lokal. Jangan memakai kata sandi asli.
@@ -119,6 +141,8 @@ Membuka halaman role lain (misalnya konsumen membuka `/admin`) menghasilkan gala
 | `Unknown database 'foodsave_asp'` | Database belum dibuat di phpMyAdmin. |
 | `Vite manifest not found` | Jalankan `npm run build` (atau `npm run dev`). |
 | Perubahan `.env` tidak terbaca | Jalankan `php artisan config:clear`. |
+| `Unknown database 'foodsave_test'` saat `php artisan test` | Database tes belum dibuat. Lihat bagian "Menjalankan tes otomatis". |
+| `Tes dihentikan: database yang dipakai ...` | Config sedang di-cache. Jalankan `php artisan config:clear`, lalu ulangi tes. |
 
 ## Keamanan
 
