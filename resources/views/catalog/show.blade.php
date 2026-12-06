@@ -18,7 +18,7 @@
                 <p class="text-sm">Stok {{ $product->stock }} · ambil sebelum
                     {{ $product->pickup_deadline->format('d M Y H:i') }}</p>
 
-                @if (auth()->user()->hasRole('konsumen'))
+                @if (auth()->check() && auth()->user()->hasRole('konsumen'))
                     <form method="POST" action="{{ route('konsumen.orders.store', $product->product_id) }}"
                         class="flex items-end gap-3 pt-3">
                         @csrf
@@ -31,7 +31,15 @@
                     </form>
                     <x-input-error :messages="$errors->get('quantity')" class="mt-2" />
                 @else
-                    <p class="text-sm text-gray-500">Masuk sebagai konsumen untuk memesan.</p>
+                    @guest
+                        <div class="flex flex-wrap items-center gap-3 pt-3">
+                            <x-ui.button :href="route('login')">Masuk untuk memesan</x-ui.button>
+                            <p class="text-sm text-gray-500">Belum punya akun? <a class="underline"
+                                    href="{{ route('register') }}">Daftar</a></p>
+                        </div>
+                    @else
+                        <p class="text-sm text-gray-500">Masuk sebagai konsumen untuk memesan.</p>
+                    @endguest
                 @endif
             </div>
         </div>

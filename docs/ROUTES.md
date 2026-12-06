@@ -1,7 +1,7 @@
 # Daftar Route FoodSave
 
 Sumber: `routes/web.php` dan `routes/auth.php` (branch `dev`).
-Semua route selain beranda, `/register`, `/daftar-mitra`, `/login`, dan reset kata sandi memerlukan login.
+Semua route selain beranda dan katalog, `/register`, `/daftar-mitra`, `/login`, dan reset kata sandi memerlukan login.
 Cek ulang dengan `php artisan route:list --except-vendor`.
 
 ## Umum dan autentikasi
@@ -19,7 +19,7 @@ Cek ulang dengan `php artisan route:list --except-vendor`.
 | PUT | `/password` | `password.update` | Login | Ganti kata sandi (Breeze) |
 | GET, POST | `/verify-email`, `/confirm-password` | `verification.*`, `password.confirm` | Login | Verifikasi email dan konfirmasi kata sandi (Breeze) |
 
-## Katalog (semua pengguna login)
+## Katalog (publik, tanpa login)
 
 | Method | URL | Nama route | Fungsi |
 |---|---|---|---|
