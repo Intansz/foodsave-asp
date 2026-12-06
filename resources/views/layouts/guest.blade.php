@@ -17,6 +17,9 @@
 
         <main class="flex flex-1 items-center justify-center px-4 py-10">
             <div class="w-full max-w-md">
+                @isset($heading)
+                    <div class="mb-6 text-center">{{ $heading }}</div>
+                @endisset
                 <x-flash />
                 <div class="rounded-card bg-white p-6 shadow-card sm:p-8">
                     {{ $slot }}

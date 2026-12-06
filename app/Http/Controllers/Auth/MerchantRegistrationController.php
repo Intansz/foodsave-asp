@@ -20,7 +20,16 @@ class MerchantRegistrationController extends Controller
 {
     public function create(): View
     {
-        return view('auth.register-mitra');
+        // Wilayah yang sudah ada (mitra terverifikasi dan akun aktif) sebagai saran ejaan di formulir.
+        $wilayah = MerchantLocation::whereHas('merchant', function ($m) {
+            $m->where('verification_status', 'terverifikasi')
+                ->whereHas('user', fn($u) => $u->where('status', 'aktif'));
+        });
+
+        return view('auth.register-mitra', [
+            'cities'    => (clone $wilayah)->select('city')->distinct()->orderBy('city')->pluck('city'),
+            'provinces' => (clone $wilayah)->select('province')->distinct()->orderBy('province')->pluck('province'),
+        ]);
     }
 
     public function store(Request $request): RedirectResponse

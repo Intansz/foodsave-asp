@@ -1,61 +1,40 @@
 <x-guest-layout>
-    <form method="POST" action="{{ route('register') }}">
+    <x-slot name="heading">
+        <h1 class="text-3xl font-bold text-ink">Buat akun FoodSave</h1>
+        <p class="mt-2 text-ink-soft">Sudah punya akun? <a href="{{ route('login') }}"
+                class="font-semibold text-brand-dark hover:underline">Masuk</a></p>
+    </x-slot>
+
+    <form method="POST" action="{{ route('register') }}" class="space-y-5">
         @csrf
 
-        <!-- Name -->
-        <div>
-            <x-input-label for="name" :value="__('Name')" />
-            <x-text-input id="name" class="block mt-1 w-full" type="text" name="name" :value="old('name')" required
-                autofocus autocomplete="name" />
-            <x-input-error :messages="$errors->get('name')" class="mt-2" />
-        </div>
+        <x-ui.field label="Nama lengkap" name="name" :required="true">
+            <x-ui.input id="name" type="text" name="name" :value="old('name')" required autofocus
+                autocomplete="name" />
+        </x-ui.field>
 
-        <!-- Email Address -->
-        <div class="mt-4">
-            <x-input-label for="email" :value="__('Email')" />
-            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')"
-                required autocomplete="username" />
-            <x-input-error :messages="$errors->get('email')" class="mt-2" />
-        </div>
+        <x-ui.field label="Email" name="email" :required="true">
+            <x-ui.input id="email" type="email" name="email" :value="old('email')" required
+                autocomplete="username" />
+        </x-ui.field>
 
-        <!-- Nomor HP -->
-        <div class="mt-4">
-            <x-input-label for="phone" value="Nomor HP" />
-            <x-text-input id="phone" class="block mt-1 w-full" type="tel" name="phone" :value="old('phone')"
-                placeholder="081234567890" required autocomplete="tel" />
-            <x-input-error :messages="$errors->get('phone')" class="mt-2" />
-        </div>
+        <x-ui.field label="Nomor HP" name="phone" :required="true" hint="Contoh: 081234567890">
+            <x-ui.input id="phone" type="tel" name="phone" inputmode="numeric" :value="old('phone')"
+                placeholder="081234567890" required autocomplete="tel" /> required autocomplete="tel" />
+        </x-ui.field>
 
-        <!-- Password -->
-        <div class="mt-4">
-            <x-input-label for="password" :value="__('Password')" />
+        <x-ui.field label="Kata sandi" name="password" :required="true">
+            <x-ui.input id="password" type="password" name="password" required autocomplete="new-password" />
+        </x-ui.field>
 
-            <x-text-input id="password" class="block mt-1 w-full" type="password" name="password" required
+        <x-ui.field label="Konfirmasi kata sandi" name="password_confirmation" :required="true">
+            <x-ui.input id="password_confirmation" type="password" name="password_confirmation" required
                 autocomplete="new-password" />
+        </x-ui.field>
 
-            <x-input-error :messages="$errors->get('password')" class="mt-2" />
-        </div>
+        <x-ui.button class="w-full">Daftar</x-ui.button>
 
-        <!-- Confirm Password -->
-        <div class="mt-4">
-            <x-input-label for="password_confirmation" :value="__('Confirm Password')" />
-
-            <x-text-input id="password_confirmation" class="block mt-1 w-full" type="password"
-                name="password_confirmation" required autocomplete="new-password" />
-
-            <x-input-error :messages="$errors->get('password_confirmation')" class="mt-2" />
-        </div>
-        <div class="flex items-center justify-end mt-4">
-            <a class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
-                href="{{ route('login') }}">
-                {{ __('Already registered?') }}
-            </a>
-
-            <x-primary-button class="ms-4">
-                {{ __('Register') }}
-            </x-primary-button>
-        </div>
-        <p class="mt-4 text-sm text-gray-600 text-center">Punya usaha kuliner? <a class="underline"
-                href="{{ route('register.mitra') }}">Daftar sebagai mitra</a></p>
+        <p class="text-center text-sm text-ink-soft">Punya usaha kuliner? <a href="{{ route('register.mitra') }}"
+                class="font-semibold text-brand-dark hover:underline">Daftar sebagai mitra</a></p>
     </form>
 </x-guest-layout>
