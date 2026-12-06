@@ -1,81 +1,46 @@
 <x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">Pesanan masuk</h2>
-    </x-slot>
-
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-
-            <div class="bg-white shadow-sm sm:rounded-lg overflow-x-auto">
-                <table class="min-w-full text-sm">
-                    <thead class="bg-gray-50 text-left">
-                        <tr>
-                            <th class="px-4 py-3">Kode</th>
-                            <th class="px-4 py-3">Pemesan</th>
-                            <th class="px-4 py-3">Isi</th>
-                            <th class="px-4 py-3">Total</th>
-                            <th class="px-4 py-3">Status</th>
-                            <th class="px-4 py-3">Aksi</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @forelse ($orders as $o)
-                            @php
-                                $labelNext =
-                                    [
-                                        'dipesan' => 'Konfirmasi pesanan',
-                                        'disiapkan' => 'Tandai siap diambil',
-                                        'siap_diambil' => 'Tandai selesai',
-                                    ][$o->order_status] ?? null;
-                            @endphp
-                            <tr class="border-t">
-                                <td class="px-4 py-3"><a class="text-indigo-600"
-                                        href="{{ route('mitra.orders.show', $o->order_id) }}">{{ $o->order_code }}</a>
-                                </td>
-                                <td class="px-4 py-3">{{ $o->user->name }}</td>
-                                <td class="px-4 py-3">
-                                    @foreach ($o->items as $i)
-                                        {{ $i->product->product_name }} × {{ $i->quantity }}@if (!$loop->last)
-                                            ,
-                                        @endif
-                                    @endforeach
-                                </td>
-                                <td class="px-4 py-3">Rp {{ number_format($o->total_amount, 0, ',', '.') }}</td>
-                                <td class="px-4 py-3"><x-ui.badge :status="$o->order_status" /></td>
-                                <td class="px-4 py-3">
-                                    <div class="flex gap-2">
-                                        @if ($labelNext)
-                                            <form method="POST"
-                                                action="{{ route('mitra.orders.update', $o->order_id) }}">
-                                                @csrf @method('PATCH')
-                                                <input type="hidden" name="action" value="next">
-                                                <button
-                                                    class="px-3 py-1 bg-indigo-600 text-white rounded">{{ $labelNext }}</button>
-                                            </form>
-                                        @endif
-                                        @if (in_array($o->order_status, ['dipesan', 'disiapkan'], true))
-                                            <form method="POST"
-                                                action="{{ route('mitra.orders.update', $o->order_id) }}"
-                                                onsubmit="return confirm('Batalkan pesanan ini?')">
-                                                @csrf @method('PATCH')
-                                                <input type="hidden" name="action" value="cancel">
-                                                <button
-                                                    class="px-3 py-1 bg-red-600 text-white rounded">Batalkan</button>
-                                            </form>
-                                        @endif
-                                    </div>
-                                </td>
-                            </tr>
-                            @empty
-                                <tr>
-                                    <td colspan="6" class="px-4 py-6 text-center text-gray-500">Belum ada pesanan.</td>
-                                </tr>
-                            @endforelse
-                        </tbody>
-                    </table>
-                </div>
-
-                <div class="mt-4">{{ $orders->links() }}</div>
+    <div class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
+        <div class="mb-6 flex flex-wrap items-start justify-between gap-3">
+            <div>
+                <h1 class="text-2xl font-bold text-ink">Pesanan masuk</h1>
+                <p class="mt-1 text-sm text-ink-soft">{{ auth()->user()->merchant?->business_name }}</p>
             </div>
+            <x-ui.button :href="route('mitra.products.index')" variant="secondary">Produk saya</x-ui.button>
         </div>
-    </x-app-layout>
+
+        @if ($orders->count())
+            <div class="space-y-4">
+                @foreach ($orders as $o)
+                    <x-ui.card class="p-5">
+                        <div class="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <a href="{{ route('mitra.orders.show', $o->order_id) }}"
+                                    class="font-semibold text-ink hover:underline">Pesanan {{ $o->order_code }}</a>
+                                <p class="text-sm text-ink-soft">{{ $o->user->name }}</p>
+                            </div>
+                            <x-ui.badge :status="$o->order_status" />
+                        </div>
+
+                        <ul class="mt-3 space-y-1 text-sm text-ink-soft">
+                            @foreach ($o->items as $i)
+                                <li>{{ $i->product->product_name }} &times; {{ $i->quantity }}</li>
+                            @endforeach
+                        </ul>
+
+                        <div class="mt-4 border-t border-gray-200 pt-4">
+                            <p class="text-sm text-ink-soft">Total Pesanan</p>
+                            <p class="font-semibold text-ink">Rp{{ number_format($o->total_amount, 0, ',', '.') }}</p>
+                        </div>
+
+                        <div class="mt-4">
+                            @include('mitra.orders._actions', ['o' => $o])
+                        </div>
+                    </x-ui.card>
+                @endforeach
+            </div>
+            <div class="mt-6">{{ $orders->links() }}</div>
+        @else
+            <x-ui.empty title="Belum ada pesanan" message="Pesanan dari konsumen akan muncul di sini." />
+        @endif
+    </div>
+</x-app-layout>
