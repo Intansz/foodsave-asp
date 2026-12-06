@@ -11,6 +11,7 @@ use App\Http\Controllers\Auth\MerchantRegistrationController;
 use App\Http\Controllers\Mitra\DashboardController as MitraDashboardController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\Mitra\TagihanController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
@@ -37,6 +38,9 @@ Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->grou
     Route::get('orders', [MitraOrderController::class, 'index'])->name('orders.index');
     Route::patch('orders/{order}', [MitraOrderController::class, 'update'])->name('orders.update');
     Route::get('orders/{order}', [MitraOrderController::class, 'show'])->name('orders.show');
+    Route::get('tagihan', [TagihanController::class, 'index'])->name('tagihan.index');
+    Route::get('tagihan/{periode}', [TagihanController::class, 'show'])->where('periode', '[0-9]{4}-(0[1-9]|1[0-2])')->name('tagihan.show');
+    Route::post('tagihan/{periode}/bukti', [TagihanController::class, 'store'])->where('periode', '[0-9]{4}-(0[1-9]|1[0-2])')->name('tagihan.store');
 });
 
 // Katalog terbuka untuk tamu (CR-3). Memesan tetap wajib login sebagai konsumen.

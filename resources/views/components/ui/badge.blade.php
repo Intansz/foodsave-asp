@@ -11,6 +11,11 @@
         'ditolak' => ['Ditolak', 'bg-danger-soft text-danger', null],
         'aktif' => ['Aktif', 'bg-brand-soft text-brand', null],
         'nonaktif' => ['Nonaktif', 'bg-gray-200 text-gray-700', null],
+        'belum_dibayar' => ['Belum dibayar', 'bg-warn-soft text-warn', null],
+        'menunggu_verifikasi' => ['Menunggu Verifikasi', 'bg-info-soft text-info', null],
+        'disettle' => ['Disettle', 'bg-brand-soft text-brand', null],
+        'terlambat' => ['Terlambat', 'bg-danger-soft text-danger', null],
+        'berjalan' => ['Berjalan', 'bg-gray-200 text-gray-700', null],
     ];
     [$label, $cls, $icon] = $map[$status] ?? [ucfirst($status), 'bg-gray-100 text-gray-700', null];
 @endphp

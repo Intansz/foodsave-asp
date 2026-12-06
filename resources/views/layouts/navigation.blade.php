@@ -12,6 +12,7 @@
     if ($user->hasRole('mitra')) {
         $links[] = ['Produk saya', route('mitra.products.index'), ['mitra.products.*']];
         $links[] = ['Pesanan masuk', route('mitra.orders.index'), ['mitra.orders.*']];
+        $links[] = ['Tagihan', route('mitra.tagihan.index'), ['mitra.tagihan.*']];
     }
     if ($user->hasRole('admin')) {
         $links[] = ['Verifikasi mitra', route('admin.merchants.index'), ['admin.merchants.*']];
