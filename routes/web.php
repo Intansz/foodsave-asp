@@ -40,10 +40,9 @@ Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->grou
     Route::get('orders/{order}', [MitraOrderController::class, 'show'])->name('orders.show');
 });
 
-Route::middleware('auth')->group(function () {
-    Route::get('/jelajahi', [CatalogController::class, 'index'])->name('catalog.index');
-    Route::get('/produk/{product}', [CatalogController::class, 'show'])->name('catalog.show');
-});
+// Katalog terbuka untuk tamu (CR-3). Memesan tetap wajib login sebagai konsumen.
+Route::get('/jelajahi', [CatalogController::class, 'index'])->name('catalog.index');
+Route::get('/produk/{product}', [CatalogController::class, 'show'])->name('catalog.show');
 
 Route::middleware(['auth', 'role:konsumen'])->prefix('konsumen')->name('konsumen.')->group(function () {
     Route::post('/produk/{product}/pesan', [OrderController::class, 'store'])->name('orders.store');
