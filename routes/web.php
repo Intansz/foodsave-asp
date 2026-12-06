@@ -29,7 +29,7 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
-Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn() => view('konsumen.dashboard'))->name('konsumen.dashboard');
+Route::middleware(['auth', 'role:konsumen'])->get('/konsumen', fn() => redirect('/'))->name('konsumen.dashboard');
 Route::middleware(['auth', 'role:mitra'])->get('/mitra', [MitraDashboardController::class, 'index'])->name('mitra.dashboard');
 Route::middleware(['auth', 'role:admin'])->get('/admin', [AdminDashboardController::class, 'index'])->name('admin.dashboard');
 Route::middleware(['auth', 'role:mitra'])->prefix('mitra')->name('mitra.')->group(function () {
