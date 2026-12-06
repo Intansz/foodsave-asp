@@ -10,10 +10,9 @@ use App\Http\Controllers\Admin\MerchantController as AdminMerchantController;
 use App\Http\Controllers\Auth\MerchantRegistrationController;
 use App\Http\Controllers\Mitra\DashboardController as MitraDashboardController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
+use App\Http\Controllers\HomeController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [HomeController::class, 'index'])->name('home');
 
 Route::middleware('auth')->group(function () {
     // Setelah login, arahkan pengguna ke halaman sesuai role.

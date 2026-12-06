@@ -7,7 +7,7 @@ Cek ulang dengan `php artisan route:list --except-vendor`.
 ## Umum dan autentikasi
 
 | Method | URL | Nama route | Peran | Fungsi |
-|---|---|---|---|---|
+| GET | `/` | `home` | Publik | Beranda dengan 6 produk tersedia terbaru |
 | GET | `/` | - | Publik | Halaman beranda |
 | GET, POST | `/register` | `register` | Tamu | Pendaftaran konsumen (nama, email, telepon, kata sandi) |
 | GET, POST | `/daftar-mitra` | `register.mitra` | Tamu | Pendaftaran mandiri mitra, status awal menunggu verifikasi |
