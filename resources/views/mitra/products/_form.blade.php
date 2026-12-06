@@ -1,68 +1,86 @@
 @php $p = $product ?? null; @endphp
-<div class="space-y-4">
-    <div>
-        <x-input-label for="product_name" value="Nama produk" />
-        <x-text-input id="product_name" name="product_name" class="block mt-1 w-full" :value="old('product_name', $p?->product_name)" required />
-        <x-input-error :messages="$errors->get('product_name')" class="mt-2" />
-    </div>
-    <div>
-        <x-input-label for="category_id" value="Kategori" />
-        <select id="category_id" name="category_id" class="block mt-1 w-full border-gray-300 rounded-md shadow-sm" required>
+<div class="space-y-5">
+    <x-ui.field label="Nama produk" name="product_name" :required="true">
+        <x-ui.input id="product_name" name="product_name" :value="old('product_name', $p?->product_name)" placeholder="Contoh: Nasi ayam teriyaki"
+            required />
+    </x-ui.field>
+
+    <x-ui.field label="Kategori" name="category_id" :required="true">
+        <x-ui.select id="category_id" name="category_id" required>
+            @unless ($p)
+                <option value="">Pilih kategori</option>
+            @endunless
             @foreach ($categories as $c)
                 <option value="{{ $c->category_id }}" @selected(old('category_id', $p?->category_id) == $c->category_id)>{{ $c->category_name }}</option>
             @endforeach
-        </select>
-        <x-input-error :messages="$errors->get('category_id')" class="mt-2" />
+        </x-ui.select>
+    </x-ui.field>
+
+    @if ($locations->isEmpty())
+        <div role="alert"
+            class="rounded-card border border-danger/20 bg-danger-soft px-4 py-3 text-sm font-medium text-danger">Belum
+            ada lokasi pengambilan untuk usahamu. Hubungi admin FoodSave.</div>
+    @elseif ($locations->count() === 1)
+        <input type="hidden" name="location_id" value="{{ $locations->first()->location_id }}">
+        @error('location_id')
+            <p class="text-sm text-danger">{{ $message }}</p>
+        @enderror
+    @else
+        <x-ui.field label="Lokasi pengambilan" name="location_id" :required="true"
+            hint="Alamat ini ditampilkan kepada konsumen setelah memesan.">
+            <x-ui.select id="location_id" name="location_id" required>
+                @if (!$p)
+                    <option value="">Pilih lokasi</option>
+                @endif
+                @foreach ($locations as $l)
+                    <option value="{{ $l->location_id }}" @selected(old('location_id', $p?->location_id) == $l->location_id)>{{ $l->address }},
+                        {{ $l->city }}</option>
+                @endforeach
+            </x-ui.select>
+        </x-ui.field>
+    @endif
+
+    <x-ui.field label="Deskripsi" name="description">
+        <x-ui.textarea id="description" name="description" rows="4"
+            placeholder="Jelaskan produk secara singkat">{{ old('description', $p?->description) }}</x-ui.textarea>
+    </x-ui.field>
+
+    <x-ui.field label="Gambar produk" name="photo" hint="Format JPG atau PNG, maksimal 1 MB.">
+        @if ($p?->photo_url)
+            <div class="mb-3 flex items-center gap-3">
+                <x-product-photo :product="$p" class="h-20 w-28 shrink-0 rounded-lg" />
+                <p class="text-sm text-ink-soft">Gambar saat ini. Pilih file baru untuk menggantinya.</p>
+            </div>
+        @endif
+        <x-ui.file id="photo" name="photo" accept="image/jpeg,image/png" />
+    </x-ui.field>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+        <x-ui.field label="Harga normal (Rp)" name="normal_price" :required="true">
+            <x-ui.input id="normal_price" name="normal_price" type="number" min="0" step="100"
+                :value="old('normal_price', $p?->normal_price)" placeholder="25000" required />
+        </x-ui.field>
+        <x-ui.field label="Harga FoodSave (Rp)" name="discount_price" :required="true">
+            <x-ui.input id="discount_price" name="discount_price" type="number" min="0" step="100"
+                :value="old('discount_price', $p?->discount_price)" placeholder="10000" required />
+        </x-ui.field>
     </div>
-    <div>
-        <x-input-label for="location_id" value="Lokasi pengambilan" />
-        <select id="location_id" name="location_id" class="block mt-1 w-full border-gray-300 rounded-md shadow-sm" required>
-            @foreach ($locations as $l)
-                <option value="{{ $l->location_id }}" @selected(old('location_id', $p?->location_id) == $l->location_id)>{{ $l->address }}, {{ $l->city }}</option>
-            @endforeach
-        </select>
-        <x-input-error :messages="$errors->get('location_id')" class="mt-2" />
+
+    <div class="grid gap-5 sm:grid-cols-2">
+        <x-ui.field label="Stok" name="stock" :required="true">
+            <x-ui.input id="stock" name="stock" type="number" min="0" :value="old('stock', $p?->stock)" placeholder="0"
+                required />
+        </x-ui.field>
+        <x-ui.field label="Batas pengambilan" name="pickup_deadline" :required="true"
+            hint="Setelah lewat batas ini, produk tidak tampil di katalog.">
+            <x-ui.input id="pickup_deadline" name="pickup_deadline" type="datetime-local" :value="old('pickup_deadline', $p?->pickup_deadline?->format('Y-m-d\TH:i'))" required />
+        </x-ui.field>
     </div>
-    <div>
-        <x-input-label for="description" value="Deskripsi" />
-        <textarea id="description" name="description" rows="3" class="block mt-1 w-full border-gray-300 rounded-md shadow-sm">{{ old('description', $p?->description) }}</textarea>
-        <x-input-error :messages="$errors->get('description')" class="mt-2" />
-    </div>
-    <div>
-        <x-input-label for="photo" value="Foto (jpg atau png, maks 1 MB)" />
-        <input id="photo" name="photo" type="file" accept="image/jpeg,image/png" class="block mt-1 w-full" />
-        <x-input-error :messages="$errors->get('photo')" class="mt-2" />
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div>
-            <x-input-label for="normal_price" value="Harga normal (Rp)" />
-            <x-text-input id="normal_price" name="normal_price" type="number" step="100" class="block mt-1 w-full" :value="old('normal_price', $p?->normal_price)" required />
-            <x-input-error :messages="$errors->get('normal_price')" class="mt-2" />
-        </div>
-        <div>
-            <x-input-label for="discount_price" value="Harga diskon (Rp)" />
-            <x-text-input id="discount_price" name="discount_price" type="number" step="100" class="block mt-1 w-full" :value="old('discount_price', $p?->discount_price)" required />
-            <x-input-error :messages="$errors->get('discount_price')" class="mt-2" />
-        </div>
-        <div>
-            <x-input-label for="stock" value="Stok" />
-            <x-text-input id="stock" name="stock" type="number" min="0" class="block mt-1 w-full" :value="old('stock', $p?->stock)" required />
-            <x-input-error :messages="$errors->get('stock')" class="mt-2" />
-        </div>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div>
-            <x-input-label for="pickup_deadline" value="Batas pengambilan" />
-            <x-text-input id="pickup_deadline" name="pickup_deadline" type="datetime-local" class="block mt-1 w-full" :value="old('pickup_deadline', $p?->pickup_deadline?->format('Y-m-d\TH:i'))" required />
-            <x-input-error :messages="$errors->get('pickup_deadline')" class="mt-2" />
-        </div>
-        <div>
-            <x-input-label for="status" value="Status" />
-            <select id="status" name="status" class="block mt-1 w-full border-gray-300 rounded-md shadow-sm">
-                <option value="aktif" @selected(old('status', $p?->status ?? 'aktif') === 'aktif')>Aktif</option>
-                <option value="nonaktif" @selected(old('status', $p?->status) === 'nonaktif')>Nonaktif</option>
-            </select>
-            <x-input-error :messages="$errors->get('status')" class="mt-2" />
-        </div>
-    </div>
+
+    <x-ui.field label="Status" name="status">
+        <x-ui.select id="status" name="status">
+            <option value="aktif" @selected(old('status', $p?->status ?? 'aktif') === 'aktif')>Aktif</option>
+            <option value="nonaktif" @selected(old('status', $p?->status) === 'nonaktif')>Nonaktif</option>
+        </x-ui.select>
+    </x-ui.field>
 </div>
