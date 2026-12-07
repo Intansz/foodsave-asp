@@ -1,3 +1,7 @@
+# Daftar Route FoodSave
+
+Sumber: `routes/web.php` dan `routes/auth.php`. Cek ulang dengan `php artisan route:list --except-vendor`.
+
 ## Publik dan Tamu
 
 | Method | URI | Nama | Controller | Akses |

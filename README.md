@@ -84,6 +84,7 @@ Jalankan migrasi dan data awal (role, akun uji, dan data contoh), tautan penyimp
 
 ```bash
 php artisan migrate:fresh --seed
+Data contoh memakai waktu relatif terhadap saat seeding; jalankan ulang sebelum demo/UAT agar produk masih tersedia.
 php artisan storage:link
 npm run build
 ```
@@ -152,6 +153,8 @@ Akun dan data contoh lain ada di `database/seeders`. Membuka halaman role lain (
 | `database/seeders` | Role, akun uji, dan data contoh |
 | `docs` | Dokumentasi teknis (`ROUTES.md`: daftar route) |
 | `tests` | Tes otomatis |
+| `database/schema.sql` | DDL lengkap, data contoh, dan query verifikasi |
+| `scripts/backup` | Skrip backup dan restore database (lihat `scripts/backup/README.md`) |
 
 ## Alur kerja Git
 
