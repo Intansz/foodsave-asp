@@ -1,60 +1,60 @@
-# Daftar Route FoodSave
+## Publik dan Tamu
 
-Sumber: `routes/web.php` dan `routes/auth.php` (branch `dev`).
-Semua route selain beranda dan katalog, `/register`, `/daftar-mitra`, `/login`, dan reset kata sandi memerlukan login.
-Cek ulang dengan `php artisan route:list --except-vendor`.
+| Method | URI | Nama | Controller | Akses |
+|---|---|---|---|---|
+| GET | `/` | `home` | `HomeController@index` | Publik |
+| GET | `/jelajahi` | `catalog.index` | `CatalogController@index` | Publik |
+| GET | `/produk/{product}` | `catalog.show` | `CatalogController@show` | Publik |
+| GET | `/daftar-mitra` | `register.mitra` | `Auth\MerchantRegistrationController@create` | Tamu |
+| POST | `/daftar-mitra` | - | `Auth\MerchantRegistrationController@store` | Tamu |
 
-## Umum dan autentikasi
+## Setelah Login (Semua Role)
 
-| Method | URL | Nama route | Peran | Fungsi |
-| GET | `/` | `home` | Publik | Beranda dengan 6 produk tersedia terbaru |
-| GET | `/` | - | Publik | Halaman beranda |
-| GET, POST | `/register` | `register` | Tamu | Pendaftaran konsumen (nama, email, telepon, kata sandi) |
-| GET, POST | `/daftar-mitra` | `register.mitra` | Tamu | Pendaftaran mandiri mitra, status awal menunggu verifikasi |
-| GET, POST | `/login` | `login` | Tamu | Masuk |
-| POST | `/logout` | `logout` | Login | Keluar |
-| GET, POST | `/forgot-password`, `/reset-password` | `password.*` | Tamu | Reset kata sandi (Breeze) |
-| GET | `/dashboard` | `dashboard` | Login | Mengarahkan ke `/admin`, `/mitra`, atau `/konsumen` sesuai role |
-| GET, PATCH, DELETE | `/profile` | `profile.*` | Login | Lihat, ubah, dan hapus profil |
-| PUT | `/password` | `password.update` | Login | Ganti kata sandi (Breeze) |
-| GET, POST | `/verify-email`, `/confirm-password` | `verification.*`, `password.confirm` | Login | Verifikasi email dan konfirmasi kata sandi (Breeze) |
-
-## Katalog (publik, tanpa login)
-
-| Method | URL | Nama route | Fungsi |
-|---|---|---|---|
-| GET | `/jelajahi` | `catalog.index` | Katalog dengan filter `q`, kategori, kota, provinsi, harga min dan maks |
-| GET | `/produk/{product}` | `catalog.show` | Detail produk yang masih tersedia |
+| Method | URI | Nama | Controller | Akses |
+|---|---|---|---|---|
+| GET | `/dashboard` | `dashboard` | closure, redirect sesuai role | Login |
+| GET | `/profile` | `profile.edit` | `ProfileController@edit` | Login |
+| PATCH | `/profile` | `profile.update` | `ProfileController@update` | Login |
+| DELETE | `/profile` | `profile.destroy` | `ProfileController@destroy` | Login |
 
 ## Konsumen (`role:konsumen`)
 
-| Method | URL | Nama route | Fungsi |
+| Method | URI | Nama | Controller |
 |---|---|---|---|
-| GET | `/konsumen` | `konsumen.dashboard` | Dashboard konsumen |
-| POST | `/konsumen/produk/{product}/pesan` | `konsumen.orders.store` | Membuat pesanan, stok dikurangi dalam transaksi |
-| GET | `/konsumen/pesanan` | `konsumen.orders.index` | Daftar pesanan milik konsumen |
-| GET | `/konsumen/pesanan/{order}` | `konsumen.orders.show` | Detail pesanan dan lokasi pengambilan |
+| GET | `/konsumen` | `konsumen.dashboard` | redirect ke `/` |
+| POST | `/konsumen/produk/{product}/pesan` | `konsumen.orders.store` | `Konsumen\OrderController@store` |
+| GET | `/konsumen/pesanan` | `konsumen.orders.index` | `Konsumen\OrderController@index` |
+| GET | `/konsumen/pesanan/{order}` | `konsumen.orders.show` | `Konsumen\OrderController@show` |
 
 ## Mitra (`role:mitra`)
 
-| Method | URL | Nama route | Fungsi |
+| Method | URI | Nama | Controller |
 |---|---|---|---|
-| GET | `/mitra` | `mitra.dashboard` | Dashboard ringkasan produk, pesanan, komisi |
-| GET | `/mitra/products` | `mitra.products.index` | Daftar produk milik sendiri |
-| GET, POST | `/mitra/products/create`, `/mitra/products` | `mitra.products.create`, `.store` | Tambah produk |
-| GET, PUT, PATCH | `/mitra/products/{product}/edit`, `/mitra/products/{product}` | `mitra.products.edit`, `.update` | Ubah produk |
-| DELETE | `/mitra/products/{product}` | `mitra.products.destroy` | Hapus atau nonaktifkan produk |
-| GET | `/mitra/orders` | `mitra.orders.index` | Pesanan masuk |
-| GET | `/mitra/orders/{order}` | `mitra.orders.show` | Detail pesanan milik mitra |
-| PATCH | `/mitra/orders/{order}` | `mitra.orders.update` | Ubah status pesanan, saat selesai dibuat `service_fees` 5% |
+| GET | `/mitra` | `mitra.dashboard` | `Mitra\DashboardController@index` |
+| GET | `/mitra/products` | `mitra.products.index` | `Mitra\ProductController@index` |
+| GET | `/mitra/products/create` | `mitra.products.create` | `Mitra\ProductController@create` |
+| POST | `/mitra/products` | `mitra.products.store` | `Mitra\ProductController@store` |
+| GET | `/mitra/products/{product}/edit` | `mitra.products.edit` | `Mitra\ProductController@edit` |
+| PUT/PATCH | `/mitra/products/{product}` | `mitra.products.update` | `Mitra\ProductController@update` |
+| DELETE | `/mitra/products/{product}` | `mitra.products.destroy` | `Mitra\ProductController@destroy` |
+| GET | `/mitra/orders` | `mitra.orders.index` | `Mitra\OrderController@index` |
+| GET | `/mitra/orders/{order}` | `mitra.orders.show` | `Mitra\OrderController@show` |
+| PATCH | `/mitra/orders/{order}` | `mitra.orders.update` | `Mitra\OrderController@update` |
+| GET | `/mitra/tagihan` | `mitra.tagihan.index` | `Mitra\TagihanController@index` |
+| GET | `/mitra/tagihan/{periode}` | `mitra.tagihan.show` | `Mitra\TagihanController@show` |
+| POST | `/mitra/tagihan/{periode}/bukti` | `mitra.tagihan.store` | `Mitra\TagihanController@store` |
 
-Catatan: produk atau pesanan milik mitra lain dijawab 404, dan peran yang salah dijawab 403.
+`{periode}` berformat `YYYY-MM`.
 
 ## Admin (`role:admin`)
 
-| Method | URL | Nama route | Fungsi |
+| Method | URI | Nama | Controller |
 |---|---|---|---|
-| GET | `/admin` | `admin.dashboard` | Dashboard ringkasan mitra dan komisi |
-| GET | `/admin/merchants` | `admin.merchants.index` | Daftar mitra dan status verifikasi |
-| GET | `/admin/merchants/{merchant}` | `admin.merchants.show` | Detail mitra |
-| PATCH | `/admin/merchants/{merchant}` | `admin.merchants.update` | Setujui, tolak, atau nonaktifkan mitra, dicatat di `activity_logs` |
+| GET | `/admin` | `admin.dashboard` | `Admin\DashboardController@index` |
+| GET | `/admin/merchants` | `admin.merchants.index` | `Admin\MerchantController@index` |
+| GET | `/admin/merchants/{merchant}` | `admin.merchants.show` | `Admin\MerchantController@show` |
+| PATCH | `/admin/merchants/{merchant}` | `admin.merchants.update` | `Admin\MerchantController@update` |
+| GET | `/admin/settlement` | `admin.settlement.index` | `Admin\SettlementController@index` |
+| GET | `/admin/settlement/{payment}` | `admin.settlement.show` | `Admin\SettlementController@show` |
+| GET | `/admin/settlement/{payment}/bukti` | `admin.settlement.bukti` | `Admin\SettlementController@bukti` (berkas privat) |
+| PATCH | `/admin/settlement/{payment}` | `admin.settlement.update` | `Admin\SettlementController@update` |
