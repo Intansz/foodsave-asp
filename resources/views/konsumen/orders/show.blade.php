@@ -63,7 +63,7 @@
                     <p class="text-ink-soft">{{ $loc->address }}, {{ $loc->city }}</p>
                 @endforeach
                 @if ($batas)
-                    <p class="mt-1 text-sm text-ink-soft">Ambil sebelum {{ $batas->format('d M Y H:i') }}</p>
+                    <p class="mt-1 text-sm text-ink-soft">Ambil sebelum {{ $batas->translatedFormat('d M Y H:i') }}</p>
                 @endif
             </div>
         </x-ui.card>
