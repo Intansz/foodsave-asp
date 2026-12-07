@@ -58,3 +58,23 @@
 | GET | `/admin/settlement/{payment}` | `admin.settlement.show` | `Admin\SettlementController@show` |
 | GET | `/admin/settlement/{payment}/bukti` | `admin.settlement.bukti` | `Admin\SettlementController@bukti` (berkas privat) |
 | PATCH | `/admin/settlement/{payment}` | `admin.settlement.update` | `Admin\SettlementController@update` |
+
+## Autentikasi (bawaan Breeze, `routes/auth.php`)
+
+| Method | URI | Nama | Controller | Akses |
+|---|---|---|---|---|
+| GET | `/register` | `register` | `Auth\RegisteredUserController@create` | Tamu |
+| POST | `/register` | - | `Auth\RegisteredUserController@store` | Tamu |
+| GET | `/login` | `login` | `Auth\AuthenticatedSessionController@create` | Tamu |
+| POST | `/login` | - | `Auth\AuthenticatedSessionController@store` | Tamu |
+| GET | `/forgot-password` | `password.request` | `Auth\PasswordResetLinkController@create` | Tamu |
+| POST | `/forgot-password` | `password.email` | `Auth\PasswordResetLinkController@store` | Tamu |
+| GET | `/reset-password/{token}` | `password.reset` | `Auth\NewPasswordController@create` | Tamu |
+| POST | `/reset-password` | `password.store` | `Auth\NewPasswordController@store` | Tamu |
+| GET | `/verify-email` | `verification.notice` | `Auth\EmailVerificationPromptController` | Login |
+| GET | `/verify-email/{id}/{hash}` | `verification.verify` | `Auth\VerifyEmailController` | Login |
+| POST | `/email/verification-notification` | `verification.send` | `Auth\EmailVerificationNotificationController@store` | Login |
+| GET | `/confirm-password` | `password.confirm` | `Auth\ConfirmablePasswordController@show` | Login |
+| POST | `/confirm-password` | - | `Auth\ConfirmablePasswordController@store` | Login |
+| PUT | `/password` | `password.update` | `Auth\PasswordController@update` | Login |
+| POST | `/logout` | `logout` | `Auth\AuthenticatedSessionController@destroy` | Login |
