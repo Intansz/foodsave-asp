@@ -1,0 +1,9 @@
+# Salin berkas ini menjadi my.cnf (di folder yang sama), lalu sesuaikan isinya.
+# my.cnf berisi kredensial database dan TIDAK BOLEH di-commit (sudah diabaikan .gitignore).
+# Dipakai oleh backup.ps1 dan restore.ps1 lewat opsi --defaults-extra-file.
+
+[client]
+host=127.0.0.1
+port=3306
+user=root
+password=

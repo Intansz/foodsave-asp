@@ -1,0 +1,6494 @@
+{
+ "roles": [
+  {
+   "role_id": 1,
+   "role_name": "konsumen"
+  },
+  {
+   "role_id": 2,
+   "role_name": "mitra"
+  },
+  {
+   "role_id": 3,
+   "role_name": "admin"
+  }
+ ],
+ "categories": [
+  {
+   "category_id": 1,
+   "category_name": "Flash Deal"
+  },
+  {
+   "category_id": 2,
+   "category_name": "Makanan Berat"
+  },
+  {
+   "category_id": 3,
+   "category_name": "Bakery & Pastry"
+  },
+  {
+   "category_id": 4,
+   "category_name": "Dessert"
+  },
+  {
+   "category_id": 5,
+   "category_name": "Minuman"
+  },
+  {
+   "category_id": 6,
+   "category_name": "Snack"
+  },
+  {
+   "category_id": 7,
+   "category_name": "Healthy Food"
+  }
+ ],
+ "users": [
+  {
+   "user_id": 1,
+   "role_id": 3,
+   "name": "Admin FoodSave",
+   "email": "admin@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000001",
+   "created_hours_ago": 720
+  },
+  {
+   "user_id": 2,
+   "role_id": 2,
+   "name": "Ratna Wulandari",
+   "email": "mitra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000002",
+   "created_hours_ago": 412
+  },
+  {
+   "user_id": 3,
+   "role_id": 2,
+   "name": "Aminah Lubis",
+   "email": "aminah.lubis@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000003",
+   "created_hours_ago": 408
+  },
+  {
+   "user_id": 4,
+   "role_id": 2,
+   "name": "Hendri Saputra",
+   "email": "hendri.saputra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000004",
+   "created_hours_ago": 404
+  },
+  {
+   "user_id": 5,
+   "role_id": 2,
+   "name": "Yusrizal Hakim",
+   "email": "yusrizal.hakim@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000005",
+   "created_hours_ago": 400
+  },
+  {
+   "user_id": 6,
+   "role_id": 2,
+   "name": "Rina Marlina",
+   "email": "rina.marlina@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000006",
+   "created_hours_ago": 396
+  },
+  {
+   "user_id": 7,
+   "role_id": 2,
+   "name": "Ucok Siregar",
+   "email": "ucok.siregar@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000007",
+   "created_hours_ago": 392
+  },
+  {
+   "user_id": 8,
+   "role_id": 2,
+   "name": "Dedi Kurniawan",
+   "email": "dedi.kurniawan@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000008",
+   "created_hours_ago": 388
+  },
+  {
+   "user_id": 9,
+   "role_id": 2,
+   "name": "Linda Susanti",
+   "email": "linda.susanti@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000009",
+   "created_hours_ago": 384
+  },
+  {
+   "user_id": 10,
+   "role_id": 2,
+   "name": "Fitri Handayani",
+   "email": "fitri.handayani@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000010",
+   "created_hours_ago": 380
+  },
+  {
+   "user_id": 11,
+   "role_id": 2,
+   "name": "Rahmat Hidayat",
+   "email": "rahmat.hidayat@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000011",
+   "created_hours_ago": 376
+  },
+  {
+   "user_id": 12,
+   "role_id": 2,
+   "name": "Eko Prasetyo",
+   "email": "eko.prasetyo@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000012",
+   "created_hours_ago": 372
+  },
+  {
+   "user_id": 13,
+   "role_id": 2,
+   "name": "Nurhayati",
+   "email": "nurhayati@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000013",
+   "created_hours_ago": 368
+  },
+  {
+   "user_id": 14,
+   "role_id": 2,
+   "name": "Marlina Sari",
+   "email": "marlina.sari@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000014",
+   "created_hours_ago": 364
+  },
+  {
+   "user_id": 15,
+   "role_id": 2,
+   "name": "Dewi Anggraini",
+   "email": "dewi.anggraini@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000015",
+   "created_hours_ago": 360
+  },
+  {
+   "user_id": 16,
+   "role_id": 2,
+   "name": "Eli Rosdiana",
+   "email": "eli.rosdiana@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000016",
+   "created_hours_ago": 356
+  },
+  {
+   "user_id": 17,
+   "role_id": 2,
+   "name": "Fajar Ramadhan",
+   "email": "fajar.ramadhan@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000017",
+   "created_hours_ago": 352
+  },
+  {
+   "user_id": 18,
+   "role_id": 2,
+   "name": "Syahrul Azhar",
+   "email": "syahrul.azhar@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000018",
+   "created_hours_ago": 348
+  },
+  {
+   "user_id": 19,
+   "role_id": 2,
+   "name": "Taufik Hidayah",
+   "email": "taufik.hidayah@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000019",
+   "created_hours_ago": 344
+  },
+  {
+   "user_id": 20,
+   "role_id": 2,
+   "name": "Wahyu Nugroho",
+   "email": "wahyu.nugroho@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000020",
+   "created_hours_ago": 340
+  },
+  {
+   "user_id": 21,
+   "role_id": 2,
+   "name": "Ayu Lestari",
+   "email": "ayu.lestari@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000021",
+   "created_hours_ago": 336
+  },
+  {
+   "user_id": 22,
+   "role_id": 2,
+   "name": "Yani Mulyani",
+   "email": "yani.mulyani@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000022",
+   "created_hours_ago": 332
+  },
+  {
+   "user_id": 23,
+   "role_id": 2,
+   "name": "Imam Santoso",
+   "email": "imam.santoso@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000023",
+   "created_hours_ago": 328
+  },
+  {
+   "user_id": 24,
+   "role_id": 2,
+   "name": "Mardiana",
+   "email": "mardiana@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000024",
+   "created_hours_ago": 324
+  },
+  {
+   "user_id": 25,
+   "role_id": 2,
+   "name": "Darwis Putra",
+   "email": "darwis.putra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000025",
+   "created_hours_ago": 320
+  },
+  {
+   "user_id": 26,
+   "role_id": 2,
+   "name": "Lestari Ningsih",
+   "email": "lestari.ningsih@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000026",
+   "created_hours_ago": 316
+  },
+  {
+   "user_id": 27,
+   "role_id": 2,
+   "name": "Bayu Aji",
+   "email": "bayu.aji@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000027",
+   "created_hours_ago": 75
+  },
+  {
+   "user_id": 28,
+   "role_id": 2,
+   "name": "Hendra Gunawan",
+   "email": "hendra.gunawan@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000028",
+   "created_hours_ago": 76
+  },
+  {
+   "user_id": 29,
+   "role_id": 2,
+   "name": "Sumarni",
+   "email": "sumarni@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000029",
+   "created_hours_ago": 77
+  },
+  {
+   "user_id": 30,
+   "role_id": 2,
+   "name": "Dian Permata",
+   "email": "dian.permata@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000030",
+   "created_hours_ago": 312
+  },
+  {
+   "user_id": 31,
+   "role_id": 2,
+   "name": "Zulkifli",
+   "email": "zulkifli@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000031",
+   "created_hours_ago": 79
+  },
+  {
+   "user_id": 32,
+   "role_id": 1,
+   "name": "Aulia Rahmadani",
+   "email": "konsumen@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000032",
+   "created_hours_ago": 143
+  },
+  {
+   "user_id": 33,
+   "role_id": 1,
+   "name": "Rizky Pratama",
+   "email": "rizky.pratama@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000033",
+   "created_hours_ago": 90
+  },
+  {
+   "user_id": 34,
+   "role_id": 1,
+   "name": "Nabila Putri",
+   "email": "nabila.putri@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000034",
+   "created_hours_ago": 192
+  },
+  {
+   "user_id": 35,
+   "role_id": 1,
+   "name": "Dimas Aditya",
+   "email": "dimas.aditya@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000035",
+   "created_hours_ago": 224
+  },
+  {
+   "user_id": 36,
+   "role_id": 1,
+   "name": "Salsabila Azzahra",
+   "email": "salsabila.azzahra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000036",
+   "created_hours_ago": 259
+  },
+  {
+   "user_id": 37,
+   "role_id": 1,
+   "name": "Fikri Ramadhan",
+   "email": "fikri.ramadhan@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000037",
+   "created_hours_ago": 293
+  },
+  {
+   "user_id": 38,
+   "role_id": 1,
+   "name": "Putri Maharani",
+   "email": "putri.maharani@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000038",
+   "created_hours_ago": 295
+  },
+  {
+   "user_id": 39,
+   "role_id": 1,
+   "name": "Andika Saputra",
+   "email": "andika.saputra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000039",
+   "created_hours_ago": 264
+  },
+  {
+   "user_id": 40,
+   "role_id": 1,
+   "name": "Nur Aini",
+   "email": "nur.aini@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000040",
+   "created_hours_ago": 72
+  },
+  {
+   "user_id": 41,
+   "role_id": 1,
+   "name": "Bagas Firmansyah",
+   "email": "bagas.firmansyah@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000041",
+   "created_hours_ago": 255
+  },
+  {
+   "user_id": 42,
+   "role_id": 1,
+   "name": "Citra Dewi",
+   "email": "citra.dewi@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000042",
+   "created_hours_ago": 250
+  },
+  {
+   "user_id": 43,
+   "role_id": 1,
+   "name": "Raka Mahendra",
+   "email": "raka.mahendra@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000043",
+   "created_hours_ago": 256
+  },
+  {
+   "user_id": 44,
+   "role_id": 1,
+   "name": "Tiara Oktaviani",
+   "email": "tiara.oktaviani@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000044",
+   "created_hours_ago": 96
+  },
+  {
+   "user_id": 45,
+   "role_id": 1,
+   "name": "Galih Prakoso",
+   "email": "galih.prakoso@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000045",
+   "created_hours_ago": 83
+  },
+  {
+   "user_id": 46,
+   "role_id": 1,
+   "name": "Mutiara Sari",
+   "email": "mutiara.sari@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000046",
+   "created_hours_ago": 32
+  },
+  {
+   "user_id": 47,
+   "role_id": 1,
+   "name": "Ilham Maulana",
+   "email": "ilham.maulana@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000047",
+   "created_hours_ago": 37
+  },
+  {
+   "user_id": 48,
+   "role_id": 1,
+   "name": "Sekar Ayu",
+   "email": "sekar.ayu@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000048",
+   "created_hours_ago": 109
+  },
+  {
+   "user_id": 49,
+   "role_id": 1,
+   "name": "Yoga Pratama",
+   "email": "yoga.pratama@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000049",
+   "created_hours_ago": 258
+  },
+  {
+   "user_id": 50,
+   "role_id": 1,
+   "name": "Wulan Safitri",
+   "email": "wulan.safitri@foodsave.test",
+   "status": "aktif",
+   "phone": "081200000050",
+   "created_hours_ago": 192
+  },
+  {
+   "user_id": 51,
+   "role_id": 1,
+   "name": "Farhan Hakim",
+   "email": "farhan.hakim@foodsave.test",
+   "status": "nonaktif",
+   "phone": "081200000051",
+   "created_hours_ago": 189
+  }
+ ],
+ "merchants": [
+  {
+   "merchant_id": 1,
+   "user_id": 2,
+   "business_name": "Warung Nasi Bu Ratna",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 2,
+   "user_id": 3,
+   "business_name": "Dapur Mak Ngah Telanai",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 3,
+   "user_id": 4,
+   "business_name": "Pindang Patin Batanghari",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 4,
+   "user_id": 5,
+   "business_name": "Nasi Gemuk Kenali",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 5,
+   "user_id": 6,
+   "business_name": "Kantin Mendalo Raya",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 6,
+   "user_id": 7,
+   "business_name": "Ayam Penyet Pak Ucok",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 7,
+   "user_id": 8,
+   "business_name": "Mie Ayam Pangsit Sungai Kambang",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 8,
+   "user_id": 9,
+   "business_name": "Dimsum Seberang Kita",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 9,
+   "user_id": 10,
+   "business_name": "Dimsum Pagi Sore",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 10,
+   "user_id": 11,
+   "business_name": "Roti Bakar Simpang Rimbo",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 11,
+   "user_id": 12,
+   "business_name": "Bakery Angso Duo",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 12,
+   "user_id": 13,
+   "business_name": "Toko Roti Telanaipura",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 13,
+   "user_id": 14,
+   "business_name": "Kue Basah Bu Eli",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 14,
+   "user_id": 15,
+   "business_name": "Donat Kampus Mendalo",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 15,
+   "user_id": 16,
+   "business_name": "Es Cendol Tugu Juang",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 16,
+   "user_id": 17,
+   "business_name": "Kedai Kopi Telanai",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 17,
+   "user_id": 18,
+   "business_name": "Jus Segar Jelutung",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 18,
+   "user_id": 19,
+   "business_name": "Martabak Telur Pasar Kota",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 19,
+   "user_id": 20,
+   "business_name": "Risoles & Pastel Bu Yani",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 20,
+   "user_id": 21,
+   "business_name": "Roti Jala Kari Mak Cik",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 21,
+   "user_id": 22,
+   "business_name": "Healthy Bowl Jambi",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 22,
+   "user_id": 23,
+   "business_name": "Salad Buah Segar Aurduri",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 23,
+   "user_id": 24,
+   "business_name": "Puding & Dessert Box Jambi",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 24,
+   "user_id": 25,
+   "business_name": "Brownies Kukus Ibu Dewi",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 25,
+   "user_id": 26,
+   "business_name": "Nasi Kotak Sayur Lestari",
+   "verification_status": "terverifikasi"
+  },
+  {
+   "merchant_id": 26,
+   "user_id": 27,
+   "business_name": "Boba Corner Kampus",
+   "verification_status": "menunggu"
+  },
+  {
+   "merchant_id": 27,
+   "user_id": 28,
+   "business_name": "Pisang Goreng Madu Bu Mar",
+   "verification_status": "menunggu"
+  },
+  {
+   "merchant_id": 28,
+   "user_id": 29,
+   "business_name": "Teh Tarik Mendalo",
+   "verification_status": "menunggu"
+  },
+  {
+   "merchant_id": 29,
+   "user_id": 30,
+   "business_name": "Keripik Tempe Pak Dar",
+   "verification_status": "ditolak"
+  },
+  {
+   "merchant_id": 30,
+   "user_id": 31,
+   "business_name": "Sate Padang Pak Hendra",
+   "verification_status": "menunggu"
+  }
+ ],
+ "merchant_locations": [
+  {
+   "location_id": 1,
+   "merchant_id": 1,
+   "address": "Jl. Jambi - Muara Bulian KM 15, Mendalo Darat No. 41",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6207698,
+   "longitude": 103.5271419
+  },
+  {
+   "location_id": 2,
+   "merchant_id": 2,
+   "address": "Jl. Telanaipura Raya No. 114",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6114274,
+   "longitude": 103.5816165
+  },
+  {
+   "location_id": 3,
+   "merchant_id": 3,
+   "address": "Jl. Gatot Subroto No. 54",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.5986651,
+   "longitude": 103.6119125
+  },
+  {
+   "location_id": 4,
+   "merchant_id": 4,
+   "address": "Jl. Slamet Riyadi No. 100",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.5992754,
+   "longitude": 103.620041
+  },
+  {
+   "location_id": 5,
+   "merchant_id": 5,
+   "address": "Jl. Lintas Jambi - Muara Bulian, Mendalo Darat No. 57",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6239208,
+   "longitude": 103.5283705
+  },
+  {
+   "location_id": 6,
+   "merchant_id": 6,
+   "address": "Jl. Jambi - Muara Bulian KM 15, Mendalo Darat No. 37",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6169989,
+   "longitude": 103.5263959
+  },
+  {
+   "location_id": 7,
+   "merchant_id": 7,
+   "address": "Jl. Hayam Wuruk No. 115",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6025929,
+   "longitude": 103.6171756
+  },
+  {
+   "location_id": 8,
+   "merchant_id": 8,
+   "address": "Jl. Kolonel Abunjani No. 51",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6199395,
+   "longitude": 103.6291965
+  },
+  {
+   "location_id": 9,
+   "merchant_id": 9,
+   "address": "Jl. Prof. Dr. Sri Soedewi Masjchun Sofwan, Mendalo Indah No. 104",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6222839,
+   "longitude": 103.5299516
+  },
+  {
+   "location_id": 10,
+   "merchant_id": 10,
+   "address": "Jl. Slamet Riyadi No. 10",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6010755,
+   "longitude": 103.5935866
+  },
+  {
+   "location_id": 11,
+   "merchant_id": 11,
+   "address": "Jl. Gatot Subroto No. 38",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6184959,
+   "longitude": 103.5956355
+  },
+  {
+   "location_id": 12,
+   "merchant_id": 12,
+   "address": "Jl. Jenderal Sudirman, Telanaipura No. 91",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6035374,
+   "longitude": 103.576944
+  },
+  {
+   "location_id": 13,
+   "merchant_id": 13,
+   "address": "Jl. Hayam Wuruk No. 91",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6152462,
+   "longitude": 103.6084429
+  },
+  {
+   "location_id": 14,
+   "merchant_id": 14,
+   "address": "Jl. Jambi - Muara Bulian KM 15, Mendalo Darat No. 52",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6161084,
+   "longitude": 103.5276534
+  },
+  {
+   "location_id": 15,
+   "merchant_id": 15,
+   "address": "Jl. Hayam Wuruk No. 15",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6129823,
+   "longitude": 103.622102
+  },
+  {
+   "location_id": 16,
+   "merchant_id": 16,
+   "address": "Jl. Jenderal Sudirman, Telanaipura No. 113",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6071435,
+   "longitude": 103.5866681
+  },
+  {
+   "location_id": 17,
+   "merchant_id": 17,
+   "address": "Jl. Orang Kayo Hitam No. 109",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6132014,
+   "longitude": 103.6270493
+  },
+  {
+   "location_id": 18,
+   "merchant_id": 18,
+   "address": "Jl. Raden Mattaher No. 66",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6092805,
+   "longitude": 103.591015
+  },
+  {
+   "location_id": 19,
+   "merchant_id": 19,
+   "address": "Jl. Jambi - Muara Bulian KM 15, Mendalo Darat No. 99",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.625252,
+   "longitude": 103.5215867
+  },
+  {
+   "location_id": 20,
+   "merchant_id": 20,
+   "address": "Jl. Lintas Jambi - Muara Bulian, Mendalo Darat No. 67",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6161581,
+   "longitude": 103.5222309
+  },
+  {
+   "location_id": 21,
+   "merchant_id": 21,
+   "address": "Jl. Jenderal Sudirman, Telanaipura No. 55",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6074794,
+   "longitude": 103.5797138
+  },
+  {
+   "location_id": 22,
+   "merchant_id": 22,
+   "address": "Jl. Kolonel Abunjani No. 109",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.5945632,
+   "longitude": 103.6150668
+  },
+  {
+   "location_id": 23,
+   "merchant_id": 23,
+   "address": "Jl. Prof. Dr. Sri Soedewi Masjchun Sofwan, Mendalo Indah No. 87",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6211671,
+   "longitude": 103.5321536
+  },
+  {
+   "location_id": 24,
+   "merchant_id": 24,
+   "address": "Jl. Gatot Subroto No. 33",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6076082,
+   "longitude": 103.6167902
+  },
+  {
+   "location_id": 25,
+   "merchant_id": 25,
+   "address": "Jl. Lingkar Selatan, Telanaipura No. 71",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6022032,
+   "longitude": 103.5800304
+  },
+  {
+   "location_id": 26,
+   "merchant_id": 26,
+   "address": "Jl. Prof. Dr. Sri Soedewi Masjchun Sofwan, Mendalo Indah No. 104",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6161866,
+   "longitude": 103.5261968
+  },
+  {
+   "location_id": 27,
+   "merchant_id": 27,
+   "address": "Jl. Prof. Dr. Sri Soedewi Masjchun Sofwan, Mendalo Indah No. 107",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6235716,
+   "longitude": 103.5213973
+  },
+  {
+   "location_id": 28,
+   "merchant_id": 28,
+   "address": "Jl. Lintas Jambi - Muara Bulian, Mendalo Darat No. 113",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6196327,
+   "longitude": 103.5264987
+  },
+  {
+   "location_id": 29,
+   "merchant_id": 29,
+   "address": "Jl. Gatot Subroto No. 119",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6104193,
+   "longitude": 103.6268604
+  },
+  {
+   "location_id": 30,
+   "merchant_id": 30,
+   "address": "Jl. Orang Kayo Hitam No. 89",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6105772,
+   "longitude": 103.6104507
+  },
+  {
+   "location_id": 31,
+   "merchant_id": 1,
+   "address": "Jl. Prof. Dr. Sri Soedewi Masjchun Sofwan, Mendalo Indah No. 104",
+   "city": "Muaro Jambi",
+   "province": "Jambi",
+   "latitude": -1.6215892,
+   "longitude": 103.5289668
+  },
+  {
+   "location_id": 32,
+   "merchant_id": 8,
+   "address": "Jl. Sultan Thaha No. 107",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6183972,
+   "longitude": 103.6083062
+  },
+  {
+   "location_id": 33,
+   "merchant_id": 11,
+   "address": "Jl. Hayam Wuruk No. 13",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.612462,
+   "longitude": 103.6186607
+  },
+  {
+   "location_id": 34,
+   "merchant_id": 16,
+   "address": "Jl. Jenderal Sudirman, Telanaipura No. 34",
+   "city": "Jambi",
+   "province": "Jambi",
+   "latitude": -1.6077533,
+   "longitude": 103.5874443
+  }
+ ],
+ "products": [
+  {
+   "product_id": 1,
+   "location_id": 1,
+   "category_id": 2,
+   "product_name": "Nasi Ayam Goreng Kremes",
+   "description": "Nasi Ayam Goreng Kremes. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 18000,
+   "discount_price": 9000,
+   "stock": 6,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 2,
+   "location_id": 31,
+   "category_id": 2,
+   "product_name": "Nasi Rendang Daging",
+   "description": "Nasi Rendang Daging. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 25000,
+   "discount_price": 10000,
+   "stock": 4,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 3,
+   "location_id": 2,
+   "category_id": 2,
+   "product_name": "Nasi Gulai Ikan Patin",
+   "description": "Nasi Gulai Ikan Patin. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 22000,
+   "discount_price": 11000,
+   "stock": 5,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 4,
+   "location_id": 2,
+   "category_id": 2,
+   "product_name": "Nasi Pecel Lele",
+   "description": "Nasi Pecel Lele. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 17000,
+   "discount_price": 7000,
+   "stock": 5,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 5,
+   "location_id": 3,
+   "category_id": 2,
+   "product_name": "Pindang Patin Porsi Kecil",
+   "description": "Pindang Patin Porsi Kecil. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 28000,
+   "discount_price": 14000,
+   "stock": 4,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 6,
+   "location_id": 3,
+   "category_id": 1,
+   "product_name": "Nasi Pindang Tempoyak",
+   "description": "Nasi Pindang Tempoyak. Penawaran kilat menjelang jam tutup, ambil sebelum batas waktu.",
+   "photo_url": null,
+   "normal_price": 26000,
+   "discount_price": 8000,
+   "stock": 3,
+   "pickup_hours": 2,
+   "status": "aktif"
+  },
+  {
+   "product_id": 7,
+   "location_id": 4,
+   "category_id": 2,
+   "product_name": "Nasi Gemuk Lauk Telur",
+   "description": "Nasi Gemuk Lauk Telur. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 7500,
+   "stock": 8,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 8,
+   "location_id": 4,
+   "category_id": 1,
+   "product_name": "Nasi Gemuk Ayam Suwir",
+   "description": "Nasi Gemuk Ayam Suwir. Penawaran kilat menjelang jam tutup, ambil sebelum batas waktu.",
+   "photo_url": null,
+   "normal_price": 17000,
+   "discount_price": 7000,
+   "stock": 5,
+   "pickup_hours": 2,
+   "status": "aktif"
+  },
+  {
+   "product_id": 9,
+   "location_id": 5,
+   "category_id": 2,
+   "product_name": "Paket Nasi Sayur Kantin",
+   "description": "Paket Nasi Sayur Kantin. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 14000,
+   "discount_price": 7000,
+   "stock": 10,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 10,
+   "location_id": 6,
+   "category_id": 2,
+   "product_name": "Ayam Penyet Sambal Ijo",
+   "description": "Ayam Penyet Sambal Ijo. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 20000,
+   "discount_price": 8000,
+   "stock": 6,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 11,
+   "location_id": 7,
+   "category_id": 2,
+   "product_name": "Mie Ayam Pangsit Goreng",
+   "description": "Mie Ayam Pangsit Goreng. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 16000,
+   "discount_price": 8000,
+   "stock": 7,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 12,
+   "location_id": 8,
+   "category_id": 6,
+   "product_name": "Dimsum Ayam Isi 4",
+   "description": "Dimsum Ayam Isi 4. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 18000,
+   "discount_price": 9000,
+   "stock": 10,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 13,
+   "location_id": 32,
+   "category_id": 1,
+   "product_name": "Dimsum Udang Isi 4",
+   "description": "Dimsum Udang Isi 4. Penawaran kilat menjelang jam tutup, ambil sebelum batas waktu.",
+   "photo_url": null,
+   "normal_price": 22000,
+   "discount_price": 6500,
+   "stock": 4,
+   "pickup_hours": 2,
+   "status": "aktif"
+  },
+  {
+   "product_id": 14,
+   "location_id": 9,
+   "category_id": 6,
+   "product_name": "Siomay Mix Isi 5",
+   "description": "Siomay Mix Isi 5. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 20000,
+   "discount_price": 10000,
+   "stock": 8,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 15,
+   "location_id": 9,
+   "category_id": 6,
+   "product_name": "Bakpao Coklat",
+   "description": "Bakpao Coklat. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 8000,
+   "discount_price": 4000,
+   "stock": 12,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 16,
+   "location_id": 10,
+   "category_id": 3,
+   "product_name": "Roti Bakar Coklat Keju",
+   "description": "Roti Bakar Coklat Keju. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 6000,
+   "stock": 6,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 17,
+   "location_id": 10,
+   "category_id": 3,
+   "product_name": "Roti Bakar Srikaya",
+   "description": "Roti Bakar Srikaya. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 13000,
+   "discount_price": 6500,
+   "stock": 5,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 18,
+   "location_id": 11,
+   "category_id": 3,
+   "product_name": "Roti Sobek Original",
+   "description": "Roti Sobek Original. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 22000,
+   "discount_price": 9000,
+   "stock": 6,
+   "pickup_hours": 8,
+   "status": "aktif"
+  },
+  {
+   "product_id": 19,
+   "location_id": 33,
+   "category_id": 3,
+   "product_name": "Croissant Butter",
+   "description": "Croissant Butter. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 18000,
+   "discount_price": 9000,
+   "stock": 6,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 20,
+   "location_id": 11,
+   "category_id": 1,
+   "product_name": "Pastry Isi Ayam Keju",
+   "description": "Pastry Isi Ayam Keju. Penawaran kilat menjelang jam tutup, ambil sebelum batas waktu.",
+   "photo_url": null,
+   "normal_price": 16000,
+   "discount_price": 5000,
+   "stock": 5,
+   "pickup_hours": 2,
+   "status": "aktif"
+  },
+  {
+   "product_id": 21,
+   "location_id": 12,
+   "category_id": 3,
+   "product_name": "Roti Tawar Gandum",
+   "description": "Roti Tawar Gandum. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 20000,
+   "discount_price": 10000,
+   "stock": 0,
+   "pickup_hours": -5,
+   "status": "nonaktif"
+  },
+  {
+   "product_id": 22,
+   "location_id": 12,
+   "category_id": 3,
+   "product_name": "Roti Manis Aneka Isi 3",
+   "description": "Roti Manis Aneka Isi 3. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 12000,
+   "discount_price": 6000,
+   "stock": 10,
+   "pickup_hours": 7,
+   "status": "aktif"
+  },
+  {
+   "product_id": 23,
+   "location_id": 13,
+   "category_id": 6,
+   "product_name": "Kue Lapis Legit Potong",
+   "description": "Kue Lapis Legit Potong. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 7500,
+   "stock": 8,
+   "pickup_hours": 8,
+   "status": "aktif"
+  },
+  {
+   "product_id": 24,
+   "location_id": 13,
+   "category_id": 6,
+   "product_name": "Onde-onde Isi 5",
+   "description": "Onde-onde Isi 5. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 10000,
+   "discount_price": 5000,
+   "stock": 10,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 25,
+   "location_id": 14,
+   "category_id": 3,
+   "product_name": "Donat Gula Isi 6",
+   "description": "Donat Gula Isi 6. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 24000,
+   "discount_price": 9500,
+   "stock": 6,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 26,
+   "location_id": 14,
+   "category_id": 3,
+   "product_name": "Donat Coklat Meses Isi 3",
+   "description": "Donat Coklat Meses Isi 3. Roti dan pastry hari ini yang masih layak dan lezat.",
+   "photo_url": null,
+   "normal_price": 12000,
+   "discount_price": 6000,
+   "stock": 8,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 27,
+   "location_id": 15,
+   "category_id": 5,
+   "product_name": "Es Cendol Durian Gelas",
+   "description": "Es Cendol Durian Gelas. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 7500,
+   "stock": 9,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 28,
+   "location_id": 15,
+   "category_id": 5,
+   "product_name": "Es Cendol Pandan Gelas",
+   "description": "Es Cendol Pandan Gelas. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 10000,
+   "discount_price": 5000,
+   "stock": 12,
+   "pickup_hours": 4,
+   "status": "aktif"
+  },
+  {
+   "product_id": 29,
+   "location_id": 34,
+   "category_id": 5,
+   "product_name": "Kopi Susu Gula Aren",
+   "description": "Kopi Susu Gula Aren. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 18000,
+   "discount_price": 7000,
+   "stock": 8,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 30,
+   "location_id": 16,
+   "category_id": 5,
+   "product_name": "Es Kopi Hitam Botol 250ml",
+   "description": "Es Kopi Hitam Botol 250ml. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 12000,
+   "discount_price": 6000,
+   "stock": 2,
+   "pickup_hours": -2,
+   "status": "nonaktif"
+  },
+  {
+   "product_id": 31,
+   "location_id": 17,
+   "category_id": 5,
+   "product_name": "Jus Alpukat",
+   "description": "Jus Alpukat. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 16000,
+   "discount_price": 8000,
+   "stock": 6,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 32,
+   "location_id": 17,
+   "category_id": 5,
+   "product_name": "Jus Jeruk Segar",
+   "description": "Jus Jeruk Segar. Minuman segar yang dibuat hari ini.",
+   "photo_url": null,
+   "normal_price": 12000,
+   "discount_price": 6000,
+   "stock": 8,
+   "pickup_hours": 3,
+   "status": "aktif"
+  },
+  {
+   "product_id": 33,
+   "location_id": 18,
+   "category_id": 6,
+   "product_name": "Martabak Telur Mini",
+   "description": "Martabak Telur Mini. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 20000,
+   "discount_price": 10000,
+   "stock": 0,
+   "pickup_hours": -6,
+   "status": "nonaktif"
+  },
+  {
+   "product_id": 34,
+   "location_id": 19,
+   "category_id": 6,
+   "product_name": "Risoles Mayo Isi 5",
+   "description": "Risoles Mayo Isi 5. Camilan hari ini, masih layak konsumsi.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 7500,
+   "stock": 8,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 35,
+   "location_id": 20,
+   "category_id": 2,
+   "product_name": "Roti Jala + Kuah Kari",
+   "description": "Roti Jala + Kuah Kari. Makanan berat dari dapur hari ini, tersisa menjelang jam tutup.",
+   "photo_url": null,
+   "normal_price": 18000,
+   "discount_price": 7000,
+   "stock": 5,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 36,
+   "location_id": 21,
+   "category_id": 7,
+   "product_name": "Healthy Bowl Ayam Panggang",
+   "description": "Healthy Bowl Ayam Panggang. Pilihan sehat dari bahan segar hari ini.",
+   "photo_url": null,
+   "normal_price": 30000,
+   "discount_price": 15000,
+   "stock": 4,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 37,
+   "location_id": 22,
+   "category_id": 7,
+   "product_name": "Salad Buah Segar",
+   "description": "Salad Buah Segar. Pilihan sehat dari bahan segar hari ini.",
+   "photo_url": null,
+   "normal_price": 17000,
+   "discount_price": 8500,
+   "stock": 6,
+   "pickup_hours": 5,
+   "status": "aktif"
+  },
+  {
+   "product_id": 38,
+   "location_id": 23,
+   "category_id": 4,
+   "product_name": "Puding Coklat Vla",
+   "description": "Puding Coklat Vla. Dessert hari ini, masih segar dan siap dinikmati.",
+   "photo_url": null,
+   "normal_price": 12000,
+   "discount_price": 6000,
+   "stock": 10,
+   "pickup_hours": 6,
+   "status": "aktif"
+  },
+  {
+   "product_id": 39,
+   "location_id": 24,
+   "category_id": 4,
+   "product_name": "Brownies Kukus Potong",
+   "description": "Brownies Kukus Potong. Dessert hari ini, masih segar dan siap dinikmati.",
+   "photo_url": null,
+   "normal_price": 15000,
+   "discount_price": 7500,
+   "stock": 8,
+   "pickup_hours": 8,
+   "status": "aktif"
+  },
+  {
+   "product_id": 40,
+   "location_id": 25,
+   "category_id": 7,
+   "product_name": "Nasi Kotak Sayur Lodeh",
+   "description": "Nasi Kotak Sayur Lodeh. Pilihan sehat dari bahan segar hari ini.",
+   "photo_url": null,
+   "normal_price": 20000,
+   "discount_price": 8000,
+   "stock": 6,
+   "pickup_hours": 5,
+   "status": "aktif"
+  }
+ ],
+ "orders": [
+  {
+   "order_id": 1,
+   "user_id": 37,
+   "merchant_id": 5,
+   "order_code": "FS-00001",
+   "order_status": "dipesan",
+   "total_amount": 21000,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 2,
+   "user_id": 38,
+   "merchant_id": 13,
+   "order_code": "FS-00002",
+   "order_status": "selesai",
+   "total_amount": 22500,
+   "ordered_hours_ago": 253
+  },
+  {
+   "order_id": 3,
+   "user_id": 43,
+   "merchant_id": 21,
+   "order_code": "FS-00003",
+   "order_status": "selesai",
+   "total_amount": 15000,
+   "ordered_hours_ago": 156
+  },
+  {
+   "order_id": 4,
+   "user_id": 41,
+   "merchant_id": 15,
+   "order_code": "FS-00004",
+   "order_status": "siap_diambil",
+   "total_amount": 27500,
+   "ordered_hours_ago": 3
+  },
+  {
+   "order_id": 5,
+   "user_id": 38,
+   "merchant_id": 14,
+   "order_code": "FS-00005",
+   "order_status": "selesai",
+   "total_amount": 15500,
+   "ordered_hours_ago": 166
+  },
+  {
+   "order_id": 6,
+   "user_id": 38,
+   "merchant_id": 21,
+   "order_code": "FS-00006",
+   "order_status": "selesai",
+   "total_amount": 15000,
+   "ordered_hours_ago": 141
+  },
+  {
+   "order_id": 7,
+   "user_id": 47,
+   "merchant_id": 23,
+   "order_code": "FS-00007",
+   "order_status": "dipesan",
+   "total_amount": 6000,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 8,
+   "user_id": 37,
+   "merchant_id": 22,
+   "order_code": "FS-00008",
+   "order_status": "selesai",
+   "total_amount": 17000,
+   "ordered_hours_ago": 134
+  },
+  {
+   "order_id": 9,
+   "user_id": 34,
+   "merchant_id": 13,
+   "order_code": "FS-00009",
+   "order_status": "selesai",
+   "total_amount": 17500,
+   "ordered_hours_ago": 144
+  },
+  {
+   "order_id": 10,
+   "user_id": 41,
+   "merchant_id": 15,
+   "order_code": "FS-00010",
+   "order_status": "selesai",
+   "total_amount": 15000,
+   "ordered_hours_ago": 139
+  },
+  {
+   "order_id": 11,
+   "user_id": 48,
+   "merchant_id": 9,
+   "order_code": "FS-00011",
+   "order_status": "selesai",
+   "total_amount": 10000,
+   "ordered_hours_ago": 27
+  },
+  {
+   "order_id": 12,
+   "user_id": 42,
+   "merchant_id": 14,
+   "order_code": "FS-00012",
+   "order_status": "dipesan",
+   "total_amount": 25000,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 13,
+   "user_id": 50,
+   "merchant_id": 18,
+   "order_code": "FS-00013",
+   "order_status": "selesai",
+   "total_amount": 20000,
+   "ordered_hours_ago": 168
+  },
+  {
+   "order_id": 14,
+   "user_id": 38,
+   "merchant_id": 19,
+   "order_code": "FS-00014",
+   "order_status": "dibatalkan",
+   "total_amount": 7500,
+   "ordered_hours_ago": 79
+  },
+  {
+   "order_id": 15,
+   "user_id": 45,
+   "merchant_id": 6,
+   "order_code": "FS-00015",
+   "order_status": "dibatalkan",
+   "total_amount": 16000,
+   "ordered_hours_ago": 59
+  },
+  {
+   "order_id": 16,
+   "user_id": 35,
+   "merchant_id": 17,
+   "order_code": "FS-00016",
+   "order_status": "dibatalkan",
+   "total_amount": 28000,
+   "ordered_hours_ago": 78
+  },
+  {
+   "order_id": 17,
+   "user_id": 34,
+   "merchant_id": 1,
+   "order_code": "FS-00017",
+   "order_status": "selesai",
+   "total_amount": 19000,
+   "ordered_hours_ago": 50
+  },
+  {
+   "order_id": 18,
+   "user_id": 41,
+   "merchant_id": 4,
+   "order_code": "FS-00018",
+   "order_status": "selesai",
+   "total_amount": 14000,
+   "ordered_hours_ago": 225
+  },
+  {
+   "order_id": 19,
+   "user_id": 51,
+   "merchant_id": 2,
+   "order_code": "FS-00019",
+   "order_status": "dibatalkan",
+   "total_amount": 54000,
+   "ordered_hours_ago": 42
+  },
+  {
+   "order_id": 20,
+   "user_id": 43,
+   "merchant_id": 17,
+   "order_code": "FS-00020",
+   "order_status": "selesai",
+   "total_amount": 20000,
+   "ordered_hours_ago": 214
+  },
+  {
+   "order_id": 21,
+   "user_id": 32,
+   "merchant_id": 10,
+   "order_code": "FS-00021",
+   "order_status": "selesai",
+   "total_amount": 31000,
+   "ordered_hours_ago": 107
+  },
+  {
+   "order_id": 22,
+   "user_id": 49,
+   "merchant_id": 11,
+   "order_code": "FS-00022",
+   "order_status": "selesai",
+   "total_amount": 5000,
+   "ordered_hours_ago": 210
+  },
+  {
+   "order_id": 23,
+   "user_id": 51,
+   "merchant_id": 4,
+   "order_code": "FS-00023",
+   "order_status": "selesai",
+   "total_amount": 7500,
+   "ordered_hours_ago": 159
+  },
+  {
+   "order_id": 24,
+   "user_id": 41,
+   "merchant_id": 1,
+   "order_code": "FS-00024",
+   "order_status": "dipesan",
+   "total_amount": 57000,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 25,
+   "user_id": 39,
+   "merchant_id": 25,
+   "order_code": "FS-00025",
+   "order_status": "selesai",
+   "total_amount": 8000,
+   "ordered_hours_ago": 195
+  },
+  {
+   "order_id": 26,
+   "user_id": 49,
+   "merchant_id": 13,
+   "order_code": "FS-00026",
+   "order_status": "selesai",
+   "total_amount": 12500,
+   "ordered_hours_ago": 96
+  },
+  {
+   "order_id": 27,
+   "user_id": 45,
+   "merchant_id": 9,
+   "order_code": "FS-00027",
+   "order_status": "dipesan",
+   "total_amount": 14000,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 28,
+   "user_id": 42,
+   "merchant_id": 21,
+   "order_code": "FS-00028",
+   "order_status": "dibatalkan",
+   "total_amount": 15000,
+   "ordered_hours_ago": 14
+  },
+  {
+   "order_id": 29,
+   "user_id": 39,
+   "merchant_id": 16,
+   "order_code": "FS-00029",
+   "order_status": "selesai",
+   "total_amount": 7000,
+   "ordered_hours_ago": 216
+  },
+  {
+   "order_id": 30,
+   "user_id": 43,
+   "merchant_id": 8,
+   "order_code": "FS-00030",
+   "order_status": "selesai",
+   "total_amount": 24500,
+   "ordered_hours_ago": 117
+  },
+  {
+   "order_id": 31,
+   "user_id": 46,
+   "merchant_id": 18,
+   "order_code": "FS-00031",
+   "order_status": "disiapkan",
+   "total_amount": 10000,
+   "ordered_hours_ago": 2
+  },
+  {
+   "order_id": 32,
+   "user_id": 36,
+   "merchant_id": 16,
+   "order_code": "FS-00032",
+   "order_status": "selesai",
+   "total_amount": 18000,
+   "ordered_hours_ago": 229
+  },
+  {
+   "order_id": 33,
+   "user_id": 37,
+   "merchant_id": 3,
+   "order_code": "FS-00033",
+   "order_status": "selesai",
+   "total_amount": 22000,
+   "ordered_hours_ago": 257
+  },
+  {
+   "order_id": 34,
+   "user_id": 38,
+   "merchant_id": 23,
+   "order_code": "FS-00034",
+   "order_status": "selesai",
+   "total_amount": 6000,
+   "ordered_hours_ago": 126
+  },
+  {
+   "order_id": 35,
+   "user_id": 48,
+   "merchant_id": 21,
+   "order_code": "FS-00035",
+   "order_status": "selesai",
+   "total_amount": 15000,
+   "ordered_hours_ago": 62
+  },
+  {
+   "order_id": 36,
+   "user_id": 42,
+   "merchant_id": 18,
+   "order_code": "FS-00036",
+   "order_status": "selesai",
+   "total_amount": 10000,
+   "ordered_hours_ago": 214
+  },
+  {
+   "order_id": 37,
+   "user_id": 38,
+   "merchant_id": 6,
+   "order_code": "FS-00037",
+   "order_status": "selesai",
+   "total_amount": 16000,
+   "ordered_hours_ago": 117
+  },
+  {
+   "order_id": 38,
+   "user_id": 38,
+   "merchant_id": 24,
+   "order_code": "FS-00038",
+   "order_status": "selesai",
+   "total_amount": 22500,
+   "ordered_hours_ago": 117
+  },
+  {
+   "order_id": 39,
+   "user_id": 48,
+   "merchant_id": 1,
+   "order_code": "FS-00039",
+   "order_status": "selesai",
+   "total_amount": 10000,
+   "ordered_hours_ago": 67
+  },
+  {
+   "order_id": 40,
+   "user_id": 48,
+   "merchant_id": 22,
+   "order_code": "FS-00040",
+   "order_status": "disiapkan",
+   "total_amount": 8500,
+   "ordered_hours_ago": 1
+  },
+  {
+   "order_id": 41,
+   "user_id": 49,
+   "merchant_id": 5,
+   "order_code": "FS-00041",
+   "order_status": "selesai",
+   "total_amount": 7000,
+   "ordered_hours_ago": 53
+  },
+  {
+   "order_id": 42,
+   "user_id": 35,
+   "merchant_id": 24,
+   "order_code": "FS-00042",
+   "order_status": "dibatalkan",
+   "total_amount": 15000,
+   "ordered_hours_ago": 89
+  },
+  {
+   "order_id": 43,
+   "user_id": 35,
+   "merchant_id": 12,
+   "order_code": "FS-00043",
+   "order_status": "selesai",
+   "total_amount": 26000,
+   "ordered_hours_ago": 200
+  },
+  {
+   "order_id": 44,
+   "user_id": 43,
+   "merchant_id": 3,
+   "order_code": "FS-00044",
+   "order_status": "siap_diambil",
+   "total_amount": 42000,
+   "ordered_hours_ago": 2
+  },
+  {
+   "order_id": 45,
+   "user_id": 39,
+   "merchant_id": 6,
+   "order_code": "FS-00045",
+   "order_status": "selesai",
+   "total_amount": 16000,
+   "ordered_hours_ago": 108
+  }
+ ],
+ "order_items": [
+  {
+   "order_item_id": 1,
+   "order_id": 1,
+   "product_id": 9,
+   "quantity": 3,
+   "unit_price": 7000,
+   "subtotal": 21000
+  },
+  {
+   "order_item_id": 2,
+   "order_id": 2,
+   "product_id": 23,
+   "quantity": 3,
+   "unit_price": 7500,
+   "subtotal": 22500
+  },
+  {
+   "order_item_id": 3,
+   "order_id": 3,
+   "product_id": 36,
+   "quantity": 1,
+   "unit_price": 15000,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 4,
+   "order_id": 4,
+   "product_id": 27,
+   "quantity": 3,
+   "unit_price": 7500,
+   "subtotal": 22500
+  },
+  {
+   "order_item_id": 5,
+   "order_id": 4,
+   "product_id": 28,
+   "quantity": 1,
+   "unit_price": 5000,
+   "subtotal": 5000
+  },
+  {
+   "order_item_id": 6,
+   "order_id": 5,
+   "product_id": 26,
+   "quantity": 1,
+   "unit_price": 6000,
+   "subtotal": 6000
+  },
+  {
+   "order_item_id": 7,
+   "order_id": 5,
+   "product_id": 25,
+   "quantity": 1,
+   "unit_price": 9500,
+   "subtotal": 9500
+  },
+  {
+   "order_item_id": 8,
+   "order_id": 6,
+   "product_id": 36,
+   "quantity": 1,
+   "unit_price": 15000,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 9,
+   "order_id": 7,
+   "product_id": 38,
+   "quantity": 1,
+   "unit_price": 6000,
+   "subtotal": 6000
+  },
+  {
+   "order_item_id": 10,
+   "order_id": 8,
+   "product_id": 37,
+   "quantity": 2,
+   "unit_price": 8500,
+   "subtotal": 17000
+  },
+  {
+   "order_item_id": 11,
+   "order_id": 9,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 7500,
+   "subtotal": 7500
+  },
+  {
+   "order_item_id": 12,
+   "order_id": 9,
+   "product_id": 24,
+   "quantity": 2,
+   "unit_price": 5000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 13,
+   "order_id": 10,
+   "product_id": 28,
+   "quantity": 3,
+   "unit_price": 5000,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 14,
+   "order_id": 11,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 15,
+   "order_id": 12,
+   "product_id": 25,
+   "quantity": 2,
+   "unit_price": 9500,
+   "subtotal": 19000
+  },
+  {
+   "order_item_id": 16,
+   "order_id": 12,
+   "product_id": 26,
+   "quantity": 1,
+   "unit_price": 6000,
+   "subtotal": 6000
+  },
+  {
+   "order_item_id": 17,
+   "order_id": 13,
+   "product_id": 33,
+   "quantity": 2,
+   "unit_price": 10000,
+   "subtotal": 20000
+  },
+  {
+   "order_item_id": 18,
+   "order_id": 14,
+   "product_id": 34,
+   "quantity": 1,
+   "unit_price": 7500,
+   "subtotal": 7500
+  },
+  {
+   "order_item_id": 19,
+   "order_id": 15,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 8000,
+   "subtotal": 16000
+  },
+  {
+   "order_item_id": 20,
+   "order_id": 16,
+   "product_id": 32,
+   "quantity": 2,
+   "unit_price": 6000,
+   "subtotal": 12000
+  },
+  {
+   "order_item_id": 21,
+   "order_id": 16,
+   "product_id": 31,
+   "quantity": 2,
+   "unit_price": 8000,
+   "subtotal": 16000
+  },
+  {
+   "order_item_id": 22,
+   "order_id": 17,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 23,
+   "order_id": 17,
+   "product_id": 1,
+   "quantity": 1,
+   "unit_price": 9000,
+   "subtotal": 9000
+  },
+  {
+   "order_item_id": 24,
+   "order_id": 18,
+   "product_id": 8,
+   "quantity": 2,
+   "unit_price": 7000,
+   "subtotal": 14000
+  },
+  {
+   "order_item_id": 25,
+   "order_id": 19,
+   "product_id": 4,
+   "quantity": 3,
+   "unit_price": 7000,
+   "subtotal": 21000
+  },
+  {
+   "order_item_id": 26,
+   "order_id": 19,
+   "product_id": 3,
+   "quantity": 3,
+   "unit_price": 11000,
+   "subtotal": 33000
+  },
+  {
+   "order_item_id": 27,
+   "order_id": 20,
+   "product_id": 32,
+   "quantity": 2,
+   "unit_price": 6000,
+   "subtotal": 12000
+  },
+  {
+   "order_item_id": 28,
+   "order_id": 20,
+   "product_id": 31,
+   "quantity": 1,
+   "unit_price": 8000,
+   "subtotal": 8000
+  },
+  {
+   "order_item_id": 29,
+   "order_id": 21,
+   "product_id": 17,
+   "quantity": 2,
+   "unit_price": 6500,
+   "subtotal": 13000
+  },
+  {
+   "order_item_id": 30,
+   "order_id": 21,
+   "product_id": 16,
+   "quantity": 3,
+   "unit_price": 6000,
+   "subtotal": 18000
+  },
+  {
+   "order_item_id": 31,
+   "order_id": 22,
+   "product_id": 20,
+   "quantity": 1,
+   "unit_price": 5000,
+   "subtotal": 5000
+  },
+  {
+   "order_item_id": 32,
+   "order_id": 23,
+   "product_id": 7,
+   "quantity": 1,
+   "unit_price": 7500,
+   "subtotal": 7500
+  },
+  {
+   "order_item_id": 33,
+   "order_id": 24,
+   "product_id": 1,
+   "quantity": 3,
+   "unit_price": 9000,
+   "subtotal": 27000
+  },
+  {
+   "order_item_id": 34,
+   "order_id": 24,
+   "product_id": 2,
+   "quantity": 3,
+   "unit_price": 10000,
+   "subtotal": 30000
+  },
+  {
+   "order_item_id": 35,
+   "order_id": 25,
+   "product_id": 40,
+   "quantity": 1,
+   "unit_price": 8000,
+   "subtotal": 8000
+  },
+  {
+   "order_item_id": 36,
+   "order_id": 26,
+   "product_id": 23,
+   "quantity": 1,
+   "unit_price": 7500,
+   "subtotal": 7500
+  },
+  {
+   "order_item_id": 37,
+   "order_id": 26,
+   "product_id": 24,
+   "quantity": 1,
+   "unit_price": 5000,
+   "subtotal": 5000
+  },
+  {
+   "order_item_id": 38,
+   "order_id": 27,
+   "product_id": 14,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 39,
+   "order_id": 27,
+   "product_id": 15,
+   "quantity": 1,
+   "unit_price": 4000,
+   "subtotal": 4000
+  },
+  {
+   "order_item_id": 40,
+   "order_id": 28,
+   "product_id": 36,
+   "quantity": 1,
+   "unit_price": 15000,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 41,
+   "order_id": 29,
+   "product_id": 29,
+   "quantity": 1,
+   "unit_price": 7000,
+   "subtotal": 7000
+  },
+  {
+   "order_item_id": 42,
+   "order_id": 30,
+   "product_id": 13,
+   "quantity": 1,
+   "unit_price": 6500,
+   "subtotal": 6500
+  },
+  {
+   "order_item_id": 43,
+   "order_id": 30,
+   "product_id": 12,
+   "quantity": 2,
+   "unit_price": 9000,
+   "subtotal": 18000
+  },
+  {
+   "order_item_id": 44,
+   "order_id": 31,
+   "product_id": 33,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 45,
+   "order_id": 32,
+   "product_id": 30,
+   "quantity": 3,
+   "unit_price": 6000,
+   "subtotal": 18000
+  },
+  {
+   "order_item_id": 46,
+   "order_id": 33,
+   "product_id": 6,
+   "quantity": 1,
+   "unit_price": 8000,
+   "subtotal": 8000
+  },
+  {
+   "order_item_id": 47,
+   "order_id": 33,
+   "product_id": 5,
+   "quantity": 1,
+   "unit_price": 14000,
+   "subtotal": 14000
+  },
+  {
+   "order_item_id": 48,
+   "order_id": 34,
+   "product_id": 38,
+   "quantity": 1,
+   "unit_price": 6000,
+   "subtotal": 6000
+  },
+  {
+   "order_item_id": 49,
+   "order_id": 35,
+   "product_id": 36,
+   "quantity": 1,
+   "unit_price": 15000,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 50,
+   "order_id": 36,
+   "product_id": 33,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 51,
+   "order_id": 37,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 8000,
+   "subtotal": 16000
+  },
+  {
+   "order_item_id": 52,
+   "order_id": 38,
+   "product_id": 39,
+   "quantity": 3,
+   "unit_price": 7500,
+   "subtotal": 22500
+  },
+  {
+   "order_item_id": 53,
+   "order_id": 39,
+   "product_id": 2,
+   "quantity": 1,
+   "unit_price": 10000,
+   "subtotal": 10000
+  },
+  {
+   "order_item_id": 54,
+   "order_id": 40,
+   "product_id": 37,
+   "quantity": 1,
+   "unit_price": 8500,
+   "subtotal": 8500
+  },
+  {
+   "order_item_id": 55,
+   "order_id": 41,
+   "product_id": 9,
+   "quantity": 1,
+   "unit_price": 7000,
+   "subtotal": 7000
+  },
+  {
+   "order_item_id": 56,
+   "order_id": 42,
+   "product_id": 39,
+   "quantity": 2,
+   "unit_price": 7500,
+   "subtotal": 15000
+  },
+  {
+   "order_item_id": 57,
+   "order_id": 43,
+   "product_id": 22,
+   "quantity": 1,
+   "unit_price": 6000,
+   "subtotal": 6000
+  },
+  {
+   "order_item_id": 58,
+   "order_id": 43,
+   "product_id": 21,
+   "quantity": 2,
+   "unit_price": 10000,
+   "subtotal": 20000
+  },
+  {
+   "order_item_id": 59,
+   "order_id": 44,
+   "product_id": 5,
+   "quantity": 3,
+   "unit_price": 14000,
+   "subtotal": 42000
+  },
+  {
+   "order_item_id": 60,
+   "order_id": 45,
+   "product_id": 10,
+   "quantity": 2,
+   "unit_price": 8000,
+   "subtotal": 16000
+  }
+ ],
+ "reviews": [
+  {
+   "review_id": 1,
+   "order_id": 2,
+   "user_id": 38,
+   "rating": 2,
+   "review_text": "Sudah agak dingin saat diambil.",
+   "reviewed_hours_after": 12
+  },
+  {
+   "review_id": 2,
+   "order_id": 3,
+   "user_id": 43,
+   "rating": 5,
+   "review_text": "Enak, kemasan rapi, ambilnya gampang.",
+   "reviewed_hours_after": 16
+  },
+  {
+   "review_id": 3,
+   "order_id": 5,
+   "user_id": 38,
+   "rating": 4,
+   "review_text": "Lumayan banget untuk makan malam hemat.",
+   "reviewed_hours_after": 13
+  },
+  {
+   "review_id": 4,
+   "order_id": 6,
+   "user_id": 38,
+   "rating": 4,
+   "review_text": "Porsi agak kecil, tapi sebanding dengan harganya.",
+   "reviewed_hours_after": 20
+  },
+  {
+   "review_id": 5,
+   "order_id": 8,
+   "user_id": 37,
+   "rating": 3,
+   "review_text": "Rasanya biasa saja, tapi lumayan untuk harga segini.",
+   "reviewed_hours_after": 6
+  },
+  {
+   "review_id": 6,
+   "order_id": 9,
+   "user_id": 34,
+   "rating": 2,
+   "review_text": "Sudah agak dingin saat diambil.",
+   "reviewed_hours_after": 15
+  },
+  {
+   "review_id": 7,
+   "order_id": 10,
+   "user_id": 41,
+   "rating": 4,
+   "review_text": "Porsi agak kecil, tapi sebanding dengan harganya.",
+   "reviewed_hours_after": 5
+  },
+  {
+   "review_id": 8,
+   "order_id": 11,
+   "user_id": 48,
+   "rating": 4,
+   "review_text": "Porsi agak kecil, tapi sebanding dengan harganya.",
+   "reviewed_hours_after": 16
+  },
+  {
+   "review_id": 9,
+   "order_id": 13,
+   "user_id": 50,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 19
+  },
+  {
+   "review_id": 10,
+   "order_id": 17,
+   "user_id": 34,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 12
+  },
+  {
+   "review_id": 11,
+   "order_id": 18,
+   "user_id": 41,
+   "rating": 5,
+   "review_text": "Porsinya pas dan masih hangat. Hemat banget buat anak kos!",
+   "reviewed_hours_after": 10
+  },
+  {
+   "review_id": 12,
+   "order_id": 20,
+   "user_id": 43,
+   "rating": 4,
+   "review_text": "Lumayan banget untuk makan malam hemat.",
+   "reviewed_hours_after": 16
+  },
+  {
+   "review_id": 13,
+   "order_id": 21,
+   "user_id": 32,
+   "rating": 3,
+   "review_text": "Rasanya biasa saja, tapi lumayan untuk harga segini.",
+   "reviewed_hours_after": 2
+  },
+  {
+   "review_id": 14,
+   "order_id": 22,
+   "user_id": 49,
+   "rating": 4,
+   "review_text": "Lumayan banget untuk makan malam hemat.",
+   "reviewed_hours_after": 15
+  },
+  {
+   "review_id": 15,
+   "order_id": 23,
+   "user_id": 51,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 17
+  },
+  {
+   "review_id": 16,
+   "order_id": 25,
+   "user_id": 39,
+   "rating": 4,
+   "review_text": "Porsi agak kecil, tapi sebanding dengan harganya.",
+   "reviewed_hours_after": 13
+  },
+  {
+   "review_id": 17,
+   "order_id": 26,
+   "user_id": 49,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 14
+  },
+  {
+   "review_id": 18,
+   "order_id": 29,
+   "user_id": 39,
+   "rating": 5,
+   "review_text": "Porsinya pas dan masih hangat. Hemat banget buat anak kos!",
+   "reviewed_hours_after": 10
+  },
+  {
+   "review_id": 19,
+   "order_id": 30,
+   "user_id": 43,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 12
+  },
+  {
+   "review_id": 20,
+   "order_id": 32,
+   "user_id": 36,
+   "rating": 3,
+   "review_text": "Rasanya biasa saja, tapi lumayan untuk harga segini.",
+   "reviewed_hours_after": 17
+  },
+  {
+   "review_id": 21,
+   "order_id": 33,
+   "user_id": 37,
+   "rating": 4,
+   "review_text": "Enak, tapi sempat antre sebentar saat ambil.",
+   "reviewed_hours_after": 3
+  },
+  {
+   "review_id": 22,
+   "order_id": 34,
+   "user_id": 38,
+   "rating": 4,
+   "review_text": "Lumayan banget untuk makan malam hemat.",
+   "reviewed_hours_after": 5
+  }
+ ],
+ "service_fees": [
+  {
+   "fee_id": 1,
+   "merchant_id": 3,
+   "order_id": 33,
+   "payment_id": 1,
+   "base_amount": 22000,
+   "commission_rate": 5,
+   "fee_amount": 1100.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 254,
+   "settled_hours_ago": 134
+  },
+  {
+   "fee_id": 2,
+   "merchant_id": 13,
+   "order_id": 2,
+   "payment_id": 2,
+   "base_amount": 22500,
+   "commission_rate": 5,
+   "fee_amount": 1125.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 250,
+   "settled_hours_ago": 130
+  },
+  {
+   "fee_id": 3,
+   "merchant_id": 16,
+   "order_id": 32,
+   "payment_id": 5,
+   "base_amount": 18000,
+   "commission_rate": 5,
+   "fee_amount": 900.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 226,
+   "settled_hours_ago": 93
+  },
+  {
+   "fee_id": 4,
+   "merchant_id": 4,
+   "order_id": 18,
+   "payment_id": 4,
+   "base_amount": 14000,
+   "commission_rate": 5,
+   "fee_amount": 700.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 222,
+   "settled_hours_ago": 102
+  },
+  {
+   "fee_id": 5,
+   "merchant_id": 16,
+   "order_id": 29,
+   "payment_id": 5,
+   "base_amount": 7000,
+   "commission_rate": 5,
+   "fee_amount": 350.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 213,
+   "settled_hours_ago": 93
+  },
+  {
+   "fee_id": 6,
+   "merchant_id": 17,
+   "order_id": 20,
+   "payment_id": 6,
+   "base_amount": 20000,
+   "commission_rate": 5,
+   "fee_amount": 1000.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 211,
+   "settled_hours_ago": 91
+  },
+  {
+   "fee_id": 7,
+   "merchant_id": 18,
+   "order_id": 36,
+   "payment_id": 7,
+   "base_amount": 10000,
+   "commission_rate": 5,
+   "fee_amount": 500.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 211,
+   "settled_hours_ago": 91
+  },
+  {
+   "fee_id": 8,
+   "merchant_id": 11,
+   "order_id": 22,
+   "payment_id": 8,
+   "base_amount": 5000,
+   "commission_rate": 5,
+   "fee_amount": 250.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 207,
+   "settled_hours_ago": 87
+  },
+  {
+   "fee_id": 9,
+   "merchant_id": 12,
+   "order_id": 43,
+   "payment_id": 9,
+   "base_amount": 26000,
+   "commission_rate": 5,
+   "fee_amount": 1300.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 197,
+   "settled_hours_ago": 77
+  },
+  {
+   "fee_id": 10,
+   "merchant_id": 25,
+   "order_id": 25,
+   "payment_id": 10,
+   "base_amount": 8000,
+   "commission_rate": 5,
+   "fee_amount": 400.0,
+   "fee_status": "diselesaikan",
+   "hours_ago": 192,
+   "settled_hours_ago": 72
+  },
+  {
+   "fee_id": 11,
+   "merchant_id": 18,
+   "order_id": 13,
+   "payment_id": null,
+   "base_amount": 20000,
+   "commission_rate": 5,
+   "fee_amount": 1000.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 165,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 12,
+   "merchant_id": 14,
+   "order_id": 5,
+   "payment_id": null,
+   "base_amount": 15500,
+   "commission_rate": 5,
+   "fee_amount": 775.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 163,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 13,
+   "merchant_id": 4,
+   "order_id": 23,
+   "payment_id": null,
+   "base_amount": 7500,
+   "commission_rate": 5,
+   "fee_amount": 375.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 156,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 14,
+   "merchant_id": 21,
+   "order_id": 3,
+   "payment_id": 11,
+   "base_amount": 15000,
+   "commission_rate": 5,
+   "fee_amount": 750.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 153,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 15,
+   "merchant_id": 13,
+   "order_id": 9,
+   "payment_id": null,
+   "base_amount": 17500,
+   "commission_rate": 5,
+   "fee_amount": 875.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 141,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 16,
+   "merchant_id": 21,
+   "order_id": 6,
+   "payment_id": 11,
+   "base_amount": 15000,
+   "commission_rate": 5,
+   "fee_amount": 750.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 138,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 17,
+   "merchant_id": 15,
+   "order_id": 10,
+   "payment_id": null,
+   "base_amount": 15000,
+   "commission_rate": 5,
+   "fee_amount": 750.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 136,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 18,
+   "merchant_id": 22,
+   "order_id": 8,
+   "payment_id": null,
+   "base_amount": 17000,
+   "commission_rate": 5,
+   "fee_amount": 850.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 131,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 19,
+   "merchant_id": 23,
+   "order_id": 34,
+   "payment_id": null,
+   "base_amount": 6000,
+   "commission_rate": 5,
+   "fee_amount": 300.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 123,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 20,
+   "merchant_id": 8,
+   "order_id": 30,
+   "payment_id": null,
+   "base_amount": 24500,
+   "commission_rate": 5,
+   "fee_amount": 1225.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 114,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 21,
+   "merchant_id": 6,
+   "order_id": 37,
+   "payment_id": null,
+   "base_amount": 16000,
+   "commission_rate": 5,
+   "fee_amount": 800.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 114,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 22,
+   "merchant_id": 24,
+   "order_id": 38,
+   "payment_id": null,
+   "base_amount": 22500,
+   "commission_rate": 5,
+   "fee_amount": 1125.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 114,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 23,
+   "merchant_id": 6,
+   "order_id": 45,
+   "payment_id": null,
+   "base_amount": 16000,
+   "commission_rate": 5,
+   "fee_amount": 800.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 105,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 24,
+   "merchant_id": 10,
+   "order_id": 21,
+   "payment_id": null,
+   "base_amount": 31000,
+   "commission_rate": 5,
+   "fee_amount": 1550.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 104,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 25,
+   "merchant_id": 13,
+   "order_id": 26,
+   "payment_id": null,
+   "base_amount": 12500,
+   "commission_rate": 5,
+   "fee_amount": 625.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 93,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 26,
+   "merchant_id": 1,
+   "order_id": 39,
+   "payment_id": null,
+   "base_amount": 10000,
+   "commission_rate": 5,
+   "fee_amount": 500.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 64,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 27,
+   "merchant_id": 21,
+   "order_id": 35,
+   "payment_id": 11,
+   "base_amount": 15000,
+   "commission_rate": 5,
+   "fee_amount": 750.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 59,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 28,
+   "merchant_id": 5,
+   "order_id": 41,
+   "payment_id": null,
+   "base_amount": 7000,
+   "commission_rate": 5,
+   "fee_amount": 350.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 50,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 29,
+   "merchant_id": 1,
+   "order_id": 17,
+   "payment_id": null,
+   "base_amount": 19000,
+   "commission_rate": 5,
+   "fee_amount": 950.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 47,
+   "settled_hours_ago": null
+  },
+  {
+   "fee_id": 30,
+   "merchant_id": 9,
+   "order_id": 11,
+   "payment_id": null,
+   "base_amount": 10000,
+   "commission_rate": 5,
+   "fee_amount": 500.0,
+   "fee_status": "belum_diselesaikan",
+   "hours_ago": 24,
+   "settled_hours_ago": null
+  }
+ ],
+ "notifications": [
+  {
+   "notification_id": 1,
+   "user_id": 37,
+   "order_id": 33,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00033 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 257
+  },
+  {
+   "notification_id": 2,
+   "user_id": 4,
+   "order_id": 33,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00033. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 257
+  },
+  {
+   "notification_id": 3,
+   "user_id": 37,
+   "order_id": 33,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00033 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 256
+  },
+  {
+   "notification_id": 4,
+   "user_id": 37,
+   "order_id": 33,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00033 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 255
+  },
+  {
+   "notification_id": 5,
+   "user_id": 37,
+   "order_id": 33,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00033 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 254
+  },
+  {
+   "notification_id": 6,
+   "user_id": 38,
+   "order_id": 2,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00002 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 253
+  },
+  {
+   "notification_id": 7,
+   "user_id": 14,
+   "order_id": 2,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00002. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 253
+  },
+  {
+   "notification_id": 8,
+   "user_id": 38,
+   "order_id": 2,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00002 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 252
+  },
+  {
+   "notification_id": 9,
+   "user_id": 38,
+   "order_id": 2,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00002 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 251
+  },
+  {
+   "notification_id": 10,
+   "user_id": 38,
+   "order_id": 2,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00002 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 250
+  },
+  {
+   "notification_id": 11,
+   "user_id": 36,
+   "order_id": 32,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00032 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 229
+  },
+  {
+   "notification_id": 12,
+   "user_id": 17,
+   "order_id": 32,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00032. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 229
+  },
+  {
+   "notification_id": 13,
+   "user_id": 36,
+   "order_id": 32,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00032 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 228
+  },
+  {
+   "notification_id": 14,
+   "user_id": 36,
+   "order_id": 32,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00032 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 227
+  },
+  {
+   "notification_id": 15,
+   "user_id": 36,
+   "order_id": 32,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00032 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 226
+  },
+  {
+   "notification_id": 16,
+   "user_id": 41,
+   "order_id": 18,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00018 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 225
+  },
+  {
+   "notification_id": 17,
+   "user_id": 5,
+   "order_id": 18,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00018. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 225
+  },
+  {
+   "notification_id": 18,
+   "user_id": 41,
+   "order_id": 18,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00018 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 224
+  },
+  {
+   "notification_id": 19,
+   "user_id": 41,
+   "order_id": 18,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00018 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 223
+  },
+  {
+   "notification_id": 20,
+   "user_id": 41,
+   "order_id": 18,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00018 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 222
+  },
+  {
+   "notification_id": 21,
+   "user_id": 39,
+   "order_id": 29,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00029 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 216
+  },
+  {
+   "notification_id": 22,
+   "user_id": 17,
+   "order_id": 29,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00029. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 216
+  },
+  {
+   "notification_id": 23,
+   "user_id": 39,
+   "order_id": 29,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00029 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 215
+  },
+  {
+   "notification_id": 24,
+   "user_id": 43,
+   "order_id": 20,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00020 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 214
+  },
+  {
+   "notification_id": 25,
+   "user_id": 18,
+   "order_id": 20,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00020. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 214
+  },
+  {
+   "notification_id": 26,
+   "user_id": 42,
+   "order_id": 36,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00036 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 214
+  },
+  {
+   "notification_id": 27,
+   "user_id": 19,
+   "order_id": 36,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00036. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 214
+  },
+  {
+   "notification_id": 28,
+   "user_id": 39,
+   "order_id": 29,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00029 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 214
+  },
+  {
+   "notification_id": 29,
+   "user_id": 43,
+   "order_id": 20,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00020 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 213
+  },
+  {
+   "notification_id": 30,
+   "user_id": 39,
+   "order_id": 29,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00029 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 213
+  },
+  {
+   "notification_id": 31,
+   "user_id": 42,
+   "order_id": 36,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00036 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 213
+  },
+  {
+   "notification_id": 32,
+   "user_id": 43,
+   "order_id": 20,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00020 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 212
+  },
+  {
+   "notification_id": 33,
+   "user_id": 42,
+   "order_id": 36,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00036 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 212
+  },
+  {
+   "notification_id": 34,
+   "user_id": 43,
+   "order_id": 20,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00020 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 211
+  },
+  {
+   "notification_id": 35,
+   "user_id": 42,
+   "order_id": 36,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00036 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 211
+  },
+  {
+   "notification_id": 36,
+   "user_id": 49,
+   "order_id": 22,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00022 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 210
+  },
+  {
+   "notification_id": 37,
+   "user_id": 12,
+   "order_id": 22,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00022. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 210
+  },
+  {
+   "notification_id": 38,
+   "user_id": 49,
+   "order_id": 22,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00022 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 209
+  },
+  {
+   "notification_id": 39,
+   "user_id": 49,
+   "order_id": 22,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00022 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 208
+  },
+  {
+   "notification_id": 40,
+   "user_id": 49,
+   "order_id": 22,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00022 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 207
+  },
+  {
+   "notification_id": 41,
+   "user_id": 35,
+   "order_id": 43,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00043 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 200
+  },
+  {
+   "notification_id": 42,
+   "user_id": 13,
+   "order_id": 43,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00043. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 200
+  },
+  {
+   "notification_id": 43,
+   "user_id": 35,
+   "order_id": 43,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00043 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 199
+  },
+  {
+   "notification_id": 44,
+   "user_id": 35,
+   "order_id": 43,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00043 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 198
+  },
+  {
+   "notification_id": 45,
+   "user_id": 35,
+   "order_id": 43,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00043 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 197
+  },
+  {
+   "notification_id": 46,
+   "user_id": 39,
+   "order_id": 25,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00025 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 195
+  },
+  {
+   "notification_id": 47,
+   "user_id": 26,
+   "order_id": 25,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00025. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 195
+  },
+  {
+   "notification_id": 48,
+   "user_id": 39,
+   "order_id": 25,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00025 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 194
+  },
+  {
+   "notification_id": 49,
+   "user_id": 39,
+   "order_id": 25,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00025 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 193
+  },
+  {
+   "notification_id": 50,
+   "user_id": 39,
+   "order_id": 25,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00025 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 192
+  },
+  {
+   "notification_id": 51,
+   "user_id": 50,
+   "order_id": 13,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00013 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 168
+  },
+  {
+   "notification_id": 52,
+   "user_id": 19,
+   "order_id": 13,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00013. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 168
+  },
+  {
+   "notification_id": 53,
+   "user_id": 50,
+   "order_id": 13,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00013 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 167
+  },
+  {
+   "notification_id": 54,
+   "user_id": 38,
+   "order_id": 5,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00005 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 166
+  },
+  {
+   "notification_id": 55,
+   "user_id": 15,
+   "order_id": 5,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00005. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 166
+  },
+  {
+   "notification_id": 56,
+   "user_id": 50,
+   "order_id": 13,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00013 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 166
+  },
+  {
+   "notification_id": 57,
+   "user_id": 38,
+   "order_id": 5,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00005 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 165
+  },
+  {
+   "notification_id": 58,
+   "user_id": 50,
+   "order_id": 13,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00013 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 165
+  },
+  {
+   "notification_id": 59,
+   "user_id": 38,
+   "order_id": 5,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00005 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 164
+  },
+  {
+   "notification_id": 60,
+   "user_id": 38,
+   "order_id": 5,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00005 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 163
+  },
+  {
+   "notification_id": 61,
+   "user_id": 51,
+   "order_id": 23,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00023 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 159
+  },
+  {
+   "notification_id": 62,
+   "user_id": 5,
+   "order_id": 23,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00023. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 159
+  },
+  {
+   "notification_id": 63,
+   "user_id": 51,
+   "order_id": 23,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00023 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 158
+  },
+  {
+   "notification_id": 64,
+   "user_id": 51,
+   "order_id": 23,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00023 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 157
+  },
+  {
+   "notification_id": 65,
+   "user_id": 43,
+   "order_id": 3,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00003 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 156
+  },
+  {
+   "notification_id": 66,
+   "user_id": 22,
+   "order_id": 3,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00003. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 156
+  },
+  {
+   "notification_id": 67,
+   "user_id": 51,
+   "order_id": 23,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00023 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 156
+  },
+  {
+   "notification_id": 68,
+   "user_id": 43,
+   "order_id": 3,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00003 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 155
+  },
+  {
+   "notification_id": 69,
+   "user_id": 43,
+   "order_id": 3,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00003 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 154
+  },
+  {
+   "notification_id": 70,
+   "user_id": 43,
+   "order_id": 3,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00003 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 153
+  },
+  {
+   "notification_id": 71,
+   "user_id": 34,
+   "order_id": 9,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00009 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 144
+  },
+  {
+   "notification_id": 72,
+   "user_id": 14,
+   "order_id": 9,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00009. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 144
+  },
+  {
+   "notification_id": 73,
+   "user_id": 34,
+   "order_id": 9,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00009 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 143
+  },
+  {
+   "notification_id": 74,
+   "user_id": 34,
+   "order_id": 9,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00009 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 142
+  },
+  {
+   "notification_id": 75,
+   "user_id": 38,
+   "order_id": 6,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00006 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 141
+  },
+  {
+   "notification_id": 76,
+   "user_id": 22,
+   "order_id": 6,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00006. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 141
+  },
+  {
+   "notification_id": 77,
+   "user_id": 34,
+   "order_id": 9,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00009 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 141
+  },
+  {
+   "notification_id": 78,
+   "user_id": 38,
+   "order_id": 6,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00006 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 140
+  },
+  {
+   "notification_id": 79,
+   "user_id": 41,
+   "order_id": 10,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00010 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 139
+  },
+  {
+   "notification_id": 80,
+   "user_id": 16,
+   "order_id": 10,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00010. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 139
+  },
+  {
+   "notification_id": 81,
+   "user_id": 38,
+   "order_id": 6,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00006 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 139
+  },
+  {
+   "notification_id": 82,
+   "user_id": 38,
+   "order_id": 6,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00006 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 138
+  },
+  {
+   "notification_id": 83,
+   "user_id": 41,
+   "order_id": 10,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00010 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 138
+  },
+  {
+   "notification_id": 84,
+   "user_id": 41,
+   "order_id": 10,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00010 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 137
+  },
+  {
+   "notification_id": 85,
+   "user_id": 41,
+   "order_id": 10,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00010 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 136
+  },
+  {
+   "notification_id": 86,
+   "user_id": 37,
+   "order_id": 8,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00008 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 134
+  },
+  {
+   "notification_id": 87,
+   "user_id": 23,
+   "order_id": 8,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00008. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 134
+  },
+  {
+   "notification_id": 88,
+   "user_id": 37,
+   "order_id": 8,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00008 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 133
+  },
+  {
+   "notification_id": 89,
+   "user_id": 37,
+   "order_id": 8,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00008 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 132
+  },
+  {
+   "notification_id": 90,
+   "user_id": 37,
+   "order_id": 8,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00008 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 131
+  },
+  {
+   "notification_id": 91,
+   "user_id": 38,
+   "order_id": 34,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00034 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 126
+  },
+  {
+   "notification_id": 92,
+   "user_id": 24,
+   "order_id": 34,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00034. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 126
+  },
+  {
+   "notification_id": 93,
+   "user_id": 38,
+   "order_id": 34,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00034 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 125
+  },
+  {
+   "notification_id": 94,
+   "user_id": 38,
+   "order_id": 34,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00034 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 124
+  },
+  {
+   "notification_id": 95,
+   "user_id": 38,
+   "order_id": 34,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00034 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 123
+  },
+  {
+   "notification_id": 96,
+   "user_id": 43,
+   "order_id": 30,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00030 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 97,
+   "user_id": 9,
+   "order_id": 30,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00030. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 98,
+   "user_id": 38,
+   "order_id": 37,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00037 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 99,
+   "user_id": 7,
+   "order_id": 37,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00037. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 100,
+   "user_id": 38,
+   "order_id": 38,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00038 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 101,
+   "user_id": 25,
+   "order_id": 38,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00038. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 117
+  },
+  {
+   "notification_id": 102,
+   "user_id": 43,
+   "order_id": 30,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00030 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 116
+  },
+  {
+   "notification_id": 103,
+   "user_id": 38,
+   "order_id": 37,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00037 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 116
+  },
+  {
+   "notification_id": 104,
+   "user_id": 38,
+   "order_id": 38,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00038 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 116
+  },
+  {
+   "notification_id": 105,
+   "user_id": 43,
+   "order_id": 30,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00030 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 115
+  },
+  {
+   "notification_id": 106,
+   "user_id": 38,
+   "order_id": 37,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00037 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 115
+  },
+  {
+   "notification_id": 107,
+   "user_id": 38,
+   "order_id": 38,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00038 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 115
+  },
+  {
+   "notification_id": 108,
+   "user_id": 43,
+   "order_id": 30,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00030 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 114
+  },
+  {
+   "notification_id": 109,
+   "user_id": 38,
+   "order_id": 37,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00037 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 114
+  },
+  {
+   "notification_id": 110,
+   "user_id": 38,
+   "order_id": 38,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00038 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 114
+  },
+  {
+   "notification_id": 111,
+   "user_id": 39,
+   "order_id": 45,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00045 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 108
+  },
+  {
+   "notification_id": 112,
+   "user_id": 7,
+   "order_id": 45,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00045. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 108
+  },
+  {
+   "notification_id": 113,
+   "user_id": 32,
+   "order_id": 21,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00021 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 107
+  },
+  {
+   "notification_id": 114,
+   "user_id": 11,
+   "order_id": 21,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00021. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 107
+  },
+  {
+   "notification_id": 115,
+   "user_id": 39,
+   "order_id": 45,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00045 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 107
+  },
+  {
+   "notification_id": 116,
+   "user_id": 32,
+   "order_id": 21,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00021 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 106
+  },
+  {
+   "notification_id": 117,
+   "user_id": 39,
+   "order_id": 45,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00045 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 106
+  },
+  {
+   "notification_id": 118,
+   "user_id": 39,
+   "order_id": 45,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00045 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 105
+  },
+  {
+   "notification_id": 119,
+   "user_id": 32,
+   "order_id": 21,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00021 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 105
+  },
+  {
+   "notification_id": 120,
+   "user_id": 32,
+   "order_id": 21,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00021 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 104
+  },
+  {
+   "notification_id": 121,
+   "user_id": 49,
+   "order_id": 26,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00026 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 96
+  },
+  {
+   "notification_id": 122,
+   "user_id": 14,
+   "order_id": 26,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00026. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 96
+  },
+  {
+   "notification_id": 123,
+   "user_id": 49,
+   "order_id": 26,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00026 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 95
+  },
+  {
+   "notification_id": 124,
+   "user_id": 49,
+   "order_id": 26,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00026 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 94
+  },
+  {
+   "notification_id": 125,
+   "user_id": 49,
+   "order_id": 26,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00026 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 93
+  },
+  {
+   "notification_id": 126,
+   "user_id": 35,
+   "order_id": 42,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00042 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 89
+  },
+  {
+   "notification_id": 127,
+   "user_id": 25,
+   "order_id": 42,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00042. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 89
+  },
+  {
+   "notification_id": 128,
+   "user_id": 35,
+   "order_id": 42,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00042 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": true,
+   "hours_ago": 87
+  },
+  {
+   "notification_id": 129,
+   "user_id": 38,
+   "order_id": 14,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00014 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 79
+  },
+  {
+   "notification_id": 130,
+   "user_id": 20,
+   "order_id": 14,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00014. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 79
+  },
+  {
+   "notification_id": 131,
+   "user_id": 35,
+   "order_id": 16,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00016 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 78
+  },
+  {
+   "notification_id": 132,
+   "user_id": 18,
+   "order_id": 16,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00016. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 78
+  },
+  {
+   "notification_id": 133,
+   "user_id": 38,
+   "order_id": 14,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00014 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": true,
+   "hours_ago": 77
+  },
+  {
+   "notification_id": 134,
+   "user_id": 35,
+   "order_id": 16,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00016 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": true,
+   "hours_ago": 76
+  },
+  {
+   "notification_id": 135,
+   "user_id": 48,
+   "order_id": 39,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00039 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 67
+  },
+  {
+   "notification_id": 136,
+   "user_id": 2,
+   "order_id": 39,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00039. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 67
+  },
+  {
+   "notification_id": 137,
+   "user_id": 48,
+   "order_id": 39,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00039 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 66
+  },
+  {
+   "notification_id": 138,
+   "user_id": 48,
+   "order_id": 39,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00039 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 65
+  },
+  {
+   "notification_id": 139,
+   "user_id": 48,
+   "order_id": 39,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00039 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 64
+  },
+  {
+   "notification_id": 140,
+   "user_id": 48,
+   "order_id": 35,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00035 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 62
+  },
+  {
+   "notification_id": 141,
+   "user_id": 22,
+   "order_id": 35,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00035. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 62
+  },
+  {
+   "notification_id": 142,
+   "user_id": 48,
+   "order_id": 35,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00035 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 61
+  },
+  {
+   "notification_id": 143,
+   "user_id": 48,
+   "order_id": 35,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00035 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 60
+  },
+  {
+   "notification_id": 144,
+   "user_id": 45,
+   "order_id": 15,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00015 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 59
+  },
+  {
+   "notification_id": 145,
+   "user_id": 7,
+   "order_id": 15,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00015. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 59
+  },
+  {
+   "notification_id": 146,
+   "user_id": 48,
+   "order_id": 35,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00035 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 59
+  },
+  {
+   "notification_id": 147,
+   "user_id": 45,
+   "order_id": 15,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00015 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": true,
+   "hours_ago": 57
+  },
+  {
+   "notification_id": 148,
+   "user_id": 49,
+   "order_id": 41,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00041 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 53
+  },
+  {
+   "notification_id": 149,
+   "user_id": 6,
+   "order_id": 41,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00041. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 53
+  },
+  {
+   "notification_id": 150,
+   "user_id": 49,
+   "order_id": 41,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00041 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 52
+  },
+  {
+   "notification_id": 151,
+   "user_id": 49,
+   "order_id": 41,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00041 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 51
+  },
+  {
+   "notification_id": 152,
+   "user_id": 34,
+   "order_id": 17,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00017 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 50
+  },
+  {
+   "notification_id": 153,
+   "user_id": 2,
+   "order_id": 17,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00017. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 50
+  },
+  {
+   "notification_id": 154,
+   "user_id": 49,
+   "order_id": 41,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00041 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 50
+  },
+  {
+   "notification_id": 155,
+   "user_id": 34,
+   "order_id": 17,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00017 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 49
+  },
+  {
+   "notification_id": 156,
+   "user_id": 34,
+   "order_id": 17,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00017 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 48
+  },
+  {
+   "notification_id": 157,
+   "user_id": 34,
+   "order_id": 17,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00017 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 47
+  },
+  {
+   "notification_id": 158,
+   "user_id": 51,
+   "order_id": 19,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00019 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 42
+  },
+  {
+   "notification_id": 159,
+   "user_id": 3,
+   "order_id": 19,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00019. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 42
+  },
+  {
+   "notification_id": 160,
+   "user_id": 51,
+   "order_id": 19,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00019 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": true,
+   "hours_ago": 40
+  },
+  {
+   "notification_id": 161,
+   "user_id": 48,
+   "order_id": 11,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00011 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": true,
+   "hours_ago": 27
+  },
+  {
+   "notification_id": 162,
+   "user_id": 10,
+   "order_id": 11,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00011. Siapkan produk untuk diambil konsumen.",
+   "is_read": true,
+   "hours_ago": 27
+  },
+  {
+   "notification_id": 163,
+   "user_id": 48,
+   "order_id": 11,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00011 sedang disiapkan mitra.",
+   "is_read": true,
+   "hours_ago": 26
+  },
+  {
+   "notification_id": 164,
+   "user_id": 48,
+   "order_id": 11,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00011 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": true,
+   "hours_ago": 25
+  },
+  {
+   "notification_id": 165,
+   "user_id": 48,
+   "order_id": 11,
+   "title": "Pesanan selesai",
+   "message": "Pesanan FS-00011 sudah diambil. Terima kasih telah mengurangi food waste!",
+   "is_read": true,
+   "hours_ago": 24
+  },
+  {
+   "notification_id": 166,
+   "user_id": 42,
+   "order_id": 28,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00028 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 14
+  },
+  {
+   "notification_id": 167,
+   "user_id": 22,
+   "order_id": 28,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00028. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 14
+  },
+  {
+   "notification_id": 168,
+   "user_id": 42,
+   "order_id": 28,
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan FS-00028 dibatalkan. Stok dikembalikan ke mitra.",
+   "is_read": false,
+   "hours_ago": 12
+  },
+  {
+   "notification_id": 169,
+   "user_id": 41,
+   "order_id": 4,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00004 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 3
+  },
+  {
+   "notification_id": 170,
+   "user_id": 16,
+   "order_id": 4,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00004. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 3
+  },
+  {
+   "notification_id": 171,
+   "user_id": 41,
+   "order_id": 4,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00004 sedang disiapkan mitra.",
+   "is_read": false,
+   "hours_ago": 2
+  },
+  {
+   "notification_id": 172,
+   "user_id": 46,
+   "order_id": 31,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00031 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 2
+  },
+  {
+   "notification_id": 173,
+   "user_id": 19,
+   "order_id": 31,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00031. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 2
+  },
+  {
+   "notification_id": 174,
+   "user_id": 43,
+   "order_id": 44,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00044 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 2
+  },
+  {
+   "notification_id": 175,
+   "user_id": 4,
+   "order_id": 44,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00044. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 2
+  },
+  {
+   "notification_id": 176,
+   "user_id": 37,
+   "order_id": 1,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00001 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 177,
+   "user_id": 6,
+   "order_id": 1,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00001. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 178,
+   "user_id": 47,
+   "order_id": 7,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00007 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 179,
+   "user_id": 24,
+   "order_id": 7,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00007. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 180,
+   "user_id": 42,
+   "order_id": 12,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00012 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 181,
+   "user_id": 15,
+   "order_id": 12,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00012. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 182,
+   "user_id": 41,
+   "order_id": 24,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00024 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 183,
+   "user_id": 2,
+   "order_id": 24,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00024. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 184,
+   "user_id": 45,
+   "order_id": 27,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00027 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 185,
+   "user_id": 10,
+   "order_id": 27,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00027. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 186,
+   "user_id": 46,
+   "order_id": 31,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00031 sedang disiapkan mitra.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 187,
+   "user_id": 48,
+   "order_id": 40,
+   "title": "Pesanan dibuat",
+   "message": "Pesanan FS-00040 berhasil dibuat. Ambil sebelum batas waktu pickup.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 188,
+   "user_id": 23,
+   "order_id": 40,
+   "title": "Pesanan baru masuk",
+   "message": "Ada pesanan baru FS-00040. Siapkan produk untuk diambil konsumen.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 189,
+   "user_id": 43,
+   "order_id": 44,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00044 sedang disiapkan mitra.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 190,
+   "user_id": 41,
+   "order_id": 4,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00004 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": false,
+   "hours_ago": 1
+  },
+  {
+   "notification_id": 191,
+   "user_id": 48,
+   "order_id": 40,
+   "title": "Pesanan disiapkan",
+   "message": "Pesanan FS-00040 sedang disiapkan mitra.",
+   "is_read": false,
+   "hours_ago": 0
+  },
+  {
+   "notification_id": 192,
+   "user_id": 43,
+   "order_id": 44,
+   "title": "Pesanan siap diambil",
+   "message": "Pesanan FS-00044 sudah siap. Ambil di lokasi mitra sebelum batas waktu pickup dan bayar di tempat.",
+   "is_read": false,
+   "hours_ago": 0
+  }
+ ],
+ "activity_logs": [
+  {
+   "log_id": 1,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Warung Nasi Bu Ratna",
+   "hours_ago": 400
+  },
+  {
+   "log_id": 2,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dapur Mak Ngah Telanai",
+   "hours_ago": 396
+  },
+  {
+   "log_id": 3,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Pindang Patin Batanghari",
+   "hours_ago": 392
+  },
+  {
+   "log_id": 4,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Nasi Gemuk Kenali",
+   "hours_ago": 388
+  },
+  {
+   "log_id": 5,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kantin Mendalo Raya",
+   "hours_ago": 384
+  },
+  {
+   "log_id": 6,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Ayam Penyet Pak Ucok",
+   "hours_ago": 380
+  },
+  {
+   "log_id": 7,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Mie Ayam Pangsit Sungai Kambang",
+   "hours_ago": 376
+  },
+  {
+   "log_id": 8,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dimsum Seberang Kita",
+   "hours_ago": 372
+  },
+  {
+   "log_id": 9,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Dimsum Pagi Sore",
+   "hours_ago": 368
+  },
+  {
+   "log_id": 10,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Roti Bakar Simpang Rimbo",
+   "hours_ago": 364
+  },
+  {
+   "log_id": 11,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Bakery Angso Duo",
+   "hours_ago": 360
+  },
+  {
+   "log_id": 12,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Toko Roti Telanaipura",
+   "hours_ago": 356
+  },
+  {
+   "log_id": 13,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kue Basah Bu Eli",
+   "hours_ago": 352
+  },
+  {
+   "log_id": 14,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Donat Kampus Mendalo",
+   "hours_ago": 348
+  },
+  {
+   "log_id": 15,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Es Cendol Tugu Juang",
+   "hours_ago": 344
+  },
+  {
+   "log_id": 16,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Kedai Kopi Telanai",
+   "hours_ago": 340
+  },
+  {
+   "log_id": 17,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Jus Segar Jelutung",
+   "hours_ago": 336
+  },
+  {
+   "log_id": 18,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Martabak Telur Pasar Kota",
+   "hours_ago": 332
+  },
+  {
+   "log_id": 19,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Risoles & Pastel Bu Yani",
+   "hours_ago": 328
+  },
+  {
+   "log_id": 20,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Roti Jala Kari Mak Cik",
+   "hours_ago": 324
+  },
+  {
+   "log_id": 21,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Healthy Bowl Jambi",
+   "hours_ago": 320
+  },
+  {
+   "log_id": 22,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Salad Buah Segar Aurduri",
+   "hours_ago": 316
+  },
+  {
+   "log_id": 23,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Puding & Dessert Box Jambi",
+   "hours_ago": 312
+  },
+  {
+   "log_id": 24,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Brownies Kukus Ibu Dewi",
+   "hours_ago": 308
+  },
+  {
+   "log_id": 25,
+   "user_id": 1,
+   "activity_type": "approve_merchant",
+   "description": "Admin menyetujui mitra Nasi Kotak Sayur Lestari",
+   "hours_ago": 304
+  },
+  {
+   "log_id": 26,
+   "user_id": 1,
+   "activity_type": "reject_merchant",
+   "description": "Admin menolak mitra Keripik Tempe Pak Dar",
+   "hours_ago": 300
+  },
+  {
+   "log_id": 27,
+   "user_id": 1,
+   "activity_type": "login",
+   "description": "Admin masuk ke dashboard",
+   "hours_ago": 300
+  },
+  {
+   "log_id": 28,
+   "user_id": 38,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 295
+  },
+  {
+   "log_id": 29,
+   "user_id": 37,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 293
+  },
+  {
+   "log_id": 30,
+   "user_id": 39,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 264
+  },
+  {
+   "log_id": 31,
+   "user_id": 36,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 259
+  },
+  {
+   "log_id": 32,
+   "user_id": 49,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 258
+  },
+  {
+   "log_id": 33,
+   "user_id": 37,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00033",
+   "hours_ago": 257
+  },
+  {
+   "log_id": 34,
+   "user_id": 4,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00033 menjadi disiapkan",
+   "hours_ago": 256
+  },
+  {
+   "log_id": 35,
+   "user_id": 43,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 256
+  },
+  {
+   "log_id": 36,
+   "user_id": 41,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 255
+  },
+  {
+   "log_id": 37,
+   "user_id": 4,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00033 menjadi siap_diambil",
+   "hours_ago": 255
+  },
+  {
+   "log_id": 38,
+   "user_id": 4,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00033 menjadi selesai",
+   "hours_ago": 254
+  },
+  {
+   "log_id": 39,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00002",
+   "hours_ago": 253
+  },
+  {
+   "log_id": 40,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00002 menjadi disiapkan",
+   "hours_ago": 252
+  },
+  {
+   "log_id": 41,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00002 menjadi siap_diambil",
+   "hours_ago": 251
+  },
+  {
+   "log_id": 42,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00002 menjadi selesai",
+   "hours_ago": 250
+  },
+  {
+   "log_id": 43,
+   "user_id": 42,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 250
+  },
+  {
+   "log_id": 44,
+   "user_id": 36,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00032",
+   "hours_ago": 229
+  },
+  {
+   "log_id": 45,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00032 menjadi disiapkan",
+   "hours_ago": 228
+  },
+  {
+   "log_id": 46,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00032 menjadi siap_diambil",
+   "hours_ago": 227
+  },
+  {
+   "log_id": 47,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00032 menjadi selesai",
+   "hours_ago": 226
+  },
+  {
+   "log_id": 48,
+   "user_id": 41,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00018",
+   "hours_ago": 225
+  },
+  {
+   "log_id": 49,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00018 menjadi disiapkan",
+   "hours_ago": 224
+  },
+  {
+   "log_id": 50,
+   "user_id": 35,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 224
+  },
+  {
+   "log_id": 51,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00018 menjadi siap_diambil",
+   "hours_ago": 223
+  },
+  {
+   "log_id": 52,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00018 menjadi selesai",
+   "hours_ago": 222
+  },
+  {
+   "log_id": 53,
+   "user_id": 39,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00029",
+   "hours_ago": 216
+  },
+  {
+   "log_id": 54,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00029 menjadi disiapkan",
+   "hours_ago": 215
+  },
+  {
+   "log_id": 55,
+   "user_id": 43,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00020",
+   "hours_ago": 214
+  },
+  {
+   "log_id": 56,
+   "user_id": 42,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00036",
+   "hours_ago": 214
+  },
+  {
+   "log_id": 57,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00029 menjadi siap_diambil",
+   "hours_ago": 214
+  },
+  {
+   "log_id": 58,
+   "user_id": 18,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00020 menjadi disiapkan",
+   "hours_ago": 213
+  },
+  {
+   "log_id": 59,
+   "user_id": 17,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00029 menjadi selesai",
+   "hours_ago": 213
+  },
+  {
+   "log_id": 60,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00036 menjadi disiapkan",
+   "hours_ago": 213
+  },
+  {
+   "log_id": 61,
+   "user_id": 18,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00020 menjadi siap_diambil",
+   "hours_ago": 212
+  },
+  {
+   "log_id": 62,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00036 menjadi siap_diambil",
+   "hours_ago": 212
+  },
+  {
+   "log_id": 63,
+   "user_id": 18,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00020 menjadi selesai",
+   "hours_ago": 211
+  },
+  {
+   "log_id": 64,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00036 menjadi selesai",
+   "hours_ago": 211
+  },
+  {
+   "log_id": 65,
+   "user_id": 49,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00022",
+   "hours_ago": 210
+  },
+  {
+   "log_id": 66,
+   "user_id": 12,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00022 menjadi disiapkan",
+   "hours_ago": 209
+  },
+  {
+   "log_id": 67,
+   "user_id": 12,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00022 menjadi siap_diambil",
+   "hours_ago": 208
+  },
+  {
+   "log_id": 68,
+   "user_id": 12,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00022 menjadi selesai",
+   "hours_ago": 207
+  },
+  {
+   "log_id": 69,
+   "user_id": 35,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00043",
+   "hours_ago": 200
+  },
+  {
+   "log_id": 70,
+   "user_id": 1,
+   "activity_type": "login",
+   "description": "Admin masuk ke dashboard",
+   "hours_ago": 200
+  },
+  {
+   "log_id": 71,
+   "user_id": 13,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00043 menjadi disiapkan",
+   "hours_ago": 199
+  },
+  {
+   "log_id": 72,
+   "user_id": 13,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00043 menjadi siap_diambil",
+   "hours_ago": 198
+  },
+  {
+   "log_id": 73,
+   "user_id": 13,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00043 menjadi selesai",
+   "hours_ago": 197
+  },
+  {
+   "log_id": 74,
+   "user_id": 39,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00025",
+   "hours_ago": 195
+  },
+  {
+   "log_id": 75,
+   "user_id": 26,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00025 menjadi disiapkan",
+   "hours_ago": 194
+  },
+  {
+   "log_id": 76,
+   "user_id": 26,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00025 menjadi siap_diambil",
+   "hours_ago": 193
+  },
+  {
+   "log_id": 77,
+   "user_id": 26,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00025 menjadi selesai",
+   "hours_ago": 192
+  },
+  {
+   "log_id": 78,
+   "user_id": 34,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 192
+  },
+  {
+   "log_id": 79,
+   "user_id": 50,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 192
+  },
+  {
+   "log_id": 80,
+   "user_id": 51,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 189
+  },
+  {
+   "log_id": 81,
+   "user_id": 50,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00013",
+   "hours_ago": 168
+  },
+  {
+   "log_id": 82,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00013 menjadi disiapkan",
+   "hours_ago": 167
+  },
+  {
+   "log_id": 83,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00005",
+   "hours_ago": 166
+  },
+  {
+   "log_id": 84,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00013 menjadi siap_diambil",
+   "hours_ago": 166
+  },
+  {
+   "log_id": 85,
+   "user_id": 15,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00005 menjadi disiapkan",
+   "hours_ago": 165
+  },
+  {
+   "log_id": 86,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00013 menjadi selesai",
+   "hours_ago": 165
+  },
+  {
+   "log_id": 87,
+   "user_id": 15,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00005 menjadi siap_diambil",
+   "hours_ago": 164
+  },
+  {
+   "log_id": 88,
+   "user_id": 15,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00005 menjadi selesai",
+   "hours_ago": 163
+  },
+  {
+   "log_id": 89,
+   "user_id": 51,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00023",
+   "hours_ago": 159
+  },
+  {
+   "log_id": 90,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00023 menjadi disiapkan",
+   "hours_ago": 158
+  },
+  {
+   "log_id": 91,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00023 menjadi siap_diambil",
+   "hours_ago": 157
+  },
+  {
+   "log_id": 92,
+   "user_id": 43,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00003",
+   "hours_ago": 156
+  },
+  {
+   "log_id": 93,
+   "user_id": 5,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00023 menjadi selesai",
+   "hours_ago": 156
+  },
+  {
+   "log_id": 94,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00003 menjadi disiapkan",
+   "hours_ago": 155
+  },
+  {
+   "log_id": 95,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00003 menjadi siap_diambil",
+   "hours_ago": 154
+  },
+  {
+   "log_id": 96,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00003 menjadi selesai",
+   "hours_ago": 153
+  },
+  {
+   "log_id": 97,
+   "user_id": 34,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00009",
+   "hours_ago": 144
+  },
+  {
+   "log_id": 98,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00009 menjadi disiapkan",
+   "hours_ago": 143
+  },
+  {
+   "log_id": 99,
+   "user_id": 32,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 143
+  },
+  {
+   "log_id": 100,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00009 menjadi siap_diambil",
+   "hours_ago": 142
+  },
+  {
+   "log_id": 101,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00006",
+   "hours_ago": 141
+  },
+  {
+   "log_id": 102,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00009 menjadi selesai",
+   "hours_ago": 141
+  },
+  {
+   "log_id": 103,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00006 menjadi disiapkan",
+   "hours_ago": 140
+  },
+  {
+   "log_id": 104,
+   "user_id": 41,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00010",
+   "hours_ago": 139
+  },
+  {
+   "log_id": 105,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00006 menjadi siap_diambil",
+   "hours_ago": 139
+  },
+  {
+   "log_id": 106,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00006 menjadi selesai",
+   "hours_ago": 138
+  },
+  {
+   "log_id": 107,
+   "user_id": 16,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00010 menjadi disiapkan",
+   "hours_ago": 138
+  },
+  {
+   "log_id": 108,
+   "user_id": 16,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00010 menjadi siap_diambil",
+   "hours_ago": 137
+  },
+  {
+   "log_id": 109,
+   "user_id": 16,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00010 menjadi selesai",
+   "hours_ago": 136
+  },
+  {
+   "log_id": 110,
+   "user_id": 37,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00008",
+   "hours_ago": 134
+  },
+  {
+   "log_id": 111,
+   "user_id": 23,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00008 menjadi disiapkan",
+   "hours_ago": 133
+  },
+  {
+   "log_id": 112,
+   "user_id": 23,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00008 menjadi siap_diambil",
+   "hours_ago": 132
+  },
+  {
+   "log_id": 113,
+   "user_id": 23,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00008 menjadi selesai",
+   "hours_ago": 131
+  },
+  {
+   "log_id": 114,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00034",
+   "hours_ago": 126
+  },
+  {
+   "log_id": 115,
+   "user_id": 24,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00034 menjadi disiapkan",
+   "hours_ago": 125
+  },
+  {
+   "log_id": 116,
+   "user_id": 24,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00034 menjadi siap_diambil",
+   "hours_ago": 124
+  },
+  {
+   "log_id": 117,
+   "user_id": 24,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00034 menjadi selesai",
+   "hours_ago": 123
+  },
+  {
+   "log_id": 118,
+   "user_id": 43,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00030",
+   "hours_ago": 117
+  },
+  {
+   "log_id": 119,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00037",
+   "hours_ago": 117
+  },
+  {
+   "log_id": 120,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00038",
+   "hours_ago": 117
+  },
+  {
+   "log_id": 121,
+   "user_id": 9,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00030 menjadi disiapkan",
+   "hours_ago": 116
+  },
+  {
+   "log_id": 122,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00037 menjadi disiapkan",
+   "hours_ago": 116
+  },
+  {
+   "log_id": 123,
+   "user_id": 25,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00038 menjadi disiapkan",
+   "hours_ago": 116
+  },
+  {
+   "log_id": 124,
+   "user_id": 9,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00030 menjadi siap_diambil",
+   "hours_ago": 115
+  },
+  {
+   "log_id": 125,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00037 menjadi siap_diambil",
+   "hours_ago": 115
+  },
+  {
+   "log_id": 126,
+   "user_id": 25,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00038 menjadi siap_diambil",
+   "hours_ago": 115
+  },
+  {
+   "log_id": 127,
+   "user_id": 9,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00030 menjadi selesai",
+   "hours_ago": 114
+  },
+  {
+   "log_id": 128,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00037 menjadi selesai",
+   "hours_ago": 114
+  },
+  {
+   "log_id": 129,
+   "user_id": 25,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00038 menjadi selesai",
+   "hours_ago": 114
+  },
+  {
+   "log_id": 130,
+   "user_id": 48,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 109
+  },
+  {
+   "log_id": 131,
+   "user_id": 39,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00045",
+   "hours_ago": 108
+  },
+  {
+   "log_id": 132,
+   "user_id": 32,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00021",
+   "hours_ago": 107
+  },
+  {
+   "log_id": 133,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00045 menjadi disiapkan",
+   "hours_ago": 107
+  },
+  {
+   "log_id": 134,
+   "user_id": 11,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00021 menjadi disiapkan",
+   "hours_ago": 106
+  },
+  {
+   "log_id": 135,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00045 menjadi siap_diambil",
+   "hours_ago": 106
+  },
+  {
+   "log_id": 136,
+   "user_id": 7,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00045 menjadi selesai",
+   "hours_ago": 105
+  },
+  {
+   "log_id": 137,
+   "user_id": 11,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00021 menjadi siap_diambil",
+   "hours_ago": 105
+  },
+  {
+   "log_id": 138,
+   "user_id": 11,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00021 menjadi selesai",
+   "hours_ago": 104
+  },
+  {
+   "log_id": 139,
+   "user_id": 1,
+   "activity_type": "login",
+   "description": "Admin masuk ke dashboard",
+   "hours_ago": 100
+  },
+  {
+   "log_id": 140,
+   "user_id": 49,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00026",
+   "hours_ago": 96
+  },
+  {
+   "log_id": 141,
+   "user_id": 44,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 96
+  },
+  {
+   "log_id": 142,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00026 menjadi disiapkan",
+   "hours_ago": 95
+  },
+  {
+   "log_id": 143,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00026 menjadi siap_diambil",
+   "hours_ago": 94
+  },
+  {
+   "log_id": 144,
+   "user_id": 14,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00026 menjadi selesai",
+   "hours_ago": 93
+  },
+  {
+   "log_id": 145,
+   "user_id": 33,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 90
+  },
+  {
+   "log_id": 146,
+   "user_id": 35,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00042",
+   "hours_ago": 89
+  },
+  {
+   "log_id": 147,
+   "user_id": 35,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00042",
+   "hours_ago": 87
+  },
+  {
+   "log_id": 148,
+   "user_id": 45,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 83
+  },
+  {
+   "log_id": 149,
+   "user_id": 38,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00014",
+   "hours_ago": 79
+  },
+  {
+   "log_id": 150,
+   "user_id": 35,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00016",
+   "hours_ago": 78
+  },
+  {
+   "log_id": 151,
+   "user_id": 38,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00014",
+   "hours_ago": 77
+  },
+  {
+   "log_id": 152,
+   "user_id": 35,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00016",
+   "hours_ago": 76
+  },
+  {
+   "log_id": 153,
+   "user_id": 40,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 72
+  },
+  {
+   "log_id": 154,
+   "user_id": 48,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00039",
+   "hours_ago": 67
+  },
+  {
+   "log_id": 155,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00039 menjadi disiapkan",
+   "hours_ago": 66
+  },
+  {
+   "log_id": 156,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00039 menjadi siap_diambil",
+   "hours_ago": 65
+  },
+  {
+   "log_id": 157,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00039 menjadi selesai",
+   "hours_ago": 64
+  },
+  {
+   "log_id": 158,
+   "user_id": 48,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00035",
+   "hours_ago": 62
+  },
+  {
+   "log_id": 159,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00035 menjadi disiapkan",
+   "hours_ago": 61
+  },
+  {
+   "log_id": 160,
+   "user_id": 1,
+   "activity_type": "deactivate_merchant",
+   "description": "Admin menonaktifkan mitra Mie Ayam Pangsit Sungai Kambang",
+   "hours_ago": 60
+  },
+  {
+   "log_id": 161,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00035 menjadi siap_diambil",
+   "hours_ago": 60
+  },
+  {
+   "log_id": 162,
+   "user_id": 45,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00015",
+   "hours_ago": 59
+  },
+  {
+   "log_id": 163,
+   "user_id": 22,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00035 menjadi selesai",
+   "hours_ago": 59
+  },
+  {
+   "log_id": 164,
+   "user_id": 45,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00015",
+   "hours_ago": 57
+  },
+  {
+   "log_id": 165,
+   "user_id": 49,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00041",
+   "hours_ago": 53
+  },
+  {
+   "log_id": 166,
+   "user_id": 6,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00041 menjadi disiapkan",
+   "hours_ago": 52
+  },
+  {
+   "log_id": 167,
+   "user_id": 6,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00041 menjadi siap_diambil",
+   "hours_ago": 51
+  },
+  {
+   "log_id": 168,
+   "user_id": 34,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00017",
+   "hours_ago": 50
+  },
+  {
+   "log_id": 169,
+   "user_id": 6,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00041 menjadi selesai",
+   "hours_ago": 50
+  },
+  {
+   "log_id": 170,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00017 menjadi disiapkan",
+   "hours_ago": 49
+  },
+  {
+   "log_id": 171,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00017 menjadi siap_diambil",
+   "hours_ago": 48
+  },
+  {
+   "log_id": 172,
+   "user_id": 2,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00017 menjadi selesai",
+   "hours_ago": 47
+  },
+  {
+   "log_id": 173,
+   "user_id": 51,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00019",
+   "hours_ago": 42
+  },
+  {
+   "log_id": 174,
+   "user_id": 51,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00019",
+   "hours_ago": 40
+  },
+  {
+   "log_id": 175,
+   "user_id": 47,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 37
+  },
+  {
+   "log_id": 176,
+   "user_id": 1,
+   "activity_type": "activate_merchant",
+   "description": "Admin mengaktifkan kembali mitra Mie Ayam Pangsit Sungai Kambang",
+   "hours_ago": 36
+  },
+  {
+   "log_id": 177,
+   "user_id": 46,
+   "activity_type": "register",
+   "description": "Mendaftar akun konsumen baru",
+   "hours_ago": 32
+  },
+  {
+   "log_id": 178,
+   "user_id": 1,
+   "activity_type": "login",
+   "description": "Admin masuk ke dashboard",
+   "hours_ago": 30
+  },
+  {
+   "log_id": 179,
+   "user_id": 48,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00011",
+   "hours_ago": 27
+  },
+  {
+   "log_id": 180,
+   "user_id": 10,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00011 menjadi disiapkan",
+   "hours_ago": 26
+  },
+  {
+   "log_id": 181,
+   "user_id": 10,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00011 menjadi siap_diambil",
+   "hours_ago": 25
+  },
+  {
+   "log_id": 182,
+   "user_id": 10,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00011 menjadi selesai",
+   "hours_ago": 24
+  },
+  {
+   "log_id": 183,
+   "user_id": 42,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00028",
+   "hours_ago": 14
+  },
+  {
+   "log_id": 184,
+   "user_id": 42,
+   "activity_type": "cancel_order",
+   "description": "Membatalkan pesanan FS-00028",
+   "hours_ago": 12
+  },
+  {
+   "log_id": 185,
+   "user_id": 2,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Ayam Goreng Kremes",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 186,
+   "user_id": 2,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Rendang Daging",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 187,
+   "user_id": 3,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Gulai Ikan Patin",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 188,
+   "user_id": 3,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Pecel Lele",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 189,
+   "user_id": 4,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Pindang Patin Porsi Kecil",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 190,
+   "user_id": 4,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Pindang Tempoyak",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 191,
+   "user_id": 5,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Gemuk Lauk Telur",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 192,
+   "user_id": 5,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Gemuk Ayam Suwir",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 193,
+   "user_id": 6,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Paket Nasi Sayur Kantin",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 194,
+   "user_id": 7,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Ayam Penyet Sambal Ijo",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 195,
+   "user_id": 8,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Mie Ayam Pangsit Goreng",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 196,
+   "user_id": 9,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Dimsum Ayam Isi 4",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 197,
+   "user_id": 9,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Dimsum Udang Isi 4",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 198,
+   "user_id": 10,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Siomay Mix Isi 5",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 199,
+   "user_id": 10,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Bakpao Coklat",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 200,
+   "user_id": 11,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Bakar Coklat Keju",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 201,
+   "user_id": 11,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Bakar Srikaya",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 202,
+   "user_id": 12,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Sobek Original",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 203,
+   "user_id": 12,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Croissant Butter",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 204,
+   "user_id": 12,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Pastry Isi Ayam Keju",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 205,
+   "user_id": 13,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Tawar Gandum",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 206,
+   "user_id": 13,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Manis Aneka Isi 3",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 207,
+   "user_id": 14,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Kue Lapis Legit Potong",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 208,
+   "user_id": 14,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Onde-onde Isi 5",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 209,
+   "user_id": 15,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Donat Gula Isi 6",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 210,
+   "user_id": 15,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Donat Coklat Meses Isi 3",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 211,
+   "user_id": 16,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Es Cendol Durian Gelas",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 212,
+   "user_id": 16,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Es Cendol Pandan Gelas",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 213,
+   "user_id": 17,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Kopi Susu Gula Aren",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 214,
+   "user_id": 17,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Es Kopi Hitam Botol 250ml",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 215,
+   "user_id": 18,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Jus Alpukat",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 216,
+   "user_id": 18,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Jus Jeruk Segar",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 217,
+   "user_id": 19,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Martabak Telur Mini",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 218,
+   "user_id": 20,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Risoles Mayo Isi 5",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 219,
+   "user_id": 21,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Roti Jala + Kuah Kari",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 220,
+   "user_id": 22,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Healthy Bowl Ayam Panggang",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 221,
+   "user_id": 23,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Salad Buah Segar",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 222,
+   "user_id": 24,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Puding Coklat Vla",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 223,
+   "user_id": 25,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Brownies Kukus Potong",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 224,
+   "user_id": 26,
+   "activity_type": "create_product",
+   "description": "Menambahkan produk Nasi Kotak Sayur Lodeh",
+   "hours_ago": 8
+  },
+  {
+   "log_id": 225,
+   "user_id": 41,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00004",
+   "hours_ago": 3
+  },
+  {
+   "log_id": 226,
+   "user_id": 16,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00004 menjadi disiapkan",
+   "hours_ago": 2
+  },
+  {
+   "log_id": 227,
+   "user_id": 46,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00031",
+   "hours_ago": 2
+  },
+  {
+   "log_id": 228,
+   "user_id": 43,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00044",
+   "hours_ago": 2
+  },
+  {
+   "log_id": 229,
+   "user_id": 1,
+   "activity_type": "login",
+   "description": "Admin masuk ke dashboard",
+   "hours_ago": 2
+  },
+  {
+   "log_id": 230,
+   "user_id": 37,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00001",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 231,
+   "user_id": 47,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00007",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 232,
+   "user_id": 42,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00012",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 233,
+   "user_id": 41,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00024",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 234,
+   "user_id": 45,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00027",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 235,
+   "user_id": 19,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00031 menjadi disiapkan",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 236,
+   "user_id": 48,
+   "activity_type": "create_order",
+   "description": "Membuat pesanan FS-00040",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 237,
+   "user_id": 4,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00044 menjadi disiapkan",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 238,
+   "user_id": 16,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00004 menjadi siap_diambil",
+   "hours_ago": 1
+  },
+  {
+   "log_id": 239,
+   "user_id": 23,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00040 menjadi disiapkan",
+   "hours_ago": 0
+  },
+  {
+   "log_id": 240,
+   "user_id": 4,
+   "activity_type": "update_order_status",
+   "description": "Mengubah status FS-00044 menjadi siap_diambil",
+   "hours_ago": 0
+  }
+ ],
+ "fee_payments": [
+  {
+   "payment_id": 1,
+   "merchant_id": 3,
+   "periode_order_id": 33,
+   "amount": 1100.0,
+   "proof_path": "bukti-komisi/mitra-3/bukti-1.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 146,
+   "verified_hours_ago": 134
+  },
+  {
+   "payment_id": 2,
+   "merchant_id": 13,
+   "periode_order_id": 2,
+   "amount": 1125.0,
+   "proof_path": "bukti-komisi/mitra-13/bukti-2.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 142,
+   "verified_hours_ago": 130
+  },
+  {
+   "payment_id": 3,
+   "merchant_id": 16,
+   "periode_order_id": 29,
+   "amount": 1250.0,
+   "proof_path": "bukti-komisi/mitra-16/bukti-3.jpg",
+   "status": "ditolak",
+   "verified_by": 1,
+   "note": "Bukti transfer tidak terbaca. Mohon unggah ulang foto yang jelas.",
+   "hours_ago": 135,
+   "verified_hours_ago": 125
+  },
+  {
+   "payment_id": 4,
+   "merchant_id": 4,
+   "periode_order_id": 18,
+   "amount": 700.0,
+   "proof_path": "bukti-komisi/mitra-4/bukti-4.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 114,
+   "verified_hours_ago": 102
+  },
+  {
+   "payment_id": 5,
+   "merchant_id": 16,
+   "periode_order_id": 29,
+   "amount": 1250.0,
+   "proof_path": "bukti-komisi/mitra-16/bukti-5.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 105,
+   "verified_hours_ago": 93
+  },
+  {
+   "payment_id": 6,
+   "merchant_id": 17,
+   "periode_order_id": 20,
+   "amount": 1000.0,
+   "proof_path": "bukti-komisi/mitra-17/bukti-6.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 103,
+   "verified_hours_ago": 91
+  },
+  {
+   "payment_id": 7,
+   "merchant_id": 18,
+   "periode_order_id": 36,
+   "amount": 500.0,
+   "proof_path": "bukti-komisi/mitra-18/bukti-7.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 103,
+   "verified_hours_ago": 91
+  },
+  {
+   "payment_id": 8,
+   "merchant_id": 11,
+   "periode_order_id": 22,
+   "amount": 250.0,
+   "proof_path": "bukti-komisi/mitra-11/bukti-8.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 99,
+   "verified_hours_ago": 87
+  },
+  {
+   "payment_id": 9,
+   "merchant_id": 12,
+   "periode_order_id": 43,
+   "amount": 1300.0,
+   "proof_path": "bukti-komisi/mitra-12/bukti-9.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 89,
+   "verified_hours_ago": 77
+  },
+  {
+   "payment_id": 10,
+   "merchant_id": 25,
+   "periode_order_id": 25,
+   "amount": 400.0,
+   "proof_path": "bukti-komisi/mitra-25/bukti-10.jpg",
+   "status": "diterima",
+   "verified_by": 1,
+   "note": null,
+   "hours_ago": 84,
+   "verified_hours_ago": 72
+  },
+  {
+   "payment_id": 11,
+   "merchant_id": 21,
+   "periode_order_id": 35,
+   "amount": 2250.0,
+   "proof_path": "bukti-komisi/mitra-21/bukti-11.jpg",
+   "status": "menunggu_verifikasi",
+   "verified_by": null,
+   "note": null,
+   "hours_ago": 10,
+   "verified_hours_ago": null
+  }
+ ]
+}
